@@ -1,10 +1,42 @@
 [
   {
+    "id": "rumor-2026-12-18-ebe38354",
+    "date": "2026-12-18",
+    "source": "TweakTown",
+    "claim": "Intel Nova Lake-S processors reportedly restrict eCLK overclocking to the compute tile while locking the SoC base clock.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHNsXzZuRnJjNTVieFNXR0c0MUhMampsQkVmVW1oUExtclFsTWEtTHF6eW1YMjE5dlRyZzU1MzN6angwMjV4MXhRcGVPNUZHOXZtYXJXQkI2cUctR2dLMHF1OTE2bEtLb251Q2RobTFZcHZ4T2F2Q1lCYUg2SUJ1bjFkRUhEOF9iemhTNEwzbFRibmJRV05BaXhBX05FMDN5aTFJRG0xTEp2Q1RaOUU4U0FlWmlpX01qVUJGTEI3dllCM1BwV2ZSNVQwRjFtZWVndFA0aVFOZl82RXZqQ0pDVUhiMWNoNGs?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-17-94aea4d7",
+    "date": "2026-12-17",
+    "source": "24/7 Wall St.",
+    "claim": "Intel shares reportedly climbed 6% following a Nikkei report regarding a Toray chip packaging deal, despite Wells Fargo lowering its price target.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMzdaeG83NTRQMmVmYmk0d1R3YzdrQmNGRDhwaVdueTYzN2UzM3E0UHFSMlZuTncxaTM0eldHY2tzT2dKQWEyeUk4c3ZXTm41bzJ6ajljN3pCRXF0bExaNTVTVENleEc2aGYxajBILV9lLVVqZVBkcHc2THpvd0gtRlIzZDFRRnNaZDBscmlyRDVOSDVkN21mN2tJV3YzYVJLM0Fkc3ZEMXNTQTZGNERTdGpBR3JsSlYtWkRkbUV5MktHWThVaHU2dFlvWUJfcTEta1hqdXd3YTFfaWcwT29yc01SUmZkM1p4bG1ZMFVfR2c?oc=5"
+  },
+  {
     "id": "rumor-2026-12-17-toray",
     "date": "2026-12-17",
     "source": "Trade Media / Supply-Chain Reports",
     "claim": "Intel reportedly engaged Toray for bespoke AI-packaging bonding equipment.",
     "status": "Tracking"
+  },
+  {
+    "id": "rumor-2026-12-16-9350a44c",
+    "date": "2026-12-16",
+    "source": "NoobFeed",
+    "claim": "Reports or speculation indicate that Apple may return to Intel for chip manufacturing following their 2020 split.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5cXlDdXFpR1B4amVRYzVTNEdQVXFwVEJucjZ3TEI2S3J6V0h0Z281bkxjZklGVGl6V0U5QjItTGRvcmJrTzBZR1JPcXNNV0tpSW81bUk3WDRCUUg3amFoTmV5MDVWSVo3aTFYT0lDTWhvQW53aGc?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-16-8370021c",
+    "date": "2026-12-16",
+    "source": "Crypto Briefing",
+    "claim": "Intel's Nova Lake chips reportedly lean more heavily on TSMC's N2P process than previously expected.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVDZSekd5dk1vZUUyYlpjakZ3cVFpUHl2aTR2VVU3VUplUjFOQ1g5VVpxSUNzOFZMVHNWS1FHbGw4dzExYnFWUU5SUWNudGJrRTZyd3RtRm1VUFo0bEdFUVFjUE5wRWktNHc?oc=5"
   },
   {
     "id": "rumor-2026-12-16-tpu-v10",
