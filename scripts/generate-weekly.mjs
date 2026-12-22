@@ -1,8 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY?.trim();
+const GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
+const GEMINI_API_VERSION = (process.env.GEMINI_API_VERSION || 'v1beta').trim();
 
 const RSS_FEEDS = [
   'https://news.google.com/rss/search?q=Intel+INTC+OR+%22Intel+18A%22+OR+%22Intel+14A%22+when:7d&hl=en-US&gl=US&ceid=US:en',
@@ -81,31 +82,74 @@ function formatDateIso(date) {
 }
 
 async function callGemini(prompt) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
+  const endpoint = `https://generativelanguage.googleapis.com/${GEMINI_API_VERSION}/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`;
 
-  const response = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.2,
-        maxOutputTokens: 2048,
+  console.log(`Calling Gemini API: version=${GEMINI_API_VERSION}, model=${GEMINI_MODEL}`);
+
+  let response;
+  try {
+    response = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': GEMINI_API_KEY,
       },
-    }),
-  });
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: {
+          maxOutputTokens: 4096,
+        },
+      }),
+    });
+  } catch (networkErr) {
+    throw new Error(
+      `Gemini network request failed (model=${GEMINI_MODEL}, version=${GEMINI_API_VERSION}): ${networkErr.message}`,
+    );
+  }
 
+  const rawBody = await response.text();
   if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(`Gemini API error (${response.status}): ${errorText}`);
+    let detail = rawBody;
+    try {
+      const parsed = JSON.parse(rawBody);
+      const apiCode = parsed?.error?.code ?? response.status;
+      const apiStatus = parsed?.error?.status ?? 'UNKNOWN';
+      const apiMessage = parsed?.error?.message ?? rawBody;
+      detail = `[${apiCode} ${apiStatus}] ${apiMessage}`;
+    } catch {
+      // Keep rawBody as-is when response is not JSON
+    }
+    throw new Error(
+      `Gemini API error (model=${GEMINI_MODEL}, version=${GEMINI_API_VERSION}, http=${response.status}): ${detail}`,
+    );
   }
 
-  const data = await response.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) {
-    throw new Error('Gemini API returned empty content.');
+  let data;
+  try {
+    data = JSON.parse(rawBody);
+  } catch (parseErr) {
+    throw new Error(
+      `Gemini API returned invalid JSON (model=${GEMINI_MODEL}): ${parseErr.message} | raw=${rawBody.slice(0, 500)}`,
+    );
   }
-  return text.trim();
+
+  const candidate = data?.candidates?.[0];
+  const parts = candidate?.content?.parts || [];
+  const text = parts
+    .filter((p) => typeof p?.text === 'string' && !p.thought)
+    .map((p) => p.text)
+    .join('')
+    .trim();
+
+  if (!text) {
+    const finishReason = candidate?.finishReason || 'UNKNOWN';
+    const blockReason = data?.promptFeedback?.blockReason || 'NONE';
+    throw new Error(
+      `Gemini API returned empty content (model=${GEMINI_MODEL}, finishReason=${finishReason}, blockReason=${blockReason}).`,
+    );
+  }
+
+  return text;
 }
 
 async function main() {
