@@ -11,22 +11,23 @@ export const AboutPage: React.FC = () => {
         <h1 className="mt-1.5 text-2xl font-bold tracking-tight text-white">
           An Individual Investor Watching Intel
         </h1>
-        <p className="mt-2 font-mono text-xs text-slate-300">
-          South Korea &middot; Long <span className="text-white">INTC</span> since Q1 2024
-        </p>
+        <p className="mt-2 font-mono text-xs text-slate-300">South Korea</p>
       </header>
 
       {/* Concise One-Screen Essay */}
       <div className="space-y-7 text-[15px] leading-relaxed text-slate-800">
         <section>
           <h2 className="mb-2 font-mono text-[11px] font-bold tracking-wider text-[#0068B5] uppercase">
-            01 &mdash; Who I Am
+            01 &mdash; About
           </h2>
           <p>
-            I&apos;m an individual investor based in South Korea, quietly tracking Intel Corporation
-            (<code className="rounded-[4px] border border-[#DBE3EC] bg-[#F1F5F9] px-1.5 py-0.5 font-mono text-[13px] text-[#0B1F3A]">INTC</code>).
-            I don&apos;t publish my name, employer, or account size—I&apos;d rather let the notes and
-            the numbers speak for themselves.
+            Personal research archive tracking Intel (
+            <code className="rounded-[4px] border border-[#DBE3EC] bg-[#F1F5F9] px-1.5 py-0.5 font-mono text-[13px] text-[#0B1F3A]">
+              INTC
+            </code>
+            ) fundamentals, foundry execution, and semiconductor industry dynamics. Holding INTC
+            since Q1 2024. All notes and projections reflect my personal view only and are not
+            financial advice.
           </p>
         </section>
 

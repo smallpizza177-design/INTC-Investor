@@ -2,7 +2,7 @@
 id: thesis-long-intc-2024
 slug: why-long-intel-since-q1-2024
 category: Thesis
-title: Why I Am Long Intel (INTC) Since Q1 2024
+title: Why I Am Long Intel (INTC)
 date: 2026-12-22
 lastVerified: 2026-12-22
 tone: first-person
@@ -15,7 +15,7 @@ keyRisk: External foundry revenue remained near 5% of Intel Foundry sales in Q2 
 
 ## 1. Position Context
 
-I initiated a long position in Intel Corporation (`INTC`) in Q1 2024. The thesis rests on four operational pillars rather than short-term quarterly swings. I evaluate each pillar against primary filings and physical product milestones.
+I hold a long position in Intel Corporation (`INTC`). The thesis rests on four operational pillars rather than short-term quarterly swings. I evaluate each pillar against primary filings and physical product milestones.
 
 This archive exists to track whether execution matches management commitments. I do not publish price targets or trade recommendations.
 

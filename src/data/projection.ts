@@ -35,7 +35,7 @@ export const PROJECTION_META = {
     'This model is for personal research reference only and is not an absolute forecast. I do not treat these bands as certainty—I use them strictly as a discipline framework to trim gradually into overheating and accumulate during undervalued phases.',
   lastUpdated: '2026-12-22',
   methodologyNote:
-    'Internal formulas, factor weights, and raw datasets are intentionally undisclosed. Reference bands below reflect external reporting, filings, and consensus data as of Dec 2026.',
+    'Internal formulas, factor weights, and raw datasets are kept private. Reference bands below reflect external reporting, filings, and consensus data as of Dec 2026.',
 };
 
 // Edit only the `range`, `min`, `max`, `note`, `basis`, or `markers` fields below when updating your personal reference bands.

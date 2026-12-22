@@ -122,8 +122,7 @@ export const Layout: React.FC = () => {
               Not financial advice. Personal research log.
             </p>
             <p className="mt-1 text-[11px] text-slate-400">
-              Long <span className="font-mono">INTC</span> since Q1 2024 &middot; Editorial standard:{' '}
-              <span className="font-mono">EDITORIAL_GUIDE.md</span>
+              Editorial standard: <span className="font-mono">EDITORIAL_GUIDE.md</span>
             </p>
           </div>
         </div>

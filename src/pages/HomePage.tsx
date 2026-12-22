@@ -82,7 +82,7 @@ export const HomePage: React.FC = () => {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
               <div className="mb-3 inline-flex items-center gap-2 rounded-[4px] border border-[#00C7FD]/40 bg-[#0068B5]/30 px-2.5 py-1 font-mono text-[11px] font-semibold tracking-wider text-[#00C7FD] uppercase">
-                NASDAQ: INTC &middot; Long Position Since Q1 2024
+                NASDAQ: INTC &middot; Research Archive
               </div>
               <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 INTC Investor
