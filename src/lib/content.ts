@@ -23,35 +23,73 @@ function stripQuotes(value: string): string {
   return trimmed;
 }
 
-function parseFrontmatter(raw: string): { data: Record<string, string>; content: string } {
+function parseFrontmatter(raw: string): {
+  data: Record<string, string>;
+  lists: Record<string, string[]>;
+  content: string;
+} {
   const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!match) {
-    return { data: {}, content: raw.trim() };
+    return { data: {}, lists: {}, content: raw.trim() };
   }
 
   const yamlBlock = match[1];
   const content = match[2].trim();
   const data: Record<string, string> = {};
+  const lists: Record<string, string[]> = {};
+  let currentListKey: string | null = null;
 
   for (const line of yamlBlock.split(/\r?\n/)) {
+    const listItemMatch = line.match(/^\s+-\s+(.*)$/);
+    if (listItemMatch && currentListKey) {
+      lists[currentListKey].push(stripQuotes(listItemMatch[1]));
+      continue;
+    }
+
     const colonIdx = line.indexOf(':');
-    if (colonIdx === -1) continue;
+    if (colonIdx === -1) {
+      currentListKey = null;
+      continue;
+    }
+
     const key = line.slice(0, colonIdx).trim();
-    const val = stripQuotes(line.slice(colonIdx + 1));
-    if (key) data[key] = val;
+    const rawVal = line.slice(colonIdx + 1).trim();
+    if (!key) {
+      currentListKey = null;
+      continue;
+    }
+
+    if (rawVal === '') {
+      currentListKey = key;
+      lists[key] = lists[key] || [];
+      continue;
+    }
+
+    currentListKey = null;
+    data[key] = stripQuotes(rawVal);
   }
 
-  return { data, content };
+  return { data, lists, content };
 }
 
 function toArticle(sourceFile: string, raw: string, isWeekly: boolean): Article {
-  const { data, content } = parseFrontmatter(raw);
+  const { data, lists, content } = parseFrontmatter(raw);
   const rawCategory = data.category;
   const category: ArticleCategory =
     rawCategory === 'Weekly Summary' || (!rawCategory && isWeekly)
       ? 'Weekly Research Brief'
       : (rawCategory as ArticleCategory) || 'Valuation & Tracker';
   const fallbackSlug = sourceFile.split('/').pop()?.replace(/\.md$/, '') || 'entry';
+
+  const whatChangedList =
+    lists.whatChanged && lists.whatChanged.length > 0
+      ? lists.whatChanged.filter(Boolean)
+      : data.whatChanged
+        ? data.whatChanged
+            .split(/\s*\|\s*/)
+            .map((s) => s.trim())
+            .filter(Boolean)
+        : undefined;
 
   const frontmatter: ArticleFrontmatter = {
     id: data.id || fallbackSlug,
@@ -71,6 +109,8 @@ function toArticle(sourceFile: string, raw: string, isWeekly: boolean): Article 
     keyConclusion: data.keyConclusion || 'TBD',
     keyMetric: data.keyMetric || 'TBD',
     keyRisk: data.keyRisk || 'TBD',
+    ...(whatChangedList && whatChangedList.length > 0 ? { whatChanged: whatChangedList } : {}),
+    ...(data.sourceUrl ? { sourceUrl: data.sourceUrl } : {}),
   };
 
   return {

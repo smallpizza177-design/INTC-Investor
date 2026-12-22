@@ -18,6 +18,8 @@ export interface ArticleFrontmatter {
   keyConclusion: string;
   keyMetric: string;
   keyRisk: string;
+  whatChanged?: string[];
+  sourceUrl?: string;
 }
 
 export interface Article extends ArticleFrontmatter {

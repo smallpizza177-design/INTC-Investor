@@ -252,6 +252,10 @@ summary: "<one concise plain-English sentence under 20 words>"
 keyConclusion: "<one sentence, objective third-person, no hype>"
 keyMetric: "<one verified metric or event from headlines with [Official]/[Reported]/[Estimate] tag>"
 keyRisk: "<one concrete risk or unverified item>"
+whatChanged:
+  - "<objective factual change vs. prior week, under 20 words, with [Official]/[Reported]/[Estimate]>"
+  - "<second factual change if present>"
+  - "<third factual change if present>"
 
 3. Body sections in order (do NOT include a Key Insights section, footer disclaimer, Last Verified line, or Self-Audit Summary in the body—the site renders those separately):
 ## 1. Weekly Signal Table

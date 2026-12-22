@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "sitemap:generate": "node scripts/generate-sitemap.mjs",
-    "weekly:generate": "node scripts/generate-weekly.mjs"
+    "weekly:generate": "node scripts/generate-weekly.mjs",
+    "check-links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.5.0",

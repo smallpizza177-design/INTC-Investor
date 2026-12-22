@@ -1,7 +1,15 @@
 import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import { Calendar, CheckCircle2, FileText, AlertTriangle, ArrowLeft } from 'lucide-react';
+import {
+  Calendar,
+  CheckCircle2,
+  FileText,
+  AlertTriangle,
+  ArrowLeft,
+  ExternalLink,
+  GitCompareArrows,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
 import type { Article } from '../types/content';
 import { StatusBadge } from './StatusBadge';
@@ -81,13 +89,24 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
             <FileText className="h-3.5 w-3.5 text-[#00C7FD]" />
             ID: {article.id}
           </span>
+          {article.sourceUrl && (
+            <a
+              href={article.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-[#00C7FD] hover:underline"
+            >
+              Primary Source
+              <ExternalLink className="h-3 w-3" />
+            </a>
+          )}
         </div>
       </header>
 
       {/* Fixed Top Key Insights Box */}
       <section
         aria-label="Key Insights"
-        className="mb-8 rounded-[6px] border border-[#0068B5]/35 bg-[#F4F8FC]"
+        className="mb-6 rounded-[6px] border border-[#0068B5]/35 bg-[#F4F8FC]"
       >
         <div className="flex items-center justify-between border-b border-[#0068B5]/20 bg-[#0068B5]/8 px-4 py-2.5">
           <h2 className="font-mono text-xs font-bold tracking-wider text-[#0B1F3A] uppercase">
@@ -125,6 +144,35 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
           </div>
         </dl>
       </section>
+
+      {/* Optional Objective Delta Box: What Changed vs. Last Week */}
+      {article.whatChanged && article.whatChanged.length > 0 && (
+        <section
+          aria-label="What Changed vs. Last Week"
+          className="mb-8 rounded-[6px] border border-[#DBE3EC] border-l-2 border-l-[#00C7FD] bg-white"
+        >
+          <div className="flex items-center justify-between border-b border-[#DBE3EC] bg-[#F8FAFC] px-4 py-2">
+            <h2 className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold tracking-wider text-[#0B1F3A] uppercase">
+              <GitCompareArrows className="h-3.5 w-3.5 text-[#0068B5]" />
+              What Changed vs. Last Week
+            </h2>
+            <span className="font-mono text-[10px] font-medium text-slate-500 uppercase">
+              Delta Log
+            </span>
+          </div>
+          <ul className="space-y-1.5 px-4 py-3 text-[13px] leading-relaxed text-slate-800">
+            {article.whatChanged.map((item, idx) => (
+              <li key={idx} className="flex items-start gap-2">
+                <span
+                  aria-hidden="true"
+                  className="mt-2 h-1.5 w-1.5 shrink-0 rounded-[1px] bg-[#0068B5]"
+                />
+                <span>{renderStatusInline(item)}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Markdown Body */}
       <div className="article-prose">

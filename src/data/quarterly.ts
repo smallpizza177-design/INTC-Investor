@@ -29,7 +29,8 @@ export interface QuarterlySource {
   title: string;
   outlet: string;
   date: string;
-  url: string;
+  url?: string;
+  sourceUrl?: string;
   status: SourceLabel;
 }
 

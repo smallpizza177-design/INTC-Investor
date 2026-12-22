@@ -11,6 +11,10 @@ summary: "Intel advanced 14A node schedules and expanded EMIB packaging supply a
 keyConclusion: "Intel foundry and advanced packaging developments remain on schedule for 2028 production milestones."
 keyMetric: "Microsoft committed to use Intel EMIB advanced packaging technology [Reported]."
 keyRisk: "Segment performance faces potential demand softness across 2027 prior to expected 2028 node ramps."
+whatChanged:
+  - "Microsoft adopted Intel EMIB advanced packaging for upcoming workloads, adding to prior EMIB-T trade comparisons [Reported]."
+  - "14A production progress remained on track for 2028 as yields improved; Toray was reportedly engaged for bonding gear [Reported]."
+  - "KDDI selected Samsung XDU100 outdoor base stations powered by Intel infrastructure [Official]."
 ---
 
 ## 1. Weekly Signal Table

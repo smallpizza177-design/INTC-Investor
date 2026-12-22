@@ -258,30 +258,37 @@ export const QuarterlyPage: React.FC = () => {
             5. Sources &amp; Verification
           </h2>
           <div className="divide-y divide-[#DBE3EC] overflow-hidden rounded-[6px] border border-[#DBE3EC] bg-white">
-            {report.sources.map((src) => (
-              <div
-                key={src.url}
-                className="flex flex-col gap-1.5 px-4 py-3 sm:flex-row sm:items-center sm:justify-between"
-              >
-                <div className="min-w-0">
-                  <a
-                    href={src.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#0068B5] hover:underline"
-                  >
-                    <span className="truncate">{src.title}</span>
-                    <ExternalLink className="h-3.5 w-3.5 shrink-0" />
-                  </a>
-                  <div className="mt-0.5 font-mono text-[11px] text-slate-500">
-                    {src.outlet} &middot; {src.date}
+            {report.sources.map((src, idx) => {
+              const href = src.sourceUrl || src.url;
+              return (
+                <div
+                  key={href || `${src.outlet}-${src.title}-${idx}`}
+                  className="flex flex-col gap-1.5 px-4 py-3 sm:flex-row sm:items-center sm:justify-between"
+                >
+                  <div className="min-w-0">
+                    {href ? (
+                      <a
+                        href={href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#0068B5] hover:underline"
+                      >
+                        <span className="truncate">{src.title}</span>
+                        <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                      </a>
+                    ) : (
+                      <span className="text-[13px] font-medium text-[#0B1F3A]">{src.title}</span>
+                    )}
+                    <div className="mt-0.5 font-mono text-[11px] text-slate-500">
+                      {src.outlet} &middot; {src.date}
+                    </div>
+                  </div>
+                  <div className="shrink-0">
+                    <StatusBadge label={src.status} />
                   </div>
                 </div>
-                <div className="shrink-0">
-                  <StatusBadge label={src.status} />
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
       </div>

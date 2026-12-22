@@ -9,6 +9,7 @@ export interface RumorItem {
   claim: string;
   status: RumorStatus;
   url?: string;
+  sourceUrl?: string;
 }
 
 export const RUMORS_META = {
