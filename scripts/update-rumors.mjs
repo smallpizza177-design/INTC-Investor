@@ -5,7 +5,17 @@ import path from 'node:path';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY?.trim();
 const GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
 const GEMINI_API_VERSION = (process.env.GEMINI_API_VERSION || 'v1beta').trim();
-const ENABLE_GROUNDING = process.env.ENABLE_GOOGLE_SEARCH_GROUNDING !== 'false';
+const ENABLE_GROUNDING = process.env.ENABLE_GROUNDING === 'true';
+const FALLBACK_MODELS = Array.from(
+  new Set([
+    GEMINI_MODEL,
+    'gemini-3.1-flash-lite',
+    'gemini-3.6-flash',
+    'gemini-2.5-flash-lite',
+  ]),
+);
+const MAX_RETRIES_PER_MODEL = 3;
+const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
 const MAX_STORED_ITEMS = 40;
 const LOOKBACK_HOURS = 72;
 
@@ -219,11 +229,15 @@ function extractJsonArray(rawText) {
   throw new Error('Could not parse a JSON array from Gemini response.');
 }
 
-async function callGemini({ prompt, useGrounding }) {
-  const endpoint = `https://generativelanguage.googleapis.com/${GEMINI_API_VERSION}/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`;
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function callGemini({ prompt, useGrounding, model = GEMINI_MODEL }) {
+  const endpoint = `https://generativelanguage.googleapis.com/${GEMINI_API_VERSION}/models/${encodeURIComponent(model)}:generateContent`;
 
   console.log(
-    `Calling Gemini API: version=${GEMINI_API_VERSION}, model=${GEMINI_MODEL}, grounding=${useGrounding}`,
+    `Calling Gemini API: version=${GEMINI_API_VERSION}, model=${model}, grounding=${useGrounding}`,
   );
 
   const payload = {
@@ -246,9 +260,11 @@ async function callGemini({ prompt, useGrounding }) {
       body: JSON.stringify(payload),
     });
   } catch (networkErr) {
-    throw new Error(
-      `Gemini network request failed (model=${GEMINI_MODEL}, version=${GEMINI_API_VERSION}): ${networkErr.message}`,
+    const err = new Error(
+      `Gemini network request failed (model=${model}, version=${GEMINI_API_VERSION}): ${networkErr.message}`,
     );
+    err.retryable = true;
+    throw err;
   }
 
   const rawBody = await response.text();
@@ -264,9 +280,10 @@ async function callGemini({ prompt, useGrounding }) {
       // Keep rawBody as-is
     }
     const err = new Error(
-      `Gemini API error (model=${GEMINI_MODEL}, version=${GEMINI_API_VERSION}, grounding=${useGrounding}, http=${response.status}): ${detail}`,
+      `Gemini API error (model=${model}, version=${GEMINI_API_VERSION}, grounding=${useGrounding}, http=${response.status}): ${detail}`,
     );
     err.status = response.status;
+    err.retryable = RETRYABLE_STATUSES.has(response.status);
     throw err;
   }
 
@@ -283,7 +300,7 @@ async function callGemini({ prompt, useGrounding }) {
     const finishReason = candidate?.finishReason || 'UNKNOWN';
     const blockReason = data?.promptFeedback?.blockReason || 'NONE';
     throw new Error(
-      `Gemini API returned empty content (model=${GEMINI_MODEL}, grounding=${useGrounding}, finishReason=${finishReason}, blockReason=${blockReason}).`,
+      `Gemini API returned empty content (model=${model}, grounding=${useGrounding}, finishReason=${finishReason}, blockReason=${blockReason}).`,
     );
   }
 
@@ -301,7 +318,34 @@ async function callGemini({ prompt, useGrounding }) {
   }
 
   const items = extractJsonArray(text);
-  return { items, groundedUrls };
+  return { items, groundedUrls, model };
+}
+
+async function callGeminiWithRetry({ prompt, useGrounding }) {
+  let lastError;
+
+  for (const model of FALLBACK_MODELS) {
+    for (let attempt = 1; attempt <= MAX_RETRIES_PER_MODEL; attempt++) {
+      try {
+        return await callGemini({ prompt, useGrounding, model });
+      } catch (err) {
+        lastError = err;
+        const canRetry = Boolean(err.retryable) && attempt < MAX_RETRIES_PER_MODEL;
+        if (canRetry) {
+          const delayMs = 2000 * 2 ** (attempt - 1);
+          console.warn(
+            `Transient error on ${model} (attempt ${attempt}/${MAX_RETRIES_PER_MODEL}): ${err.message}. Retrying in ${delayMs / 1000}s...`,
+          );
+          await sleep(delayMs);
+          continue;
+        }
+        console.warn(`Model ${model} failed (attempt ${attempt}/${MAX_RETRIES_PER_MODEL}): ${err.message}`);
+        break;
+      }
+    }
+  }
+
+  throw lastError || new Error('All Gemini models failed.');
 }
 
 async function main() {
@@ -373,8 +417,10 @@ Output rules:
   let result;
   if (ENABLE_GROUNDING) {
     try {
-      result = await callGemini({ prompt, useGrounding: true });
-      console.log(`Grounded search returned ${result.groundedUrls.size} web source URLs.`);
+      result = await callGeminiWithRetry({ prompt, useGrounding: true });
+      console.log(
+        `Grounded search succeeded via ${result.model} (${result.groundedUrls.size} web source URLs).`,
+      );
     } catch (err) {
       console.warn(
         `Google Search Grounding failed; falling back to RSS-only mode. Reason: ${err.message}`,
@@ -383,14 +429,30 @@ Output rules:
         console.log('No RSS candidates available for fallback. Exiting cleanly.');
         return;
       }
-      result = await callGemini({ prompt, useGrounding: false });
+      try {
+        result = await callGeminiWithRetry({ prompt, useGrounding: false });
+        console.log(`RSS-only fallback succeeded via ${result.model}.`);
+      } catch (fallbackErr) {
+        console.warn(
+          `All Gemini models unavailable; keeping existing src/data/rumors.json unchanged. Reason: ${fallbackErr.message}`,
+        );
+        return;
+      }
     }
   } else {
     if (candidates.length === 0) {
       console.log('No fresh RSS candidates found. Leaving src/data/rumors.json unchanged.');
       return;
     }
-    result = await callGemini({ prompt, useGrounding: false });
+    try {
+      result = await callGeminiWithRetry({ prompt, useGrounding: false });
+      console.log(`RSS-only summarization succeeded via ${result.model}.`);
+    } catch (err) {
+      console.warn(
+        `All Gemini models unavailable; keeping existing src/data/rumors.json unchanged. Reason: ${err.message}`,
+      );
+      return;
+    }
   }
 
   for (const [key, value] of result.groundedUrls.entries()) {
