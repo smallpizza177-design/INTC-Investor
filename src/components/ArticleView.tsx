@@ -4,7 +4,6 @@ import remarkGfm from 'remark-gfm';
 import {
   Calendar,
   CheckCircle2,
-  FileText,
   AlertTriangle,
   ArrowLeft,
   ExternalLink,
@@ -61,9 +60,6 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
           <span className="rounded-[4px] border border-white/20 bg-white/10 px-2 py-0.5 font-mono text-[11px] text-slate-200">
             {article.category}
           </span>
-          <span className="rounded-[4px] border border-white/15 px-2 py-0.5 font-mono text-[11px] text-slate-300">
-            {article.tone === 'first-person' ? 'Tone: 1st-Person' : 'Tone: 3rd-Person Data'}
-          </span>
         </div>
 
         <h1 className="text-2xl font-bold tracking-tight text-white sm:text-[1.75rem]">
@@ -85,10 +81,6 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
               {article.lastVerified}
             </strong>
           </span>
-          <span className="inline-flex items-center gap-1.5">
-            <FileText className="h-3.5 w-3.5 text-[#00C7FD]" />
-            ID: {article.id}
-          </span>
           {article.sourceUrl && (
             <a
               href={article.sourceUrl}
@@ -103,17 +95,17 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
         </div>
       </header>
 
-      {/* Fixed Top Key Insights Box */}
+      {/* Top Key Insights Box */}
       <section
         aria-label="Key Insights"
         className="mb-6 rounded-[6px] border border-[#0068B5]/35 bg-[#F4F8FC]"
       >
         <div className="flex items-center justify-between border-b border-[#0068B5]/20 bg-[#0068B5]/8 px-4 py-2.5">
           <h2 className="font-mono text-xs font-bold tracking-wider text-[#0B1F3A] uppercase">
-            Key Insights &mdash; 3-Line Summary
+            Key Insights
           </h2>
           <span className="font-mono text-[10px] font-medium text-[#0068B5] uppercase">
-            Fixed Format
+            Summary
           </span>
         </div>
         <dl className="divide-y divide-[#0068B5]/15">
@@ -156,9 +148,6 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
               <GitCompareArrows className="h-3.5 w-3.5 text-[#0068B5]" />
               What Changed vs. Last Week
             </h2>
-            <span className="font-mono text-[10px] font-medium text-slate-500 uppercase">
-              Delta Log
-            </span>
           </div>
           <ul className="space-y-1.5 px-4 py-3 text-[13px] leading-relaxed text-slate-800">
             {article.whatChanged.map((item, idx) => (

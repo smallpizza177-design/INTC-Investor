@@ -336,7 +336,7 @@ Be conservative. If specific earnings figures, foundry remarks, or segment numbe
 You are an objective semiconductor equity research analyst publishing a Quarterly Earnings Deep Dive for Intel Corporation (INTC) on INTC Investor.
 
 Target quarter: ${gate.detectedQuarterId} (${gate.detectedQuarterLabel || gate.detectedQuarterId})
-Existing My INTC Projection bands:
+Existing Street Consensus bands:
 - Accumulation Zone: $48 – $60
 - Base Case: $85 – $91
 - Trim / Overshoot Zone: $130 – $142+

@@ -191,7 +191,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Personal Projection Model */}
+      {/* Analyst Projections (Aggregated) */}
       <ProjectionSection />
 
       {/* Archive Index Table */}
@@ -200,9 +200,8 @@ export const HomePage: React.FC = () => {
           <div>
             <h2 className="text-lg font-bold tracking-tight text-[#0B1F3A]">Research Archive</h2>
             <p className="mt-0.5 text-xs text-slate-600">
-              All entries reviewed against <span className="font-mono">EDITORIAL_GUIDE.md</span>{' '}
-              with <StatusBadge label="[Official]" /> <StatusBadge label="[Reported]" />{' '}
-              <StatusBadge label="[Estimate]" /> tagging.
+              Source status tagged as <StatusBadge label="[Official]" />{' '}
+              <StatusBadge label="[Reported]" /> <StatusBadge label="[Estimate]" />.
             </p>
           </div>
 

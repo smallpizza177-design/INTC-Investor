@@ -61,7 +61,7 @@ function toPercent(price: number): number {
 export const ProjectionSection: React.FC<ProjectionSectionProps> = ({ compact = false }) => {
   return (
     <section
-      aria-label="My INTC Projection"
+      aria-label="Street Consensus"
       className={compact ? 'py-8' : 'border-b border-[#DBE3EC] bg-white py-10'}
     >
       <div

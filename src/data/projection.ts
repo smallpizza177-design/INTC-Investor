@@ -28,17 +28,17 @@ export const PROJECTION_SCALE = {
 };
 
 export const PROJECTION_META = {
-  title: 'My INTC Projection',
+  title: 'Street Consensus',
   description:
-    'A personal reference model built on outlier-adjusted historical correlation factors, foundry order momentum (18A-P, 14A) and financial-statement recognition lag, synthesizing company guidance, Wall Street consensus, bull/bear cases, and overshoot episodes such as the June 2026 ~$140 peak.',
+    'Aggregated Wall Street consensus targets, company guidance, and reported bull/bear scenarios—including the June 2026 ~$140 overshoot—grouped into reference valuation bands.',
   disciplineNote:
-    'This model is for personal research reference only and is not an absolute forecast. I do not treat these bands as certainty—I use them strictly as a discipline framework to trim gradually into overheating and accumulate during undervalued phases.',
+    'For personal research reference only, not an absolute forecast. I do not treat these aggregated consensus bands as certainty—I use them strictly as reference zones to stay disciplined when sentiment swings.',
   lastUpdated: '2026-12-22',
   methodologyNote:
-    'Internal formulas, factor weights, and raw datasets are kept private. Reference bands below reflect external reporting, filings, and consensus data as of Dec 2026.',
+    'Reference bands reflect aggregated external reporting, filings, and consensus data as of Dec 2026.',
 };
 
-// Edit only the `range`, `min`, `max`, `note`, `basis`, or `markers` fields below when updating your personal reference bands.
+// Edit only the `range`, `min`, `max`, `note`, `basis`, or `markers` fields below when updating consensus bands.
 export const PROJECTION_BANDS: ProjectionBand[] = [
   {
     id: 'accumulation',
