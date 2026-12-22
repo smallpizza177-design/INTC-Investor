@@ -31,10 +31,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://intc-investor.vercel.app/articles/intel-earnings-and-foundry-milestone-log</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://intc-investor.vercel.app/articles/weekly-research-brief-2026-12-22</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://intc-investor.vercel.app/articles/why-long-intel-since-q1-2024</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://intc-investor.vercel.app/articles/weekly-research-brief-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://intc-investor.vercel.app/articles/intel-18a-14a-vs-tsmc-n2-spec-sheet</loc>
@@ -53,23 +71,5 @@
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://intc-investor.vercel.app/articles/intel-earnings-and-foundry-milestone-log</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://intc-investor.vercel.app/articles/weekly-research-brief-2026-12-22</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://intc-investor.vercel.app/articles/weekly-research-brief-2026-12-21</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>

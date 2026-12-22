@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node scripts/generate-sitemap.mjs && tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "sitemap:generate": "node scripts/generate-sitemap.mjs",
     "weekly:generate": "node scripts/generate-weekly.mjs"
   },
   "dependencies": {
