@@ -51,7 +51,7 @@ const FILTER_OPTIONS: Array<'All' | ArticleCategory> = [
   'Foundry & Tech',
   'AI CPU & Spillover',
   'Valuation & Tracker',
-  'Weekly Summary',
+  'Weekly Research Brief',
 ];
 
 export const HomePage: React.FC = () => {
@@ -104,7 +104,7 @@ export const HomePage: React.FC = () => {
                 to="/tracker"
                 className="inline-flex items-center gap-2 rounded-[4px] border border-white/25 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
               >
-                Earnings &amp; Weekly Log
+                Earnings &amp; Weekly Briefs
               </Link>
             </div>
           </div>
@@ -137,7 +137,8 @@ export const HomePage: React.FC = () => {
               Research Framework &mdash; Four Pillars
             </h2>
             <span className="font-mono text-[11px] text-slate-500">
-              {allArticles.length} Published Notes &middot; {weeklyArticles.length} Weekly Digest
+              {allArticles.length} Published Notes &middot; {weeklyArticles.length} Weekly{' '}
+              {weeklyArticles.length === 1 ? 'Brief' : 'Briefs'}
             </span>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

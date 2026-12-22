@@ -46,7 +46,11 @@ function parseFrontmatter(raw: string): { data: Record<string, string>; content:
 
 function toArticle(sourceFile: string, raw: string, isWeekly: boolean): Article {
   const { data, content } = parseFrontmatter(raw);
-  const category = (data.category as ArticleCategory) || (isWeekly ? 'Weekly Summary' : 'Valuation & Tracker');
+  const rawCategory = data.category;
+  const category: ArticleCategory =
+    rawCategory === 'Weekly Summary' || (!rawCategory && isWeekly)
+      ? 'Weekly Research Brief'
+      : (rawCategory as ArticleCategory) || 'Valuation & Tracker';
   const fallbackSlug = sourceFile.split('/').pop()?.replace(/\.md$/, '') || 'entry';
 
   const frontmatter: ArticleFrontmatter = {
@@ -55,9 +59,14 @@ function toArticle(sourceFile: string, raw: string, isWeekly: boolean): Article 
     category,
     title: data.title || fallbackSlug,
     date: data.date || '2026-12-22',
-    lastVerified: data.lastVerified || (isWeekly ? 'TBD (Auto-generated)' : data.date || 'TBD'),
+    lastVerified:
+      data.lastVerified && !data.lastVerified.toLowerCase().includes('auto-generated')
+        ? data.lastVerified
+        : isWeekly
+          ? 'Initial Review (Filing Check Pending)'
+          : data.date || 'Initial Review',
     tone: data.tone === 'first-person' ? 'first-person' : 'third-person',
-    tag: data.tag || (isWeekly ? 'WEEKLY' : 'NOTE'),
+    tag: data.tag || (isWeekly ? 'BRIEF' : 'NOTE'),
     summary: data.summary || '',
     keyConclusion: data.keyConclusion || 'TBD',
     keyMetric: data.keyMetric || 'TBD',

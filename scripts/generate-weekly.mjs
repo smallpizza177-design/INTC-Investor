@@ -174,8 +174,8 @@ async function main() {
       : 'No verified RSS headlines collected in the past 7 days. Mark items as TBD where appropriate.';
 
   const prompt = `
-You are an objective semiconductor equity research archivist writing the weekly INTC Investor summary.
-Follow EDITORIAL_GUIDE.md strictly. Use a 2-step internal process: (1) Draft, (2) Self-Audit & Fact-Check before returning ONLY the final Markdown file content.
+You are an objective semiconductor equity research analyst writing the weekly INTC Research Brief.
+Follow EDITORIAL_GUIDE.md strictly. Use a 2-step internal process: (1) Draft, (2) Fact-Check & Tone Review before returning ONLY the final Markdown file content.
 
 --- EDITORIAL_GUIDE.md ---
 ${editorialGuide}
@@ -188,19 +188,19 @@ Output requirements:
 1. Return ONLY raw Markdown starting with YAML frontmatter enclosed by ---. Do NOT wrap output in triple backticks.
 2. Exact YAML frontmatter fields:
 id: weekly-${dateStr}
-slug: weekly-summary-${dateStr}
-category: Weekly Summary
-title: "Weekly Research Log: ${rangeStr}"
+slug: weekly-research-brief-${dateStr}
+category: Weekly Research Brief
+title: "Weekly Research Brief: ${rangeStr}"
 date: ${dateStr}
-lastVerified: TBD (Auto-generated)
+lastVerified: Initial Review (Filing Check Pending)
 tone: third-person
-tag: WEEKLY
+tag: BRIEF
 summary: "<one concise plain-English sentence under 20 words>"
 keyConclusion: "<one sentence, objective third-person, no hype>"
-keyMetric: "<one verified metric or event from headlines with [Official]/[Reported]/[Estimate] tag, or TBD>"
+keyMetric: "<one verified metric or event from headlines with [Official]/[Reported]/[Estimate] tag>"
 keyRisk: "<one concrete risk or unverified item>"
 
-3. Body sections in order:
+3. Body sections in order (do NOT include a Key Insights section, footer disclaimer, Last Verified line, or Self-Audit Summary in the body—the site renders those separately):
 ## 1. Weekly Signal Table
 (Markdown table with columns: Date | Topic | Headline / Development | Impact Area | Status)
 Use ONLY [Official], [Reported], or [Estimate] tags. Do not invent numbers, dates, or customer names.
@@ -212,13 +212,14 @@ Use ONLY [Official], [Reported], or [Estimate] tags. Do not invent numbers, date
 (2-4 concrete checkpoints or verification gaps.)
 
 ## Sources & Verification
-- Include the collected RSS source names and publication dates.
-- End with exact line: Last Verified: TBD (Auto-generated)
+- List the collected RSS source names and publication dates.
+- Do NOT mention "auto-generated", "AI", "Gemini", or "automation" anywhere in the output.
 `;
 
   let markdown = await callGemini(prompt);
-  // Strip accidental code fences if the model included them
+  // Strip accidental code fences or trailing Self-Audit blocks if the model included them
   markdown = markdown.replace(/^```(?:markdown|md)?\r?\n/i, '').replace(/\r?\n```$/, '').trim();
+  markdown = markdown.replace(/\r?\n---\r?\n###\s*Self-Audit Summary[\s\S]*$/i, '').trim();
 
   if (!markdown.startsWith('---')) {
     throw new Error('Generated weekly output did not start with YAML frontmatter.');
@@ -229,7 +230,7 @@ Use ONLY [Official], [Reported], or [Estimate] tags. Do not invent numbers, date
   const outputPath = path.join(outputDir, `${dateStr}-weekly-summary.md`);
 
   await fs.writeFile(outputPath, `${markdown}\n`, 'utf8');
-  console.log(`Saved weekly summary to ${outputPath} (${newsItems.length} RSS items processed).`);
+  console.log(`Saved Weekly Research Brief to ${outputPath} (${newsItems.length} RSS items processed).`);
 }
 
 main().catch((err) => {

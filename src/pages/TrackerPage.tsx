@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, RefreshCw } from 'lucide-react';
+import { Calendar, FileText } from 'lucide-react';
 import { getArticlesByCategory, weeklyArticles } from '../lib/content';
 import { ArticleView } from '../components/ArticleView';
 import { ArticleTable } from '../components/ArticleTable';
@@ -13,30 +13,30 @@ export const TrackerPage: React.FC = () => {
       {/* Primary Earnings & Milestone Tracker */}
       {primaryTracker && <ArticleView article={primaryTracker} />}
 
-      {/* Auto-generated Weekly Summary Archive */}
+      {/* Weekly Research Brief Archive */}
       <section className="border-t border-[#DBE3EC] bg-[#F8FAFC] py-10">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="mb-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <div className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold tracking-wider text-[#0068B5] uppercase">
-                <RefreshCw className="h-3.5 w-3.5" />
-                Automated Weekly Log
+                <FileText className="h-3.5 w-3.5" />
+                INTC Research Notes
               </div>
               <h2 className="mt-1 text-xl font-bold tracking-tight text-[#0B1F3A]">
-                Weekly Summary Feed
+                Weekly Research Briefs
               </h2>
               <p className="mt-1 text-xs text-slate-600">
-                Populated automatically from <span className="font-mono">src/content/weekly/</span>{' '}
-                every Monday at 08:00 KST via GitHub Actions and Gemini API.
+                Chronological field notes covering foundry execution, advanced packaging, server
+                CPU demand, and primary disclosures.
               </p>
             </div>
-            <div className="inline-flex items-center gap-1.5 rounded-[4px] border border-amber-600/30 bg-amber-50 px-2.5 py-1.5 font-mono text-[11px] text-amber-800">
-              <Clock className="h-3.5 w-3.5" />
-              Schedule: Mon 08:00 KST
+            <div className="inline-flex items-center gap-1.5 rounded-[4px] border border-[#0068B5]/25 bg-white px-2.5 py-1.5 font-mono text-[11px] text-[#0B1F3A]">
+              <Calendar className="h-3.5 w-3.5 text-[#0068B5]" />
+              Cadence: Weekly
             </div>
           </div>
 
-          <ArticleTable articles={weeklyArticles} caption="Weekly Digests (Auto-Generated)" />
+          <ArticleTable articles={weeklyArticles} caption="Weekly Research Brief Archive" />
         </div>
       </section>
     </div>

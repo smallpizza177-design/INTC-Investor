@@ -1,6 +1,6 @@
 # EDITORIAL_GUIDE.md — INTC Investor Research Standards
 
-Every article, data note, and automated weekly summary in this repository must follow a strict **2-stage publishing workflow**:
+Every article, data note, and weekly research brief in this repository must follow a strict **2-stage publishing workflow**:
 
 1. **Stage 1 — Draft**: Gather verified facts, primary filings, and dated technical disclosures. Draft the content using the fixed article structure.
 2. **Stage 2 — Self-Audit & Fact-Check**: Run the rules in Sections A–D below before committing or publishing. Revise until every violation is removed.
@@ -9,7 +9,7 @@ Every article, data note, and automated weekly summary in this repository must f
 
 ## A. Split Tone
 
-- **Analysis & Data Articles** (`Foundry`, `Packaging`, `AI CPU`, `Tracker`, `Weekly Summary`):
+- **Analysis & Data Articles** (`Foundry`, `Packaging`, `AI CPU`, `Tracker`, `Weekly Research Brief`):
   - Objective third-person voice.
   - Dry, factual, engineering-datasheet style.
   - No emotion, hype, rhetorical questions, or exclamation marks.

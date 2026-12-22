@@ -3,7 +3,7 @@ export type ArticleCategory =
   | 'Foundry & Tech'
   | 'AI CPU & Spillover'
   | 'Valuation & Tracker'
-  | 'Weekly Summary';
+  | 'Weekly Research Brief';
 
 export interface ArticleFrontmatter {
   id: string;
