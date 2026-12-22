@@ -4,6 +4,7 @@ import { getArticlesByCategory, weeklyArticles } from '../lib/content';
 import { ArticleView } from '../components/ArticleView';
 import { ArticleTable } from '../components/ArticleTable';
 import { ProjectionSection } from '../components/ProjectionSection';
+import { RumorsSection } from '../components/RumorsSection';
 
 export const TrackerPage: React.FC = () => {
   const trackerNotes = getArticlesByCategory('Valuation & Tracker');
@@ -45,6 +46,11 @@ export const TrackerPage: React.FC = () => {
           <ArticleTable articles={weeklyArticles} caption="Weekly Research Brief Archive" />
         </div>
       </section>
+
+      {/* Market Chatter / Unverified Rumors */}
+      <div className="border-t border-[#DBE3EC] bg-white">
+        <RumorsSection compact />
+      </div>
     </div>
   );
 };

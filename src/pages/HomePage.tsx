@@ -5,6 +5,7 @@ import { allArticles, weeklyArticles } from '../lib/content';
 import { ArticleTable } from '../components/ArticleTable';
 import { StatusBadge } from '../components/StatusBadge';
 import { ProjectionSection } from '../components/ProjectionSection';
+import { RumorsSection } from '../components/RumorsSection';
 import type { ArticleCategory } from '../types/content';
 
 const KPI_STRIP = [
@@ -224,6 +225,9 @@ export const HomePage: React.FC = () => {
 
         <ArticleTable articles={filteredArticles} />
       </section>
+
+      {/* Market Chatter / Unverified Rumors */}
+      <RumorsSection />
     </div>
   );
 };
