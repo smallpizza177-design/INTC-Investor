@@ -3,6 +3,7 @@ import { Calendar, FileText } from 'lucide-react';
 import { getArticlesByCategory, weeklyArticles } from '../lib/content';
 import { ArticleView } from '../components/ArticleView';
 import { ArticleTable } from '../components/ArticleTable';
+import { ProjectionSection } from '../components/ProjectionSection';
 
 export const TrackerPage: React.FC = () => {
   const trackerNotes = getArticlesByCategory('Valuation & Tracker');
@@ -12,6 +13,11 @@ export const TrackerPage: React.FC = () => {
     <div>
       {/* Primary Earnings & Milestone Tracker */}
       {primaryTracker && <ArticleView article={primaryTracker} />}
+
+      {/* Personal Projection Model */}
+      <div className="border-t border-[#DBE3EC] bg-white">
+        <ProjectionSection compact />
+      </div>
 
       {/* Weekly Research Brief Archive */}
       <section className="border-t border-[#DBE3EC] bg-[#F8FAFC] py-10">

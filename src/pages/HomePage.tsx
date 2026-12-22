@@ -4,6 +4,7 @@ import { ArrowRight, Search, Shield, Cpu, Server, BarChart3 } from 'lucide-react
 import { allArticles, weeklyArticles } from '../lib/content';
 import { ArticleTable } from '../components/ArticleTable';
 import { StatusBadge } from '../components/StatusBadge';
+import { ProjectionSection } from '../components/ProjectionSection';
 import type { ArticleCategory } from '../types/content';
 
 const KPI_STRIP = [
@@ -174,6 +175,9 @@ export const HomePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Personal Projection Model */}
+      <ProjectionSection />
 
       {/* Archive Index Table */}
       <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
