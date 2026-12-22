@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rumor-2026-12-17-toray",
+    "date": "2026-12-17",
+    "source": "Trade Media / Supply-Chain Reports",
+    "claim": "Intel reportedly engaged Toray for bespoke AI-packaging bonding equipment.",
+    "status": "Tracking"
+  },
+  {
+    "id": "rumor-2026-12-16-tpu-v10",
+    "date": "2026-12-16",
+    "source": "Wccftech / Supply-Chain Reports",
+    "claim": "Google TPU v10 reportedly evaluated mixing Intel EMIB with TSMC CoWoS packaging.",
+    "status": "Unverified"
+  },
+  {
+    "id": "rumor-2026-10-15-foundry-customers",
+    "date": "2026-10-15",
+    "source": "BigGo / Industry Chatter",
+    "claim": "Market commentary speculated on potential future 18A-P or 14A foundry deals with Apple, Nvidia, or Broadcom.",
+    "status": "Unverified"
+  },
+  {
+    "id": "rumor-2026-10-09-gfhk-roadmap",
+    "date": "2026-10-09",
+    "source": "GFHK Note (circulated via X / NotebookCheck)",
+    "claim": "Circulated customer roadmap listed Amazon, Google, Qualcomm, Microsoft, and Nvidia as potential external foundry customers.",
+    "status": "Unverified"
+  }
+]

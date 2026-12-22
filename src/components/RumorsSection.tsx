@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageSquareWarning } from 'lucide-react';
+import { ExternalLink, MessageSquareWarning } from 'lucide-react';
 import { RUMOR_ITEMS, RUMORS_META, type RumorStatus } from '../data/rumors';
 
 const STATUS_STYLES: Record<RumorStatus, string> = {
@@ -83,10 +83,33 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
                       {item.date}
                     </td>
                     <td className="border-r border-[#DBE3EC] px-3.5 py-3 align-top font-mono text-[11px] text-[#0B1F3A]">
-                      {item.source}
+                      {item.url ? (
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-start gap-1 text-[#0068B5] hover:underline"
+                        >
+                          <span>{item.source}</span>
+                          <ExternalLink className="mt-0.5 h-3 w-3 shrink-0" />
+                        </a>
+                      ) : (
+                        item.source
+                      )}
                     </td>
                     <td className="border-r border-[#DBE3EC] px-3.5 py-3 align-top text-[13px] leading-snug text-slate-800">
-                      {item.claim}
+                      <span>{item.claim}</span>
+                      {item.url && (
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ml-2 inline-flex items-center gap-0.5 font-mono text-[11px] font-medium text-[#0068B5] hover:underline"
+                        >
+                          Link
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
+                      )}
                     </td>
                     <td className="px-3.5 py-3 align-top whitespace-nowrap">
                       <span
@@ -126,6 +149,17 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
                   {item.source}
                 </div>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-700">{item.claim}</p>
+                {item.url && (
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-1 font-mono text-[11px] font-medium text-[#0068B5] hover:underline"
+                  >
+                    View source
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                )}
               </div>
             ))
           )}

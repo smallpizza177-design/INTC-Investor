@@ -1,0 +1,43 @@
+name: Update INTC Market Chatter Log
+
+on:
+  schedule:
+    # Twice weekly: Monday & Thursday at 08:30 KST (Sunday & Wednesday 23:30 UTC)
+    - cron: '30 23 * * 0,3'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rumors:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch and update market chatter log
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: 'gemini-3.5-flash-lite'
+        run: node scripts/update-rumors.mjs
+
+      - name: Commit and push updated rumors.json
+        run: |
+          if [ -z "$(git status --porcelain src/data/rumors.json)" ]; then
+            echo "No new rumor entries to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/rumors.json
+          git commit -m "chore(rumors): update market chatter log ($(date -u +'%Y-%m-%d'))"
+          git push origin main
