@@ -1,11 +1,27 @@
 [
   {
+    "id": "rumor-2026-12-22-89514d41",
+    "date": "2026-12-22",
+    "source": "Digg",
+    "claim": "Tesla has reportedly held talks with Intel regarding chipmaking as a potential Terafab backup, according to reports from The Information.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QT2hCY1E0X0dmNmhZc2hFeEg2QVpTZ2pWaUdPVGNCNXZCaEFqQlBuc2lDd180cnNuemFwUFRtdjJXTXlP?oc=5"
+  },
+  {
     "id": "rumor-2026-12-22-china-ai-chips",
     "date": "2026-12-22",
     "source": "Reuters (via Investing.com)",
     "claim": "ByteDance, Alibaba, and Tencent reportedly made purchase commitments for over 2 million Intel Crescent Island AI chips amid Nvidia China shipment halts; no firm orders placed yet.",
     "status": "Tracking",
     "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
+  },
+  {
+    "id": "rumor-2026-12-21-5941063a",
+    "date": "2026-12-21",
+    "source": "stupidDOPE",
+    "claim": "Intel's Core Ultra Series 4 Nova Lake is reportedly scheduled to debut at CES 2027 on January 5.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWl5WDRLbXdBNmRsOUNacUxxaXFESDEyczlGRTByZmlOX0F5WWN6Zm0zdUVOXzZITm1EcnRYUk5icV9ZOEgyQXI1VERKUk9NbEJSQlJZUzk0SW14SFFEUFRUTEpaVWFlOHd5UXV6NWFINUVtcFk2cTIyVURJcjBYTHRB?oc=5"
   },
   {
     "id": "rumor-2026-12-18-ebe38354",
