@@ -3,6 +3,7 @@ import { Calendar, CheckCircle2, ExternalLink, FileSpreadsheet, ShieldCheck } fr
 import { QUARTERLY_REPORTS } from '../data/quarterly';
 import { PROJECTION_BANDS } from '../data/projection';
 import { StatusBadge } from '../components/StatusBadge';
+import { KofiSupportBar } from '../components/KofiSupportBar';
 
 const VERDICT_STYLES: Record<string, string> = {
   Beat: 'border-emerald-600/35 bg-emerald-50 text-emerald-800',
@@ -285,8 +286,11 @@ export const QuarterlyPage: React.FC = () => {
         </section>
       </div>
 
+      {/* Ko-fi Support Bar */}
+      <KofiSupportBar />
+
       {/* Footer Disclaimer */}
-      <footer className="mt-10 rounded-[6px] border border-[#DBE3EC] bg-[#F8FAFC] p-4">
+      <footer className="mt-6 rounded-[6px] border border-[#DBE3EC] bg-[#F8FAFC] p-4">
         <div className="flex flex-col gap-2 font-mono text-[11px] sm:flex-row sm:items-center sm:justify-between">
           <span className="text-slate-600">
             Published: {report.publishedAt} &middot; Release: {report.releaseDate}

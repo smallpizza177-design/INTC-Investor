@@ -5,6 +5,7 @@ import { Calendar, CheckCircle2, FileText, AlertTriangle, ArrowLeft } from 'luci
 import { Link } from 'react-router-dom';
 import type { Article } from '../types/content';
 import { StatusBadge } from './StatusBadge';
+import { KofiSupportBar } from './KofiSupportBar';
 
 interface ArticleViewProps {
   article: Article;
@@ -168,8 +169,11 @@ export const ArticleView: React.FC<ArticleViewProps> = ({ article, showBackLink 
         </ReactMarkdown>
       </div>
 
+      {/* Ko-fi Support Bar */}
+      <KofiSupportBar />
+
       {/* Fixed Footer Metadata & Disclaimer */}
-      <footer className="mt-10 rounded-[6px] border border-[#DBE3EC] bg-[#F8FAFC] p-4">
+      <footer className="mt-6 rounded-[6px] border border-[#DBE3EC] bg-[#F8FAFC] p-4">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="font-mono text-[11px] text-slate-600">
             Last Verified:{' '}

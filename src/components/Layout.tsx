@@ -121,8 +121,21 @@ export const Layout: React.FC = () => {
             <p className="font-mono text-[11px] font-medium text-white">
               Not financial advice. Personal research log.
             </p>
-            <p className="mt-1 text-[11px] text-slate-400">
-              Editorial standard: <span className="font-mono">EDITORIAL_GUIDE.md</span>
+            <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-400 sm:justify-end">
+              <span>
+                Editorial standard: <span className="font-mono">EDITORIAL_GUIDE.md</span>
+              </span>
+              <span aria-hidden="true" className="text-slate-600">
+                &middot;
+              </span>
+              <a
+                href="https://ko-fi.com/sjjs_tools"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-[11px] text-slate-300 transition-colors hover:text-[#00C7FD] hover:underline"
+              >
+                Support on Ko-fi &#9749;
+              </a>
             </p>
           </div>
         </div>
