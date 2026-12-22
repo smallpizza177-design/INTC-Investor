@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2026-12-22-707efeba",
+    "date": "2026-12-22",
+    "source": "Wccftech",
+    "claim": "Intel reportedly added native FP8 support to next-generation Xe3 graphics in Mesa code, preparing Nova Lake-P and Crescent Island architectures for upcoming AI workloads.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3JSWlV0MDEzaWtrZ290MFlYRXhfanBOSXBsOGNuNzVXb2R1ZlM0aUU4bHZQdWtiZjVZLUF3SFhvSlRfY1I4WjhIMlR3Tm9FMk9yNnFGZjZ6ZTk3MVJUa3FLTlU2UTBXMHR2QXZiRUs0U1RhQ0ZnQ1lndUdMXzVXMVFjTmFWQTdibWdFWjNKZTLSAZYBQVVfeXFMTXR6RE15RzJlYTlSb1dOdkdxUW5pcHViZi1tLWdwSDZ0WmFvdXJkMi1ERXdKUW16QlRET1VNWm15Vng2aWVtVGM0YXJEenVtNU5oM2o4MmhZdkJFV0RsdlFnSE80Si1YR0lBNm54dDBKVXpNM1FWQXM2c2VJN0xGbzljUDlwQm9kWkJ1UWtURFRqV1hKSFVR?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-22-c6c9d882",
+    "date": "2026-12-22",
+    "source": "Military Aerospace",
+    "claim": "The Pentagon reportedly awarded six companies contracts for domestic semiconductor foundry access, supporting domestic manufacturing capabilities.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFA5d3dJUmU1ZnZBV0dGME1JZjNMaXlfYWs0ekwzQXJYOWRHd0c3ZExtYlpLSUVTQ3NZLWVwcGtrTTlOVEQyQ09VZVpuTWlQcW9wUUxmTFhKVWl5bENTTmNTUUZ1eVNSRXd0bXh6X0YxRHdKNWZ1ZTNmaER6WnNVUDZ6NUxxb0c1Y1VxWTdGQkJuRElibjdQeGlzN0hQc3hVTXdWUWhKUFprak9oMkY2RUZyN1N4Y05uV3J4Z0REWWVEZVhIMHF3ZFRjTU9JUVpwVjFSTUdDdmN0Zw?oc=5"
+  },
+  {
     "id": "rumor-2026-12-22-89514d41",
     "date": "2026-12-22",
     "source": "Digg",
