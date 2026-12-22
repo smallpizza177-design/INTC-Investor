@@ -1,0 +1,194 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+
+const RSS_FEEDS = [
+  'https://news.google.com/rss/search?q=Intel+INTC+OR+%22Intel+18A%22+OR+%22Intel+14A%22+when:7d&hl=en-US&gl=US&ceid=US:en',
+  'https://news.google.com/rss/search?q=Intel+EMIB+OR+PowerVia+OR+%22Xeon+6%22+AI+when:7d&hl=en-US&gl=US&ceid=US:en',
+  'https://news.google.com/rss/search?q=TSMC+N2+OR+CoWoS+Intel+Foundry+when:7d&hl=en-US&gl=US&ceid=US:en',
+];
+
+function decodeXmlEntities(text) {
+  return text
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .trim();
+}
+
+function parseRssItems(xml, maxItems = 12) {
+  const items = [];
+  const itemMatches = xml.match(/<item>[\s\S]*?<\/item>/g) || [];
+  const sevenDaysAgo = Date.now() - 7 * 24 * 60 * 60 * 1000;
+
+  for (const block of itemMatches) {
+    const titleMatch = block.match(/<title>([\s\S]*?)<\/title>/);
+    const linkMatch = block.match(/<link>([\s\S]*?)<\/link>/);
+    const dateMatch = block.match(/<pubDate>([\s\S]*?)<\/pubDate>/);
+    const sourceMatch = block.match(/<source[^>]*>([\s\S]*?)<\/source>/);
+
+    if (!titleMatch) continue;
+    const pubDate = dateMatch ? new Date(dateMatch[1].trim()) : null;
+    if (pubDate && !Number.isNaN(pubDate.getTime()) && pubDate.getTime() < sevenDaysAgo) {
+      continue;
+    }
+
+    items.push({
+      title: decodeXmlEntities(titleMatch[1]),
+      link: linkMatch ? decodeXmlEntities(linkMatch[1]) : '',
+      pubDate: pubDate && !Number.isNaN(pubDate.getTime()) ? pubDate.toISOString().slice(0, 10) : 'TBD',
+      source: sourceMatch ? decodeXmlEntities(sourceMatch[1]) : 'RSS',
+    });
+
+    if (items.length >= maxItems) break;
+  }
+
+  return items;
+}
+
+async function fetchRecentNews() {
+  const seen = new Set();
+  const collected = [];
+
+  for (const url of RSS_FEEDS) {
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': 'INTC-Investor-Research-Bot/1.0' },
+      });
+      if (!res.ok) continue;
+      const xml = await res.text();
+      for (const item of parseRssItems(xml)) {
+        const key = item.title.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key);
+        collected.push(item);
+      }
+    } catch (err) {
+      console.warn(`Feed fetch skipped (${url}):`, err.message);
+    }
+  }
+
+  return collected.slice(0, 25);
+}
+
+function formatDateIso(date) {
+  return date.toISOString().slice(0, 10);
+}
+
+async function callGemini(prompt) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`;
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      generationConfig: {
+        temperature: 0.2,
+        maxOutputTokens: 2048,
+      },
+    }),
+  });
+
+  if (!response.ok) {
+    const errorText = await response.text();
+    throw new Error(`Gemini API error (${response.status}): ${errorText}`);
+  }
+
+  const data = await response.json();
+  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!text) {
+    throw new Error('Gemini API returned empty content.');
+  }
+  return text.trim();
+}
+
+async function main() {
+  if (!GEMINI_API_KEY) {
+    throw new Error('Missing GEMINI_API_KEY environment variable.');
+  }
+
+  const rootDir = process.cwd();
+  const editorialGuide = await fs.readFile(path.join(rootDir, 'EDITORIAL_GUIDE.md'), 'utf8');
+  const newsItems = await fetchRecentNews();
+
+  const today = new Date();
+  const weekStart = new Date(today.getTime() - 6 * 24 * 60 * 60 * 1000);
+  const dateStr = formatDateIso(today);
+  const rangeStr = `${formatDateIso(weekStart)} to ${dateStr}`;
+
+  const newsBlock =
+    newsItems.length > 0
+      ? newsItems
+          .map((item, idx) => `${idx + 1}. [${item.pubDate}] (${item.source}) ${item.title} — ${item.link}`)
+          .join('\n')
+      : 'No verified RSS headlines collected in the past 7 days. Mark items as TBD where appropriate.';
+
+  const prompt = `
+You are an objective semiconductor equity research archivist writing the weekly INTC Investor summary.
+Follow EDITORIAL_GUIDE.md strictly. Use a 2-step internal process: (1) Draft, (2) Self-Audit & Fact-Check before returning ONLY the final Markdown file content.
+
+--- EDITORIAL_GUIDE.md ---
+${editorialGuide}
+--- END GUIDE ---
+
+Collected public RSS headlines (${rangeStr}):
+${newsBlock}
+
+Output requirements:
+1. Return ONLY raw Markdown starting with YAML frontmatter enclosed by ---. Do NOT wrap output in triple backticks.
+2. Exact YAML frontmatter fields:
+id: weekly-${dateStr}
+slug: weekly-summary-${dateStr}
+category: Weekly Summary
+title: "Weekly Research Log: ${rangeStr}"
+date: ${dateStr}
+lastVerified: TBD (Auto-generated)
+tone: third-person
+tag: WEEKLY
+summary: "<one concise plain-English sentence under 20 words>"
+keyConclusion: "<one sentence, objective third-person, no hype>"
+keyMetric: "<one verified metric or event from headlines with [Official]/[Reported]/[Estimate] tag, or TBD>"
+keyRisk: "<one concrete risk or unverified item>"
+
+3. Body sections in order:
+## 1. Weekly Signal Table
+(Markdown table with columns: Date | Topic | Headline / Development | Impact Area | Status)
+Use ONLY [Official], [Reported], or [Estimate] tags. Do not invent numbers, dates, or customer names.
+
+## 2. Foundry, Packaging & AI CPU Notes
+(Short, objective third-person bullet points under 20 words per sentence. No AI clichés. No "will", "guaranteed", "inevitable", "buy", "sell", or price targets.)
+
+## Watchpoints / Bear Case
+(2-4 concrete checkpoints or verification gaps.)
+
+## Sources & Verification
+- Include the collected RSS source names and publication dates.
+- End with exact line: Last Verified: TBD (Auto-generated)
+`;
+
+  let markdown = await callGemini(prompt);
+  // Strip accidental code fences if the model included them
+  markdown = markdown.replace(/^```(?:markdown|md)?\r?\n/i, '').replace(/\r?\n```$/, '').trim();
+
+  if (!markdown.startsWith('---')) {
+    throw new Error('Generated weekly output did not start with YAML frontmatter.');
+  }
+
+  const outputDir = path.join(rootDir, 'src', 'content', 'weekly');
+  await fs.mkdir(outputDir, { recursive: true });
+  const outputPath = path.join(outputDir, `${dateStr}-weekly-summary.md`);
+
+  await fs.writeFile(outputPath, `${markdown}\n`, 'utf8');
+  console.log(`Saved weekly summary to ${outputPath} (${newsItems.length} RSS items processed).`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

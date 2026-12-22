@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS / Home directory files
+.DS_Store
+.vscode/
+.idea/
+.android/
+.gemini/
+.gradle/
+.npm/
+.bash_logout
+.bashrc
+.profile

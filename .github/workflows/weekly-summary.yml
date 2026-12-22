@@ -1,0 +1,43 @@
+name: Weekly INTC Research Summary
+
+on:
+  schedule:
+    # Every Monday at 08:00 KST (Sunday 23:00 UTC)
+    - cron: '0 23 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-weekly-summary:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate weekly summary markdown
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: 'gemini-2.5-flash'
+        run: node scripts/generate-weekly.mjs
+
+      - name: Commit and push weekly summary
+        run: |
+          if [ -z "$(git status --porcelain src/content/weekly/)" ]; then
+            echo "No new weekly summary changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/weekly/
+          git commit -m "docs(weekly): add auto-generated INTC summary ($(date -u +'%Y-%m-%d'))"
+          git push origin main
