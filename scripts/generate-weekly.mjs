@@ -152,6 +152,59 @@ async function callGemini(prompt) {
   return text;
 }
 
+const SITE_URL = 'https://intc-investor.vercel.app';
+
+async function updateSitemap(rootDir, slug, dateStr) {
+  const sitemapPath = path.join(rootDir, 'public', 'sitemap.xml');
+  const loc = `${SITE_URL}/articles/${slug}`;
+
+  let sitemap;
+  try {
+    sitemap = await fs.readFile(sitemapPath, 'utf8');
+  } catch (err) {
+    console.warn(`Sitemap update skipped (unable to read ${sitemapPath}):`, err.message);
+    return;
+  }
+
+  const escapedLoc = loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const existingUrlRegex = new RegExp(
+    `(<url>[\\s\\S]*?<loc>${escapedLoc}</loc>[\\s\\S]*?<lastmod>)[^<]*(</lastmod>[\\s\\S]*?</url>)`,
+  );
+
+  if (existingUrlRegex.test(sitemap)) {
+    const updated = sitemap.replace(existingUrlRegex, `$1${dateStr}$2`);
+    if (updated !== sitemap) {
+      await fs.writeFile(sitemapPath, updated, 'utf8');
+      console.log(`Updated lastmod in sitemap.xml for ${loc}`);
+    } else {
+      console.log(`Sitemap entry already up to date for ${loc}`);
+    }
+    return;
+  }
+
+  if (sitemap.includes(`<loc>${loc}</loc>`)) {
+    console.log(`Sitemap already contains ${loc}`);
+    return;
+  }
+
+  if (!sitemap.includes('</urlset>')) {
+    throw new Error('public/sitemap.xml is missing closing </urlset> tag.');
+  }
+
+  const entry = [
+    '  <url>',
+    `    <loc>${loc}</loc>`,
+    `    <lastmod>${dateStr}</lastmod>`,
+    '    <changefreq>monthly</changefreq>',
+    '    <priority>0.7</priority>',
+    '  </url>',
+  ].join('\n');
+
+  const updated = sitemap.replace('</urlset>', `${entry}\n</urlset>`);
+  await fs.writeFile(sitemapPath, updated, 'utf8');
+  console.log(`Added new weekly entry to sitemap.xml: ${loc}`);
+}
+
 async function main() {
   if (!GEMINI_API_KEY) {
     throw new Error('Missing GEMINI_API_KEY environment variable.');
@@ -231,6 +284,10 @@ Use ONLY [Official], [Reported], or [Estimate] tags. Do not invent numbers, date
 
   await fs.writeFile(outputPath, `${markdown}\n`, 'utf8');
   console.log(`Saved Weekly Research Brief to ${outputPath} (${newsItems.length} RSS items processed).`);
+
+  const slugMatch = markdown.match(/^slug:\s*['"]?([^'"\r\n]+)['"]?\s*$/m);
+  const slug = slugMatch ? slugMatch[1].trim() : `weekly-research-brief-${dateStr}`;
+  await updateSitemap(rootDir, slug, dateStr);
 }
 
 main().catch((err) => {
