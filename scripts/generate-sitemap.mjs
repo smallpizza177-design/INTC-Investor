@@ -13,6 +13,7 @@ const STATIC_ROUTES = [
   { loc: '/foundry', changefreq: 'weekly', priority: '0.9' },
   { loc: '/ai-cpu', changefreq: 'weekly', priority: '0.8' },
   { loc: '/tracker', changefreq: 'weekly', priority: '0.9' },
+  { loc: '/quarterly', changefreq: 'monthly', priority: '0.9' },
   { loc: '/about', changefreq: 'monthly', priority: '0.6' },
 ];
 

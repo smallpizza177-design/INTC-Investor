@@ -1,0 +1,150 @@
+[
+  {
+    "id": "2026-Q3",
+    "quarter": "Q3 2026",
+    "periodEnded": "2026-09-26",
+    "releaseDate": "2026-10-29",
+    "publishedAt": "2026-12-22",
+    "headline": "DCAI Surges 78% YoY; Q4 Guidance Resets on PC Inventory and Fab 28 Outage",
+    "summary": "Intel exceeded Q3 2026 guidance on revenue, gross margin, and EPS as data-center demand accelerated, while soft Q4 2026 guidance reflected client inventory digestion, substrate limits, and a temporary Fab 28 disruption.",
+    "overallVerdict": "Mixed — Strong Q3 Execution, Soft Q4 Reset",
+    "qualityGate": {
+      "passed": true,
+      "checkedAt": "2026-12-22",
+      "notes": "Verified against Intel Q3 2026 Form 8-K earnings release and call transcript coverage."
+    },
+    "metrics": [
+      {
+        "metric": "Total Revenue",
+        "guidance": "$15.8B – $16.8B",
+        "actual": "$16.5B (+21% YoY)",
+        "nextQuarter": "$15.0B – $16.0B",
+        "verdict": "Beat",
+        "status": "[Official]"
+      },
+      {
+        "metric": "GAAP Gross Margin",
+        "guidance": "41.0%",
+        "actual": "43.0%",
+        "nextQuarter": "37.1%",
+        "verdict": "Beat",
+        "status": "[Official]"
+      },
+      {
+        "metric": "Non-GAAP Gross Margin",
+        "guidance": "N/A (Pending official filing)",
+        "actual": "44.1%",
+        "nextQuarter": "38.0%",
+        "verdict": "Beat",
+        "status": "[Official]"
+      },
+      {
+        "metric": "GAAP Diluted EPS",
+        "guidance": "$0.31",
+        "actual": "$0.60",
+        "nextQuarter": "$0.10",
+        "verdict": "Beat",
+        "status": "[Official]"
+      },
+      {
+        "metric": "Non-GAAP Diluted EPS",
+        "guidance": "$0.38",
+        "actual": "$0.52",
+        "nextQuarter": "$0.25",
+        "verdict": "Beat",
+        "status": "[Official]"
+      },
+      {
+        "metric": "Operating Cash Flow (9M 2026)",
+        "guidance": "—",
+        "actual": "$13.2B (vs. $5.4B YoY)",
+        "nextQuarter": "N/A (Pending official filing)",
+        "verdict": "N/A",
+        "status": "[Official]"
+      }
+    ],
+    "segments": [
+      {
+        "name": "Client Computing & Physical AI (CCPG)",
+        "revenue": "$8.1B",
+        "change": "-5% YoY / -9% QoQ",
+        "commentary": "Softened due to higher memory prices, tighter IT budgets, and PC inventory digestion. Management guided Q4 client revenue down more than 20% sequentially.",
+        "status": "[Official]"
+      },
+      {
+        "name": "Data Center & AI (DCAI)",
+        "revenue": "$7.3B",
+        "change": "+78% YoY / +17% QoQ",
+        "commentary": "Strongest data-center revenue growth in 15 years driven by agentic AI host CPU demand. Q4 guided up mid-teens % sequentially amid tight supply.",
+        "status": "[Official]"
+      },
+      {
+        "name": "Intel Foundry",
+        "revenue": "$6.7B (incl. intersegment)",
+        "change": "+58% YoY / +16% QoQ",
+        "commentary": "Operating loss narrowed by $236M sequentially to $1.9B. External customer revenue remains a small share of total foundry sales.",
+        "status": "[Reported]"
+      }
+    ],
+    "callTakeaways": [
+      {
+        "topic": "18A / 14A Progress",
+        "detail": "Management noted Intel 18A unit costs declined roughly 40% since Q1 2026. Intel 18A-P entered risk production in June 2026, and the company reaffirmed its commitment to completing 14A.",
+        "status": "[Reported]"
+      },
+      {
+        "topic": "Server CPU Supply",
+        "detail": "Finished-goods inventory is largely depleted. Management expects server CPU supply constraints to persist into 2027, with planned substrate capacity expansion (~40%) ramping in H2 2027.",
+        "status": "[Reported]"
+      },
+      {
+        "topic": "Fab 28 Disruption",
+        "detail": "An outage at Fab 28 in Israel reduced Q4 2026 guidance by an estimated $300M in revenue and roughly 200 bps in gross margin, mainly affecting 10nm server products.",
+        "status": "[Reported]"
+      },
+      {
+        "topic": "CapEx & Cash Flow",
+        "detail": "Full-year 2026 gross CapEx outlook held near $20B. Management framed 2027 as an elevated investment year to support capacity expansion and leading-edge node ramps.",
+        "status": "[Reported]"
+      },
+      {
+        "topic": "Balance Sheet",
+        "detail": "Cash and short-term investments totaled $54.0B against $50.1B in total debt as of September 26, 2026.",
+        "status": "[Official]"
+      }
+    ],
+    "valuationCheck": {
+      "referencePriceNote": "Post-earnings selloff moved shares into the low-$50s to high-$50s range in Nov–Dec 2026 (~5.3x trailing sales at $59.66).",
+      "bandAssessment": "Accumulation Zone ($48 – $60)",
+      "rationale": "Q3 DCAI momentum (+78% YoY) supports the long-term thesis, while the Q4 margin reset (37.1% GAAP GM) and heavy 2027 CapEx keep shares pinned near the lower reference band. Moving toward the Base Case ($85 – $91) requires sequential gross margin recovery above 40% and verified external foundry volume on 18A-P / EMIB. Reaching the Trim / Overshoot Zone ($130 – $142+) would likely require multiple expansion backed by sustained external customer wins.",
+      "watchpoints": [
+        "Q4 2026 actual GAAP/Non-GAAP gross margin versus 37.1% / 38.0% guidance.",
+        "Updates on Fab 28 recovery and Q1 2027 revenue impact.",
+        "Named tier-1 external customer tape-out disclosures for 18A-P, EMIB-T, and 14A."
+      ]
+    },
+    "sources": [
+      {
+        "title": "Intel Reports Third-Quarter 2026 Financial Results (Form 8-K)",
+        "outlet": "SEC EDGAR / Intel IR",
+        "date": "2026-10-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm",
+        "status": "[Official]"
+      },
+      {
+        "title": "Intel Reports Third-Quarter 2026 Financial Results (Press Release)",
+        "outlet": "Intel Investor Relations",
+        "date": "2026-10-29",
+        "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+        "status": "[Official]"
+      },
+      {
+        "title": "Intel Q3 2026 Earnings Call Summary: DCAI Growth and Q4 Guidance",
+        "outlet": "TradingKey",
+        "date": "2026-10-29",
+        "url": "https://www.tradingkey.com/news/transcripts/262256124-tradingkey",
+        "status": "[Reported]"
+      }
+    ]
+  }
+]

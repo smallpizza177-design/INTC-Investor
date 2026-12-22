@@ -9,6 +9,7 @@ import { AiCpuPage } from './pages/AiCpuPage';
 import { TrackerPage } from './pages/TrackerPage';
 import { AboutPage } from './pages/AboutPage';
 import { ArticleDetailPage } from './pages/ArticleDetailPage';
+import { QuarterlyPage } from './pages/QuarterlyPage';
 
 export const App: React.FC = () => {
   return (
@@ -20,6 +21,7 @@ export const App: React.FC = () => {
           <Route path="/foundry" element={<FoundryPage />} />
           <Route path="/ai-cpu" element={<AiCpuPage />} />
           <Route path="/tracker" element={<TrackerPage />} />
+          <Route path="/quarterly" element={<QuarterlyPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/articles/:slug" element={<ArticleDetailPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

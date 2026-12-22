@@ -103,6 +103,12 @@ export const HomePage: React.FC = () => {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
+                to="/quarterly"
+                className="inline-flex items-center gap-2 rounded-[4px] border border-[#00C7FD]/40 bg-[#07162B] px-4 py-2.5 text-sm font-medium text-[#00C7FD] transition-colors hover:bg-[#0068B5]/30"
+              >
+                Quarterly Deep Dive
+              </Link>
+              <Link
                 to="/tracker"
                 className="inline-flex items-center gap-2 rounded-[4px] border border-white/25 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
               >
