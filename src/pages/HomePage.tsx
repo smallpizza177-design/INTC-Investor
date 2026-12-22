@@ -6,6 +6,7 @@ import { ArticleTable } from '../components/ArticleTable';
 import { StatusBadge } from '../components/StatusBadge';
 import { ProjectionSection } from '../components/ProjectionSection';
 import { RumorsSection } from '../components/RumorsSection';
+import { IntelIndex } from '../components/IntelIndex';
 import type { ArticleCategory } from '../types/content';
 
 const KPI_STRIP = [
@@ -117,8 +118,11 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
+          {/* Minimal INTC Thesis Index Gauge */}
+          <IntelIndex />
+
           {/* KPI Strip */}
-          <div className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-[6px] border border-[#1E3A5F] bg-[#1E3A5F] sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-[6px] border border-[#1E3A5F] bg-[#1E3A5F] sm:grid-cols-2 lg:grid-cols-5">
             {KPI_STRIP.map((kpi) => (
               <div key={kpi.label} className="bg-[#07162B] p-4">
                 <div className="flex items-center justify-between gap-2">

@@ -24,6 +24,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Update INTC latest close price
+        run: node scripts/update-price.mjs
+
       - name: Run quality-gated quarterly check
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -37,14 +40,14 @@ jobs:
           fi
           node scripts/generate-sitemap.mjs
 
-      - name: Commit and push quarterly report
+      - name: Commit and push updates
         run: |
-          if [ -z "$(git status --porcelain src/data/quarterly.json public/sitemap.xml)" ]; then
-            echo "No new quarterly deep-dive report to commit."
+          if [ -z "$(git status --porcelain src/data/price.json src/data/quarterly.json public/sitemap.xml)" ]; then
+            echo "No new price or quarterly deep-dive updates to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/quarterly.json public/sitemap.xml
-          git commit -m "docs(quarterly): publish verified earnings deep dive ($(date -u +'%Y-%m-%d'))"
+          git add src/data/price.json src/data/quarterly.json public/sitemap.xml
+          git commit -m "chore(data): refresh INTC close price and quarterly check ($(date -u +'%Y-%m-%d'))"
           git push origin main
