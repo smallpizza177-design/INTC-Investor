@@ -1,0 +1,40 @@
+name: Update INTC Close Price
+
+on:
+  schedule:
+    # Tuesday-Saturday at 07:00 KST (Monday-Friday 22:00 UTC, after US market close)
+    - cron: '0 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-price:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest INTC close price
+        run: node scripts/update-price.mjs
+
+      - name: Commit and push updated price.json
+        run: |
+          if [ -z "$(git status --porcelain src/data/price.json)" ]; then
+            echo "No INTC price changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/price.json
+          git commit -m "chore(price): update INTC latest close ($(date -u +'%Y-%m-%d'))"
+          git push origin main
