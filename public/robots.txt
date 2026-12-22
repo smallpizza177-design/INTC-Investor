@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://intcinvestor.example.com/sitemap.xml
+Sitemap: https://intc-investor.vercel.app/sitemap.xml
