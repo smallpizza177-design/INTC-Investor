@@ -32,7 +32,7 @@ export const IntelIndex: React.FC = () => {
   return (
     <div
       aria-label="INTC Thesis Index"
-      className="mt-8 rounded-[6px] border border-[#1E3A5F] bg-[#07162B]/90 px-5 py-4"
+      className="flex h-full flex-col justify-center rounded-[6px] border border-[#1E3A5F] bg-[#07162B]/90 px-5 py-4"
     >
       <div className="mb-3 flex items-center justify-between">
         <h2 className="font-mono text-[11px] font-semibold tracking-wider text-slate-200 uppercase">

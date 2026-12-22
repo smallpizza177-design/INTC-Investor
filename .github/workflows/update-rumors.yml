@@ -2,8 +2,8 @@ name: Update INTC Market Chatter Log
 
 on:
   schedule:
-    # Twice weekly: Monday & Thursday at 08:30 KST (Sunday & Wednesday 23:30 UTC)
-    - cron: '30 23 * * 0,3'
+    # Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC / 09:00, 15:00, 21:00, 03:00 KST)
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:

@@ -7,6 +7,7 @@ import { StatusBadge } from '../components/StatusBadge';
 import { ProjectionSection } from '../components/ProjectionSection';
 import { RumorsSection } from '../components/RumorsSection';
 import { IntelIndex } from '../components/IntelIndex';
+import { TradingViewMiniChart } from '../components/TradingViewMiniChart';
 import type { ArticleCategory } from '../types/content';
 
 const KPI_STRIP = [
@@ -118,8 +119,11 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
 
-          {/* Minimal INTC Thesis Index Gauge */}
-          <IntelIndex />
+          {/* Thesis Index Gauge + TradingView Mini Chart */}
+          <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-[1fr_360px]">
+            <IntelIndex />
+            <TradingViewMiniChart symbol="NASDAQ:INTC" />
+          </div>
 
           {/* KPI Strip */}
           <div className="mt-6 grid grid-cols-1 gap-px overflow-hidden rounded-[6px] border border-[#1E3A5F] bg-[#1E3A5F] sm:grid-cols-2 lg:grid-cols-5">
