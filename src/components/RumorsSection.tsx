@@ -1,6 +1,8 @@
-import React from 'react';
-import { ExternalLink, MessageSquareWarning } from 'lucide-react';
+import React, { useMemo, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, ExternalLink, MessageSquareWarning } from 'lucide-react';
 import { RUMOR_ITEMS, RUMORS_META, type RumorStatus } from '../data/rumors';
+
+const ITEMS_PER_PAGE = 5;
 
 const STATUS_STYLES: Record<RumorStatus, string> = {
   Unverified: 'border-amber-500/40 bg-amber-50 text-amber-800',
@@ -14,11 +16,41 @@ interface RumorsSectionProps {
 }
 
 export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false }) => {
+  const sectionRef = useRef<HTMLElement>(null);
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalItems = RUMOR_ITEMS.length;
+  const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+  const safePage = Math.min(currentPage, totalPages);
+  const startIdx = (safePage - 1) * ITEMS_PER_PAGE;
+
+  const visibleItems = useMemo(
+    () => RUMOR_ITEMS.slice(startIdx, startIdx + ITEMS_PER_PAGE),
+    [startIdx],
+  );
+
+  const pageNumbers = useMemo(
+    () => Array.from({ length: totalPages }, (_, idx) => idx + 1),
+    [totalPages],
+  );
+
+  const handlePageChange = (nextPage: number) => {
+    const clamped = Math.max(1, Math.min(totalPages, nextPage));
+    if (clamped === safePage) return;
+    setCurrentPage(clamped);
+    sectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   return (
     <section
+      ref={sectionRef}
       id="market-chatter"
       aria-label="Market Chatter and Unverified Rumors"
-      className={compact ? 'py-10' : 'border-t border-[#DBE3EC] bg-[#F8FAFC] py-10'}
+      className={
+        compact
+          ? 'scroll-mt-16 py-10'
+          : 'scroll-mt-16 border-t border-[#DBE3EC] bg-[#F8FAFC] py-10'
+      }
     >
       <div
         className={
@@ -38,7 +70,7 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
             </h2>
           </div>
           <span className="font-mono text-[11px] text-slate-500">
-            {RUMOR_ITEMS.length} Logged {RUMOR_ITEMS.length === 1 ? 'Item' : 'Items'}
+            {totalItems} Logged {totalItems === 1 ? 'Item' : 'Items'}
           </span>
         </div>
 
@@ -67,14 +99,14 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
               </tr>
             </thead>
             <tbody>
-              {RUMOR_ITEMS.length === 0 ? (
+              {visibleItems.length === 0 ? (
                 <tr>
                   <td colSpan={4} className="px-4 py-6 text-center text-xs text-slate-500">
                     No unverified rumors logged.
                   </td>
                 </tr>
               ) : (
-                RUMOR_ITEMS.map((item) => {
+                visibleItems.map((item) => {
                   const href = item.sourceUrl || item.url;
                   return (
                     <tr
@@ -130,12 +162,12 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
 
         {/* Mobile Compact Cards (no horizontal scroll) */}
         <div className="space-y-2.5 md:hidden">
-          {RUMOR_ITEMS.length === 0 ? (
+          {visibleItems.length === 0 ? (
             <div className="rounded-[6px] border border-[#DBE3EC] bg-white px-4 py-5 text-center text-xs text-slate-500">
               No unverified rumors logged.
             </div>
           ) : (
-            RUMOR_ITEMS.map((item) => {
+            visibleItems.map((item) => {
               const href = item.sourceUrl || item.url;
               return (
                 <div
@@ -170,6 +202,69 @@ export const RumorsSection: React.FC<RumorsSectionProps> = ({ compact = false })
             })
           )}
         </div>
+
+        {/* Minimal Responsive Pagination */}
+        {totalPages > 1 && (
+          <nav
+            aria-label="Rumors pagination"
+            className="mt-4 flex items-center justify-between gap-3 border-t border-[#DBE3EC] pt-3.5"
+          >
+            <span className="hidden font-mono text-[11px] text-slate-500 sm:inline">
+              Showing {startIdx + 1}&ndash;{Math.min(startIdx + ITEMS_PER_PAGE, totalItems)} of{' '}
+              {totalItems}
+            </span>
+
+            <div className="flex w-full items-center justify-between gap-1.5 sm:w-auto sm:justify-end">
+              <button
+                type="button"
+                onClick={() => handlePageChange(safePage - 1)}
+                disabled={safePage === 1}
+                className="inline-flex h-8 shrink-0 items-center gap-1 rounded-[4px] border border-[#DBE3EC] bg-white px-2.5 font-mono text-[11px] font-medium whitespace-nowrap text-[#0B1F3A] transition-colors hover:border-[#0068B5] hover:text-[#0068B5] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-[#DBE3EC] disabled:hover:text-[#0B1F3A]"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" />
+                Prev
+              </button>
+
+              {/* Mobile compact page indicator */}
+              <span className="px-2 font-mono text-[11px] font-medium whitespace-nowrap text-slate-600 sm:hidden">
+                {safePage} / {totalPages}
+              </span>
+
+              {/* Desktop numbered buttons */}
+              <div className="hidden items-center gap-1 sm:flex">
+                {pageNumbers.map((page) => {
+                  const isActive = page === safePage;
+                  return (
+                    <button
+                      key={page}
+                      type="button"
+                      onClick={() => handlePageChange(page)}
+                      aria-current={isActive ? 'page' : undefined}
+                      className={[
+                        'inline-flex h-8 min-w-[32px] shrink-0 items-center justify-center rounded-[4px] border px-2 font-mono text-[11px] font-medium whitespace-nowrap transition-colors',
+                        isActive
+                          ? 'border-[#0068B5] bg-[#0068B5] text-white'
+                          : 'border-[#DBE3EC] bg-white text-slate-700 hover:border-[#0068B5] hover:text-[#0068B5]',
+                      ].join(' ')}
+                    >
+                      {page}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => handlePageChange(safePage + 1)}
+                disabled={safePage === totalPages}
+                className="inline-flex h-8 shrink-0 items-center gap-1 rounded-[4px] border border-[#DBE3EC] bg-white px-2.5 font-mono text-[11px] font-medium whitespace-nowrap text-[#0B1F3A] transition-colors hover:border-[#0068B5] hover:text-[#0068B5] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-[#DBE3EC] disabled:hover:text-[#0B1F3A]"
+              >
+                Next
+                <ChevronRight className="h-3.5 w-3.5" />
+              </button>
+            </div>
+          </nav>
+        )}
       </div>
     </section>
   );
