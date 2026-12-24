@@ -1,5 +1,53 @@
 [
   {
+    "id": "rumor-2026-12-24-96098ea3",
+    "date": "2026-12-24",
+    "source": "TradingNEWS",
+    "claim": "Intel shares drew a target forecast up to $64 amid reports of $22 billion in China chip pledges and legislative developments.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVER3LTVBOWo2Rm9WSW5hNV85N19haWNFeGVIRVNtQTJmY0ZmSkRjcDdTcElJTmRwWGw1VDdudEdUZjFRX2gwcWROWVVTN2MyblNUVDhZOXpEQ3plMkZVWUs0dERnOUkyYWdDd25pOVRudTFJMjJnSlBveHh5R1FTNEZxTmlBRmozTloxSkhOX2pGbjQ2VU9Qa0hoU0h6c2dpRm9DSF9MZEg1aXl0UldXWDdIeDVlZUxOOXh2d0ZmM1dLY3VhVG5kaEJ3bXhWVzA?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-c5b05bab",
+    "date": "2026-12-24",
+    "source": "MLQ.ai",
+    "claim": "Intel CEO Lip-Bu Tan's venture fund reportedly topped $80 million with backing from prominent tech executives.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1pTOXpEUm83N2VHcVVJUllGWXNRQ2dneEkzdE10THExbVdXWVZiYmFyek5Cc2xtNDFranF2OUY3S1Z4c1pLWG5GQnpHQVJqUU1ZSjdLUFJobW1FQzZ4WEdxdXdudkpuV2dSaDFuUXF3OVl5WXVtS3k5UUk3ZlhoUmppWjM2UWJGNUVYSWFjZjlFVGhYeUlr?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-b36663f1",
+    "date": "2026-12-24",
+    "source": "BigGo Finance",
+    "claim": "Intel shares experienced movement following discussions of CPU price hike plans and the U.S. government's equity stake.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yVzczcWhiU2wtb0cwUW1hUHBJcThWU1BwSFE2M2VfWjlNZDJDeGVkSHhXZUVDUTZERTQwbmJhcUUtdWk0cU42ZGh1VXFjV2dCNXM3VGVRQ1Z6MWV3MVgta0pxLWhMQ29XbldvYkhmaEtGZFdXZEE?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-8fd3fb6a",
+    "date": "2026-12-24",
+    "source": "Nasdaq",
+    "claim": "Chinese tech giants reportedly committed to purchasing over 2 million units of Intel's new chips.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZHcXZwNnVlS3dSTW9XNmkwVG5mcXFmWWFnMWhPZjIxWWcyVUxrc09SQ3hTRVJSaFI4MXlMZGxRQjY1b0FmNEFTUlNhQjdYOU5aa0NIQ3ZhNVhYLVNYUlVmSTZ1UWE3TzJGY3VpTzFtRXhyTkNyNmNNQTMxUFYxbDVTOUdnUC1UZU9zUExtTWhLY2d0YVNnRTRPUmpRdFdKR1I1cWREOWpvOUJxZE9WdnVIcWNFbGxrb1F3RUFR?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-039ce290",
+    "date": "2026-12-24",
+    "source": "Semiecosystem",
+    "claim": "The Department of Defense reportedly awarded new contracts for domestic foundry services.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UZExFWnhsOWZ6bzFSN2lKSWV5X3UyeXlNUkZ5LXBSc1BDMXZIdzZSQldORTdzS3VGek9RSlR3V084UHJCSnVfMzRuQUZMZW1nWmxabDRUTFl3SWtTTGJweTZEU3FIZ2JiTm8weGpBcW9NbjRIb3FJ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-04c31aa3",
+    "date": "2026-12-24",
+    "source": "BigGo Finance",
+    "claim": "Market commentary highlighted a decline in Intel shares following an August share sale priced at $95.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSV9kaWZhOVBHMHZsLVd6VnQ2T2FFenMzUmp5dC1VN2FPX2VLSktfMVJZUlAzVXppQlZ3ZWNNb2x4RGlGcWdnUnFpUjUwYTlMS0tiUUZJdS1fOV9DX29FLUVDYVRjaHpXLXJqMVAtRzQ0UDJmUHc?oc=5"
+  },
+  {
     "id": "rumor-2026-12-24-417ab145",
     "date": "2026-12-24",
     "source": "FXLeaders",
@@ -266,13 +314,6 @@
     "date": "2026-10-15",
     "source": "BigGo / Industry Chatter",
     "claim": "Market commentary speculated on potential future 18A-P or 14A foundry deals with Apple, Nvidia, or Broadcom.",
-    "status": "Unverified"
-  },
-  {
-    "id": "rumor-2026-10-09-gfhk-roadmap",
-    "date": "2026-10-09",
-    "source": "GFHK Note (circulated via X / NotebookCheck)",
-    "claim": "Circulated customer roadmap listed Amazon, Google, Qualcomm, Microsoft, and Nvidia as potential external foundry customers.",
     "status": "Unverified"
   }
 ]
