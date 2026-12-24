@@ -72,7 +72,11 @@ export const TrackerPage: React.FC = () => {
             </div>
           </div>
 
-          <ArticleTable articles={weeklyArticles} caption="Weekly Research Brief Archive" />
+          <ArticleTable
+            articles={weeklyArticles}
+            caption="Weekly Research Brief Archive"
+            pageSize={5}
+          />
         </div>
       </section>
 
