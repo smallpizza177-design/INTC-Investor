@@ -112,6 +112,14 @@
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbE9icUJyOFlkOHJReDBIbDd2dnZpQ21qTEFPajFXUXBuUlZEMU1BNTBTOU02MFNfaDlRNEpFTnNXbndPMXY4LWJjRno1a3FHa3IwcDRjUTlJeXBCbGJybGp0QWkwWm94WGpvQ1ZHZ1V3N3F3QmRZbXN2SDUwUzdBczdONEduTkFoSlEwRUFnRHNsRDBJbm9wSXk5OF9tQVNWOHAtNVVYbWtVMS1RUU5TUjJxNklPRGFPcl9zTEtlWjV6Q2ROMW5GdHp2X3lRNzJXU2tQMHowb2gtVnNSeUtsZ2tENDJqQ1pPODFV?oc=5"
   },
   {
+    "id": "rumor-2026-12-23-0ad83110",
+    "date": "2026-12-23",
+    "source": "TIKR.com",
+    "claim": "Market commentary noted strong supply-demand constraints surrounding Intel's product shipments as the stock experienced significant year-over-year gains.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHhPNTZPZTBmZmRFQkJnWTlRSFpCakFKVGNpaEI4N3h4OER4dnJwSVpzOGZ6Mm5wSzBRR3lxcGNLUTFnV2xKX2NyVWw2OXhrUEtpSW1ZWTctSWEzRThDY3BCMHZfd1I4V0pVQkhQUHZtak1sVzgxR1pRaFlicXU4eVN4eFg4UXJrTXBWMHZSVEFMelNVbTdXWjJaR05tMktSODNlelVR?oc=5"
+  },
+  {
     "id": "rumor-2026-12-23-bd33c372",
     "date": "2026-12-23",
     "source": "rswebsols",
@@ -310,13 +318,5 @@
     "claim": "Intel's Core Ultra Series 4 Nova Lake is reportedly scheduled to debut at CES 2027 on January 5.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWl5WDRLbXdBNmRsOUNacUxxaXFESDEyczlGRTByZmlOX0F5WWN6Zm0zdUVOXzZITm1EcnRYUk5icV9ZOEgyQXI1VERKUk9NbEJSQlJZUzk0SW14SFFEUFRUTEpaVWFlOHd5UXV6NWFINUVtcFk2cTIyVURJcjBYTHRB?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-18-ebe38354",
-    "date": "2026-12-18",
-    "source": "TweakTown",
-    "claim": "Intel Nova Lake-S processors reportedly restrict eCLK overclocking to the compute tile while locking the SoC base clock.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORHNsXzZuRnJjNTVieFNXR0c0MUhMampsQkVmVW1oUExtclFsTWEtTHF6eW1YMjE5dlRyZzU1MzN6angwMjV4MXhRcGVPNUZHOXZtYXJXQkI2cUctR2dLMHF1OTE2bEtLb251Q2RobTFZcHZ4T2F2Q1lCYUg2SUJ1bjFkRUhEOF9iemhTNEwzbFRibmJRV05BaXhBX05FMDN5aTFJRG0xTEp2Q1RaOUU4U0FlWmlpX01qVUJGTEI3dllCM1BwV2ZSNVQwRjFtZWVndFA0aVFOZl82RXZqQ0pDVUhiMWNoNGs?oc=5"
   }
 ]
