@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-25-8955a081",
+    "date": "2026-12-25",
+    "source": "Pluang",
+    "claim": "Intel shares experienced a 4% decline over the past month amid an annual gain of 55%, while a U.S. chip-export bill awaited executive decision.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWhtVUZ5RkNmbzZfN1gxN0lwZ0NuUmcwWWE3SGdCdldwU01rMGdLWWJ6Uk1jUGJhOWNrRjNwbjFkaVNZZzJ5WWZPZmtjVXJRZXJ1d21FYThqbGtCYnA5bmhPVG8tUngtOGdwdjhuRG00aUFLQTd3SS1EV1lJVlB4Y0Zn?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-59c688b4",
+    "date": "2026-12-25",
+    "source": "TradingView",
+    "claim": "Market reports highlighted disputed Chinese orders, a 1-million unit supply target, and a 78% increase in data center and artificial intelligence revenue for Intel.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeFNxWWhrQkxNMHd0cnZ3WkxsSW80UFpWbGtCTDVxaXFwQW5jR3p4eWhXeXRwNVB5bGY4blNCTXdFV0FHcjJ6MHFPUm16NzhaTGpYNmlRYWJQYzg4dVNCSDhNTjJYODZsYkZlcS0xczVSb0E4ZXkxSy1UdFR3MHhNVTBoY2wyNFM1UTJvM05FaThfalp2SzduNjVtZm9KblNfekFYa25icGlMRTBWYk4xVFNUWS1qb2pJQXhjbGhkbG1salYwZElsY21kTjl3em5IY3p6SGxrelZqVlFyQzlEYlVlUmduYy1I?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-bd56ce04",
+    "date": "2026-12-25",
+    "source": "AOL.co.uk",
+    "claim": "Financial comparisons underscored capital allocation divergence, noting Intel's projected $20 billion capital expenditure against Broadcom's fiscal 2026 free cash flow.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2FkWlRualhNbXV0YkJUNlVrNFBHcnpGZVVxN3FZUFNQNjJ3Vnl3d0xPQjlMcUJOVlRVenpwYS1kS2FCUkdIUi04Y0QwWkdJRUVGcm1vODJMZU9CTVIwZmNXS0NYcnNadTllcThGbnVsM3VCMHU0aUFhYmZhWEpxODBLNC1tMHYwd1E?oc=5"
+  },
+  {
     "id": "rumor-2026-12-25-ce4edc55",
     "date": "2026-12-25",
     "source": "Simply Wall St",
@@ -14,6 +38,22 @@
     "claim": "Intel shares reportedly slipped below key moving averages as export policy worries and regulatory pressures surrounding chip shipments intensified.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWlBHa1djcVJ4VDlOblZoTl8wY0NUQllVbzFIWUZDUDhycnAxY2FPZGd3b3VvS1ZodUwwSU9DVHhRa0pIcFZVaWhwYnQ0MVR2UUJqSFhsdVFUWG1ZcmxMTXJzZmFHX2tNOElqMGZoeXNlU0NLZmZqX3hpQjZxUDlpWU5INWJLWjAzM3l3T0JEcngyT0NOSzh1THFwQUJkRzRjTXN0WXVhNWRtQlZFT1ZKc3VGcGVhN053RHlBY1ptcmMxWUZkUmtaYnNzMEdsVXVq?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-db008f7f",
+    "date": "2026-12-24",
+    "source": "TradingView",
+    "claim": "Reports indicated potential policy shifts regarding a sweeping chip export bill as rare-earth and semiconductor stocks reacted to legislative developments.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMkl6M3NLWS01b05GN3ZrbHRPbjVkU0FuUHdQWjg1QmN1UjZqOTRJYnhVX28yZE0yU25QeTRDdzNSRTlqWk1ydXloc3M4X3NITW02aEFCdzlCY0NHaVNaUmp1cVRQeGhncWtQOWFWVzA0b09BMFdUMUNmeVh4SnpPeFFzcE8wVHJaa1AtM1BWWTEwbXBINTNCdW9SQ3BPN1hUTWJQMXZhcWlaRmtxaEJtWkM2S01TLUVKM1RpQWZJWlU2Ul9EbVhpSDVUSW5UTzJpYlh5M01SV3hxRk8zVks5VHNhLTAwbUM1NjVMMmQ1M3prdw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-3fe8353f",
+    "date": "2026-12-24",
+    "source": "GuruFocus",
+    "claim": "Analysts evaluated Intel's capability to fulfill up to $22 billion in announced artificial intelligence chip commitments.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWlBkUTZEaWMyYjljbm5Jd0o0Q2dOUHRrM0hFMTdkQ1pwdlFvNWR3ZEp1VGtaOTgxcHh5Q1F5QVB6R1NDejE3Wkt6TlRHUGc0UnBUbl9mZmI1U2pzR2xFWnFKVHpWbVJtV2Jsa0stQUpCV0oxbE9DVkliRml0bkMzbEpkX1V0Y1djelpEdWJyRTlwT1c0WlMxSUY4R0FJWFR2c3h2WkFLQkZXUmh4UjVXeExrY0JvTklkM2NIRjdSNmZIazY2S2pZS0lDRmtwaDA5SGpRT2U0eUZTNHY5NWtZcjVDMGVYcVlEbnU4WTZHNW9KT2ROYmtGRTZYcUJHVHQ4NlJ5UGhOSVZydVhvVzlGSFc5bFlkTEtjMUV0S1p0WjdvZ21qZ2w1d0NzcVJKZHVsY3Z3?oc=5"
   },
   {
     "id": "rumor-2026-12-24-ea0f4c04",
@@ -278,45 +318,5 @@
     "claim": "Intel reportedly secured commitments for roughly 2 million AI chips valued up to $22 billion from various Chinese firms.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdVM0dXVTVUFuZUNBcnRYVV9hdF9iV2NqSEk5dWJGUmFPUzhYSk5aNi1UWnVFU1ZNM0pMdlV3aGxRQTJsRmZGVFowTlRWQTlJTW5ST2ZkQVBaSnJUT0JoaDFtZi03QXN2WXZXY0taWGRPb3h2X3h2czh6UGNCQQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-707efeba",
-    "date": "2026-12-22",
-    "source": "Wccftech",
-    "claim": "Intel reportedly added native FP8 support to next-generation Xe3 graphics in Mesa code, preparing Nova Lake-P and Crescent Island architectures for upcoming AI workloads.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3JSWlV0MDEzaWtrZ290MFlYRXhfanBOSXBsOGNuNzVXb2R1ZlM0aUU4bHZQdWtiZjVZLUF3SFhvSlRfY1I4WjhIMlR3Tm9FMk9yNnFGZjZ6ZTk3MVJUa3FLTlU2UTBXMHR2QXZiRUs0U1RhQ0ZnQ1lndUdMXzVXMVFjTmFWQTdibWdFWjNKZTLSAZYBQVVfeXFMTXR6RE15RzJlYTlSb1dOdkdxUW5pcHViZi1tLWdwSDZ0WmFvdXJkMi1ERXdKUW16QlRET1VNWm15Vng2aWVtVGM0YXJEenVtNU5oM2o4MmhZdkJFV0RsdlFnSE80Si1YR0lBNm54dDBKVXpNM1FWQXM2c2VJN0xGbzljUDlwQm9kWkJ1UWtURFRqV1hKSFVR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-c6c9d882",
-    "date": "2026-12-22",
-    "source": "Military Aerospace",
-    "claim": "The Pentagon reportedly awarded six companies contracts for domestic semiconductor foundry access, supporting domestic manufacturing capabilities.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFA5d3dJUmU1ZnZBV0dGME1JZjNMaXlfYWs0ekwzQXJYOWRHd0c3ZExtYlpLSUVTQ3NZLWVwcGtrTTlOVEQyQ09VZVpuTWlQcW9wUUxmTFhKVWl5bENTTmNTUUZ1eVNSRXd0bXh6X0YxRHdKNWZ1ZTNmaER6WnNVUDZ6NUxxb0c1Y1VxWTdGQkJuRElibjdQeGlzN0hQc3hVTXdWUWhKUFprak9oMkY2RUZyN1N4Y05uV3J4Z0REWWVEZVhIMHF3ZFRjTU9JUVpwVjFSTUdDdmN0Zw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-89514d41",
-    "date": "2026-12-22",
-    "source": "Digg",
-    "claim": "Tesla has reportedly held talks with Intel regarding chipmaking as a potential Terafab backup, according to reports from The Information.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QT2hCY1E0X0dmNmhZc2hFeEg2QVpTZ2pWaUdPVGNCNXZCaEFqQlBuc2lDd180cnNuemFwUFRtdjJXTXlP?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-china-ai-chips",
-    "date": "2026-12-22",
-    "source": "Reuters (via Investing.com)",
-    "claim": "ByteDance, Alibaba, and Tencent reportedly made purchase commitments for over 2 million Intel Crescent Island AI chips amid Nvidia China shipment halts; no firm orders placed yet.",
-    "status": "Tracking",
-    "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561"
-  },
-  {
-    "id": "rumor-2026-12-21-5941063a",
-    "date": "2026-12-21",
-    "source": "stupidDOPE",
-    "claim": "Intel's Core Ultra Series 4 Nova Lake is reportedly scheduled to debut at CES 2027 on January 5.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWl5WDRLbXdBNmRsOUNacUxxaXFESDEyczlGRTByZmlOX0F5WWN6Zm0zdUVOXzZITm1EcnRYUk5icV9ZOEgyQXI1VERKUk9NbEJSQlJZUzk0SW14SFFEUFRUTEpaVWFlOHd5UXV6NWFINUVtcFk2cTIyVURJcjBYTHRB?oc=5"
   }
 ]
