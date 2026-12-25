@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-25-93dfab89",
+    "date": "2026-12-25",
+    "source": "Kalkine Media",
+    "claim": "Intel shares reportedly slipped below key moving averages as export policy worries and regulatory pressures surrounding chip shipments intensified.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWlBHa1djcVJ4VDlOblZoTl8wY0NUQllVbzFIWUZDUDhycnAxY2FPZGd3b3VvS1ZodUwwSU9DVHhRa0pIcFZVaWhwYnQ0MVR2UUJqSFhsdVFUWG1ZcmxMTXJzZmFHX2tNOElqMGZoeXNlU0NLZmZqX3hpQjZxUDlpWU5INWJLWjAzM3l3T0JEcngyT0NOSzh1THFwQUJkRzRjTXN0WXVhNWRtQlZFT1ZKc3VGcGVhN053RHlBY1ptcmMxWUZkUmtaYnNzMEdsVXVq?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-f2283689",
+    "date": "2026-12-24",
+    "source": "TipRanks",
+    "claim": "Intel shares experienced downward movement as reports indicated that older Intel-based Mac systems were poised to lose native ChatGPT application support.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-24-db607320",
+    "date": "2026-12-24",
+    "source": "TradingView",
+    "claim": "Market analysts evaluated whether Intel can successfully fulfill up to $22 billion in reported AI chip commitments and orders originating from China.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3M2NFpvVi0xRnpobUZ1b1A3VklHbUM1UnVETFMwVFg3cjQ2TlhGRS1sMXpsRHlSV2Q3WFFRRjhkQml1Qlc2N2l1T0xkTUZOcXplVC00WjA0UEg0ZlN1cUkxZVVQU1BrcC1IOWNMb0MyLVFBTEpZdnhoVG8wNDBLNnUwUW82U3h6Wkp0X2JILWZheXlCS2RYUXVXVE9aX2M2SEx6ZVNOaHRpLVFRaVR2ZmthdlpIZnFTazRwTnFVUDR5dw?oc=5"
+  },
+  {
     "id": "rumor-2026-12-24-96098ea3",
     "date": "2026-12-24",
     "source": "TradingNEWS",
@@ -293,27 +317,5 @@
     "claim": "Reports or speculation indicate that Apple may return to Intel for chip manufacturing following their 2020 split.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5cXlDdXFpR1B4amVRYzVTNEdQVXFwVEJucjZ3TEI2S3J6V0h0Z281bkxjZklGVGl6V0U5QjItTGRvcmJrTzBZR1JPcXNNV0tpSW81bUk3WDRCUUg3amFoTmV5MDVWSVo3aTFYT0lDTWhvQW53aGc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-16-8370021c",
-    "date": "2026-12-16",
-    "source": "Crypto Briefing",
-    "claim": "Intel's Nova Lake chips reportedly lean more heavily on TSMC's N2P process than previously expected.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVDZSekd5dk1vZUUyYlpjakZ3cVFpUHl2aTR2VVU3VUplUjFOQ1g5VVpxSUNzOFZMVHNWS1FHbGw4dzExYnFWUU5SUWNudGJrRTZyd3RtRm1VUFo0bEdFUVFjUE5wRWktNHc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-16-tpu-v10",
-    "date": "2026-12-16",
-    "source": "Wccftech / Supply-Chain Reports",
-    "claim": "Google TPU v10 reportedly evaluated mixing Intel EMIB with TSMC CoWoS packaging.",
-    "status": "Unverified"
-  },
-  {
-    "id": "rumor-2026-10-15-foundry-customers",
-    "date": "2026-10-15",
-    "source": "BigGo / Industry Chatter",
-    "claim": "Market commentary speculated on potential future 18A-P or 14A foundry deals with Apple, Nvidia, or Broadcom.",
-    "status": "Unverified"
   }
 ]
