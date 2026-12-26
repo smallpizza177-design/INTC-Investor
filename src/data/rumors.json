@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-25-c5c7802c",
+    "date": "2026-12-25",
+    "source": "shattered.io",
+    "claim": "Industry reporting indicated that Intel's upcoming 52-core Nova Lake processor design may potentially outperform competing architectures such as Zen 6, though specific public release dates remained unconfirmed.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUNSWmJvUVRNT2RwX3Vkd09BTGpqSE9NN2xLeWlLb2h5OVNQd0lHTmxJd2VZRjdkUFhsSlZTRC1qY1lQYWhFSmpWeDB1QjFhd3hfZFVHbEZOQUJUTFJfQ2NxUFBfc0ZnR203dEdFM05oZ1RiSkhTZXlnOGtld0F3TVE2UHFWWmpic2EzaFk2a01NbG93SzBLRllfdTFXSEl4R2Nj?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-3ed1f3bb",
+    "date": "2026-12-25",
+    "source": "富途牛牛",
+    "claim": "Intel disclosed technological advances including memory tiering aimed at reducing costs by up to 39%, alongside germanium transistors designed to extend the operational lifespan of CMOS devices.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlNlc1hVYVNmLW5wMnNkS09TaTR1UjFOSEt4RENPaV9ES0FGODRyUTBCazYycEVISWJ4OEx3MjZFeTV5Nzc4THJyS1UwclI0ZExNQWdmUFlZV3ZjeXZzUVFHMzBsUmxUZWRJMTU1SDV6bzV4SkFsYU5ES0FGaUpPUUZfS010NWtYVkRjZDhLNmhPT0c5NGdVcjB4eW5ITHNtSDljdU52X3N0RlliV1ktVQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-5c232e20",
+    "date": "2026-12-25",
+    "source": "재경일보",
+    "claim": "Intel shares experienced downward movement as market participants evaluated ongoing capital expenditure pressures surrounding the company's operational strategy.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4ekV6Ym9iUFJnckJyWTRwY2ZYdk1tZUp1WVBMRW1ULXR4RjBtNkE4S2QtSEtZeVRWX0ZTOW5wZEpNbGRkR0w0R3JHNDVyYVlnX0I5SWNzLU5tZ0dlWUo1X1V3?oc=5"
+  },
+  {
     "id": "rumor-2026-12-25-b877fa99",
     "date": "2026-12-25",
     "source": "Stocktwits",
@@ -294,29 +318,5 @@
     "claim": "Digital Foundry published a review discussing the Predator Atlas 8 featuring the Arc G3 Extreme graphics architecture for PC handhelds.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMXkxMzlaT1VZTy1IREpCdENNRkpWZzFhSG9DeFNVV1Y5ZkdCS1U0ZV9VNDNEZkI0VHV6RmY2V053WmtMaVNqR2lYV0xqZkcxeXVfT1RRNlMtNDZNbzM2TmF3V21JbHgyTWtuN0Z0RkhScUJVVTZLdjdZcGYxcmc0X3phRmR5ZFZ0WjBiajBlaVJpVlRsc1c3aUZLTTNlYW95d05UWDFuM2Y?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-d0abac90",
-    "date": "2026-12-23",
-    "source": "TradingKey",
-    "claim": "Intel reportedly secured major purchase commitments in China as the US passed an AI chip export control bill.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnZydlhjLVgyeXFrbTRmeDV5VElvZ0FUOURPT2xVUnlXTkZyUHlPUzdhWUx4ckNuNzk2YkhaclR2bnBYa2t2UWRJekVHWnBsSEhMVlFRbWQ4RzhkVW9XcTcwQzRSQlhzQlUwaUZUcEgyNUx2SVp2djNkMzhNUUdHaUt5Z0cyeWZ2dnVyZ1BpWERPRV9xenBvS202eGtZS3FPVEQtZG9CYU1FbE93WGI1YlhCZXNIRjJr?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-fbb94ff1",
-    "date": "2026-12-22",
-    "source": "Yahoo Finance",
-    "claim": "Market coverage highlighted Intel's strategic positioning to capture portions of a reported $22 billion artificial intelligence chip opportunity amid shifting competitive dynamics.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObkxnU2hqM21yMlZJdERHM19DTG1EaWxrdjRMd3p5cGZuemJ0akc0WXVfYWNSRVVBUFJtLTJ3cnByNVFYWDRIR0NvSU1VemlRX250QXYyWlIzdmhJaFhFWGFaMUNZYk5JdXR0RGhGdHYtNFZGM2kzdXZxSWhYOVB4Z2FjaFYxMVNlTDV3cjJnWUtjdw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-e8288ef8",
-    "date": "2026-12-22",
-    "source": "Stocktwits",
-    "claim": "Market reports noted shifts in institutional holdings as specialized funds adjusted their positions relative to major semiconductor entities.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5"
   }
 ]
