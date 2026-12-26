@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-25-b877fa99",
+    "date": "2026-12-25",
+    "source": "Stocktwits",
+    "claim": "Intel shares reportedly rose in premarket trading alongside other chip stocks following Nvidia's financial report, while continuing to navigate ongoing foundry partnerships and supplier discussions with entities like Terafab and TSMC.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUU4dTZXYndUX2YwZlZ6VmR6d3JoV2dDbE1XR1FKS0p2YTZScmlIclZkTUxxb0paRW00TEgwVlE1Qk5hT3BnM3J4eVZqVDBpZ3o1blFiYTQ5M2t3OTlJU3pud01kVlJYQzFVaF82a2xfWXRfM2R2MzBVRDczX0pnRkpPZ3dpam03QlhibkliRnQ3NWhJU25VM0d1bVlvSm02bjJaV2pjZlJwTUpVVnZCMHRxYjFFd2Q2RXRNOFl3ZkItc0llS0JKR2dVN1VORDg?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-ee19ce91",
+    "date": "2026-12-25",
+    "source": "Stocktwits",
+    "claim": "Intel stock climbed following comments indicating that the company will continue collaborating with Musk's Terafab initiative amid ongoing discussions surrounding TSMC partnership strategies.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdEowVWFCTXlWdzhDRml5THY4REhRMktOUFczZzJKZjhfaDg0dWc0OTV6MlhBRFgzWU5jb2hubmpzYXc1NWlCaW9DQjNoZFZjVFlmZC1FaXg2WmxoU1VsTmZaVXJCSDRKSU9OTzdoS2VRMnVhZGVlQk04aXhwNGt0dGg0RkYtd24tR2RRcWlxa3cyOFBpQndMRFJWa0lwTzV5RFRTNVpTaDA0UlJTQ1BMMHR1alZaazN5RTBSSWxaQl9Tcnc0blJxWUJlMWtGa3pBS2Rhb0UyYjBFVXg0SjBrRzFCWHk5UzJ1YWtHcXRYVzJmMTU1MElVRzRvU1o5cUU?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-25-42328f71",
+    "date": "2026-12-25",
+    "source": "Stocktwits",
+    "claim": "Intel shares experienced overnight movement as competitor AMD reportedly reaffirmed its ties to TSMC while keeping alternative supplier options open amid broader foundry market speculation.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3VoelFxVjV5a1hUaVo0bFhIYU1KS0hNQ0FkNWtQSUNuQ2dLSmkxa3RoRkZUejZLN2RUTFlPZHZJMHRORWdqbjBUVTVCdm1xWkZGc1lzR1Rrd0RsbFAwbXVUWDMyb0J5Q2JQUVpXbWU3QklaS3pJS1NRVFIxdmJzMTdRYzVnaExXSFg4a0QzQkhTVzdoS2tBdE0taUh2d1BzTVZaM2UwTFM1OTNkRndsd1RQUDhKTDh4YnJMRWxISnBIZ1htODhtU3YzeDI0QU1RNHNubXNB?oc=5"
+  },
+  {
     "id": "rumor-2026-12-25-0cae71a4",
     "date": "2026-12-25",
     "source": "BigGo Finance",
@@ -294,29 +318,5 @@
     "claim": "Market reports noted shifts in institutional holdings as specialized funds adjusted their positions relative to major semiconductor entities.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlktdUdSOFJ2VHRhYWYxQjNpUGdEZXltLXpFeEpRcEFLTl85enBJcjBVUWRTdi16d0JDSVQxOWtMcTQzRkszRVBZWVZQRkdFR2RVQTA0amRPdTluVktKSE15TnZKWlVXUXl6ekNqcklwRmlGRkplSzVnTmE2RFE5dmt2VDFuY250TG9KN3lPWDJxa0dSbEEzZlRZMzdpOWZ3ZjUyNjNMZUFvY2x5ZzNmNm9wQnBLZEVtd2dwUlhEWFlPTGgzaDZQbGZSWGhhWEpUZEhNTEc1ZDlxNUhaamJWV3pxaUZ4OGc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-bb77e6ca",
-    "date": "2026-12-22",
-    "source": "CTech",
-    "claim": "Intel CEO Lip-Bu Tan's venture fund, launched alongside his son, reportedly includes prominent figures like Satya Nadella and Marc Benioff among its backers.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lWXlZRWJsZlpYQkczWk5tczVYUkdlYi1jMndPcWNqdTZwcGMwQ0Q5cGVSMzNVTHZiZ2hVNWJWeTU5ZFpMckthZExhSVVoRERucUlWVDVpXzNYaERVSWZEZ0NZYzJyV2c?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-aeab0e87",
-    "date": "2026-12-22",
-    "source": "Barchart.com",
-    "claim": "A veteran bank reportedly lowered its Intel stock price target as ongoing foundry progress failed to fully offset a reported 20% decline in PC revenue.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTh4SWptSnlPUzNDc2FuS29qU1NtWFBQLVBGeTNJWFEtVWpxZm9QM0VsVUIxcXhDLTRCM20tQ3JKbTEyZTBTUzB5eEx6d3B6WWJsVXlEa0JtcHdlaXEzMTIwVVNEWHFSaDlhajl2a2tqelFLeHcxanUtVUdIWW9BUzV6SHdUeExiZVdOTF9QQTNfZTZ2Qmg3WGVVNU9XbVVNMVZiME5ObExkUGd2a1dKeHFldElFTmJwTy1WaWpQN0NrZnN0VVI4c3ZQQnh4OWktbWc5N0VB?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-22-f7a86429",
-    "date": "2026-12-22",
-    "source": "Pluang",
-    "claim": "Market commentary and financial projections suggested Intel could potentially reach record revenue by the year 2029 under specific long-term adoption models.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11STdaUk9VTVNJeE5Vc0FfR1puVHVteTYtS2pDSFNJRjJtRmQ4TldCbFZLUnU4MkEzbEd5QlZielB4Yzg3REtnRzdtOGFjWC1CVW1PUk0yZzVCZXVwU1lMM21ESWQ1Q21GRkZKVWtqOF9GcENSZkVKUFlsT1Z0Skk?oc=5"
   }
 ]
