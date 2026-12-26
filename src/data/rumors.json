@@ -1,5 +1,37 @@
 [
   {
+    "id": "rumor-2026-12-26-41cafab2",
+    "date": "2026-12-26",
+    "source": "Yahoo Finance",
+    "claim": "Intel shares received a fair value adjustment from analysts as market participants debated the strength of the company's data center segment.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFpvSE9VSTVLMkVhRFlEQ2VzRzF0ZThTeXd5UjdzQUlDZV9IRFpOMVlFaUFnU1NFeWRHWDVmZFo4ckc1MFdQekE2d0lBdTgyN19BRTMwc1BCaHlLN0Nfa2hyQUNac1lNM1ZHME94WTNsWC1UQ3JsQllBVjJ4Q1A1TVI4WXVsdTFXSUd5eE80TnFNZzdWV3c?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-26-af51c80a",
+    "date": "2026-12-26",
+    "source": "24/7 Wall St.",
+    "claim": "Market coverage noted that Intel stock experienced its worst quarter since at least 1980 amidst broader sector pressures.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW5qRnBmM05hUFVGOHBidGIzdnJGd0xzZHBwTC14MkFkaDBSdXl4Z3lrV3ZIa1FReDkwbHYyVXN6VUZQVjV3S0kyOXRCWkNHdS1xZ0lhVlYxUWhueE1LcS1TTVNDUEVoRDBzLWFJLUVlNTdyalV5QlRram15cUlfT09xdFR6TW50RWxqa0JtZ0c1M2lYV0t1eE0xX1NqRXBPZG5MYVFR?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-26-9d6e59c1",
+    "date": "2026-12-26",
+    "source": "shattered.io",
+    "claim": "Industry leaks highlighted an HP EliteBook X Flip G3i device spotted featuring an 8-core Nova Lake processor configuration.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnVHMU8xVl9tOEl4cGFNeHI2aVBtZWlxSnV6TUx0UkU3VXRrMTE2cEhGa25tY2J5MGlGbVdLM2RIVkwtdGRCVWZkTkttUDI3MmJHeWx5ZXVsTWIzbTkwVUhPV01OamR6NE1Ld0ExeFhDZXRHU1NxVWZjMzNOWW5KMHk5ZE0xUXpwMThxazc2R241UVBFVV9ic1Vn?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-26-3dd2e733",
+    "date": "2026-12-26",
+    "source": "FlipItMoney",
+    "claim": "Reports indicated that Intel, alongside other semiconductor firms like Nvidia and Qualcomm, has stepped up campus recruitment efforts for chip engineering talent from IITs and NITs.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTZwR3ZZZGFrSVd4MXdXWkhBQnNSQmhDNURHMjQwVmNiTTdvMEhzUGNQYkhJNmxJaGxLNS1fV2R5bURuZDlzeGFrRHNBUEdza19DNklUZmprVVZfZkQ5aWF1Mi1yMVBFcXlDX0R3eGRKRFJURkdXXzYwVVlRM0ZNQ2VpNWkyZUlqV1BFNTlMeGQzNkt5QUFXdTY5QXB4MUk?oc=5"
+  },
+  {
     "id": "rumor-2026-12-25-c5c7802c",
     "date": "2026-12-25",
     "source": "shattered.io",
@@ -286,37 +318,5 @@
     "claim": "Intel reportedly faced continued stock volatility amid discussion of a potential $22 billion AI chip opportunity in China, mirroring headwinds faced by Nvidia.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUlZyYi15cjd3WW1zWnJaTkduT1c0YzZRbjBCd0ZVZXg2N0xuTDN4QU1LNEpQYmtpQXNtbUVJRTRDSHVCUVkzRUg3ZG82ZUNNSHUzZ2Y5XzZDR0hBSU1fOWRzZlZQY1c2V0hyaElqbHBudERhbDhnakcyMlBpTWZxNnF3Y3cwUmJKMkpJSnZGbkxjanJKOGNBaElqU0NBS1R2WndhUXVZc3M0ZkR5ZnJMa3JR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-b54cded8",
-    "date": "2026-12-23",
-    "source": "TIKR.com",
-    "claim": "Market analysts discussed whether Intel faces significant exposure following the advancement of a restrictive chip export control bill.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qX3ZqN0M1dU9mUmQzLXJBTmpOQTVtemJoQ3hZZVVXUXBjNW1jY2drR1c4Y042NGg3UFJySUtGN1BhTUFZSmtjRmd0bzM5eEpBaTY5ZnRUVGRfRUE5LWphSDZrVVNLWTRfMWRaLQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-95aebb8c",
-    "date": "2026-12-23",
-    "source": "The Globe and Mail",
-    "claim": "Financial commentators evaluated comparative trading multiples between Broadcom and Intel amid shifting AI hardware market trends.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWDZjOV9pSDhpcEZpdy1fNDZldEtCYXgzY0hYRDJvMHhPTnRyd3lTemlidTJBWDRuOEdBNktuWnRJY0NIaXdad3Y0UkMwOXNHa0NRRFBVQUxhc2V3bjJNTUI5NS1qdGluTzltMmFIcHlfOTd2bWhQNkE5ZmtkMXNUWWZ0TEJuSS1DMVRieUkzaHduOXBDclpWQ3Z1eG43Y0JkclBpZnRKZ3JCRVNuLUNtZ0doRk1KazBfNjJOd1J0VjZ5Qms2Yi1Ddms0YnV4TlZaeHJpa19kWGI5YUpZalV4ZmYtM3M3UQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-cc938bbe",
-    "date": "2026-12-23",
-    "source": "Money Morning",
-    "claim": "Intel reportedly collected new purchase commitments from Chinese entities for AI chips as Nvidia faces limitations in filling local demand.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUpPNnR2Z1lUd2N5eUZSbXY4SGh6eG9fdGtnMTJSeUpTb214Yi1DT2VsNWhxZzlQenFpM2VENTBfSWlHRW5xaUdwNXZGd1FmLXVnNGpYOXk3UlIxYjJUMm1SNlc1Si1oaS1uZTBBb09fWWhQNlNHMU9jRlV0OTI3d2k2QndPOV9VWTh0YXpMT0pzZVZNemFtMGhmTTZubUVDNWlZeFZ3?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-77a54e5c",
-    "date": "2026-12-23",
-    "source": "Digital Foundry",
-    "claim": "Digital Foundry published a review discussing the Predator Atlas 8 featuring the Arc G3 Extreme graphics architecture for PC handhelds.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMXkxMzlaT1VZTy1IREpCdENNRkpWZzFhSG9DeFNVV1Y5ZkdCS1U0ZV9VNDNEZkI0VHV6RmY2V053WmtMaVNqR2lYV0xqZkcxeXVfT1RRNlMtNDZNbzM2TmF3V21JbHgyTWtuN0Z0RkhScUJVVTZLdjdZcGYxcmc0X3phRmR5ZFZ0WjBiajBlaVJpVlRsc1c3aUZLTTNlYW95d05UWDFuM2Y?oc=5"
   }
 ]
