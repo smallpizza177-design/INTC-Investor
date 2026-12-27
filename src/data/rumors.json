@@ -1,5 +1,37 @@
 [
   {
+    "id": "rumor-2026-12-27-ccbacba1",
+    "date": "2026-12-27",
+    "source": "TIKR.com",
+    "claim": "Industry analysis from SemiAnalysis indicated that AI coding agents spend disparate machine time on Intel and AMD chips, which market commentators framed as a disadvantageous development for Intel.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNekVNaS03QkRwMlVnMEZVdVpzRjVQd080c0Y2NnJtdWZlNm8tb0pmZWNldGVHMHRlaWZRT0VOXzJ5UTFMVGhBRG9CR2ZPc25JY2F0NFVVVXhrTUVza1ppUzdBZmdTSjhSRUJxNEctTHprSVFVeFZRQXNKYWFTQTk0aFZxaEROdG03ekNpU21Bellwamc2cXE5cDlXbTdSQXFnZjRXZ0hJNDBURlE1NkFKVXpweWNoemRUaUo1YXBlYjhOVlEtQ2FNY2Q4bDJkUlUybk5hV1hWNllGZw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-27-ed6d19fa",
+    "date": "2026-12-27",
+    "source": "TipRanks",
+    "claim": "Reports emerged that political leadership stated an intention to sign legislation aimed at curbing China's access to advanced chips.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHUyR05LemRNR1k4MG5CbnpiSHhqVjZFQjg4RF9kNnU4SVREdldZU2p6Y0hobkhzWWpwZGx3NkdSUlNkSUU2VWlaYy05ZnNFeWxFOWRMSk5xTzdtUFREMzE2d29TMWxudm8tWnpKVkZSR2d6Y3IxQTVLQzdSSThTQzBadXJIb2ItMmNydFpleGFMWV9WZlluVWV2UHU5QXdNWjBMQk50YTJITVEzekNYLWVibTVBcDFfZHl4cXlB?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-27-f2b7a5ef",
+    "date": "2026-12-27",
+    "source": "Digital Foundry",
+    "claim": "An unofficial Vulkan port was reported to successfully run Intel's Open Image Denoise 3 software on Nvidia GPUs.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGszMnBucU90d2hOQzgyRmdCTFlYR0FrT3dBM3FnYW9BaGZxWEdQRWd2emFNN3RXLUlSVzJ3XzNCZTROQVpBSlAtS3ZLcW5zbGEyZGlmQlpQRnNtQ3FWXzg0XzhDNHJMc1JGUVdRbzZod0hVZ3pBMFpJRzItQ3gxcW5zaThKQWk3ajZoS3BUUkVfbDd1a3c?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-27-c58ac562",
+    "date": "2026-12-27",
+    "source": "FourWeekMBA",
+    "claim": "Financial breakdowns highlighted that Intel's daily interest obligations and equity-related financing structures remain points of focus among market analysts.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2h2ZjRkcl9uSXU3blhlelJQWEZmNnJRVm5ncmNXZlJsenh3TTdOWXM2OEE0SDR1bTRiSTd5eW9WQWFoRzlNeDZDSnZCVEpEcXJKRXFCbVlvZ0gzU09uVHNvd2llZFJKQXplZjN6U0NxTm9rbzNvZ1FJOUU3eThzUlpKR0Y?oc=5"
+  },
+  {
     "id": "rumor-2026-12-27-cc1623be",
     "date": "2026-12-27",
     "source": "JournalArta",
@@ -286,37 +318,5 @@
     "claim": "Intel Chief Lip-Bu Tan's new venture capital fund reportedly secured $80 million, drawing notable industry backers including Microsoft and MediaTek chief executives.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbE9icUJyOFlkOHJReDBIbDd2dnZpQ21qTEFPajFXUXBuUlZEMU1BNTBTOU02MFNfaDlRNEpFTnNXbndPMXY4LWJjRno1a3FHa3IwcDRjUTlJeXBCbGJybGp0QWkwWm94WGpvQ1ZHZ1V3N3F3QmRZbXN2SDUwUzdBczdONEduTkFoSlEwRUFnRHNsRDBJbm9wSXk5OF9tQVNWOHAtNVVYbWtVMS1RUU5TUjJxNklPRGFPcl9zTEtlWjV6Q2ROMW5GdHp2X3lRNzJXU2tQMHowb2gtVnNSeUtsZ2tENDJqQ1pPODFV?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-0ad83110",
-    "date": "2026-12-23",
-    "source": "TIKR.com",
-    "claim": "Market commentary noted strong supply-demand constraints surrounding Intel's product shipments as the stock experienced significant year-over-year gains.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHhPNTZPZTBmZmRFQkJnWTlRSFpCakFKVGNpaEI4N3h4OER4dnJwSVpzOGZ6Mm5wSzBRR3lxcGNLUTFnV2xKX2NyVWw2OXhrUEtpSW1ZWTctSWEzRThDY3BCMHZfd1I4V0pVQkhQUHZtak1sVzgxR1pRaFlicXU4eVN4eFg4UXJrTXBWMHZSVEFMelNVbTdXWjJaR05tMktSODNlelVR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-bd33c372",
-    "date": "2026-12-23",
-    "source": "rswebsols",
-    "claim": "Intel reportedly secured significant purchase agreements in China following the implementation of United States AI chip export restrictions.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOGw1T2xqd1UxS3Awd2tJYVcybW1WWndrYkU4N0JrV3JuMUxmeEJsY1dIZ1Atd1ctOEhHanhuUGs0T0JhdnZRRXhkYTZNT2J5MWtSN1ExeWxHcTVodjhDUGtORWtlejFnU1ltZGEwOFpyYmJLSllJSXN3bzlVUjRhZGFKcWJHbklLMnY4Nm44YUpKbEduNzVLUlFKdVB1elNHNWJKdGVCN2gtOFBzdFVNcnJ4WnljUk5tV2JuU0VmNlYyOGltaTJOSWxteW5rQV9BWl9nM3RsZi03QQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-71070d23",
-    "date": "2026-12-23",
-    "source": "Foreign Policy Journal",
-    "claim": "Financial comparisons highlighted a sharp divergence between Qualcomm profits and Intel losses as investors rebalanced portfolios for 2027 positioning.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdVBHaHJDSnYzVDZScFlxQkFMN1gycDVSUlNGYVpRcV9GQTNFUDUzUWJwei02bEd2MUpmenc1eldqSDlqVVlQZnljQ1UyaHlRWlI1dVdQNndQS0NyOWwxVmtXZ0gzRC1iYmxIX1dJQ3Nwb1ZCUTZQWFV4TG5tcjJoaFlfZnBDTWVRQklTb2k0UjVHMWpQdHhSTHFjY28zekJ2YjJQMXh0S1pmNThqT0VCc3hsVU1qdVVBcU41NXl2d1hxRE0xd2NrdnI5X3d3UDY5aW9sb2V1SU1LbkE1TW96ckw0ekJXYWhoZi1yOG41WQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-23-02d8a298",
-    "date": "2026-12-23",
-    "source": "FXLeaders",
-    "claim": "Intel reportedly faced market attention regarding a potential $20 billion to $22 billion AI chip opportunity in China, with cloud entities like ByteDance and Alibaba turning to Crescent Island alternatives.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU29CVUlhdlp4czJDbE1Ibmh6aUZ3R0hSME5wRzg3ZXRlSXYyVEFVY2Z0OWdCQllGZnBwb2IzbkxjLTQ2NzhjdndoamRfUF9WQ3NaRE9zd2ZmMTVVQnZzNmFCbXRDR0ZSQ21QX2tKQUdOcHNLTHhQMzVHeXQ3NG45TWhPNVBGZDV4ZjV0VU9ZZGhUMk9wNzVORnZuLWVqLUVsZEV3Si1vLVNJZ3JKTnF0SE9PZ0hnWDJoRktIMnlHRzVicEpkMlk1OFcwSEhYNTI4SU5Pam9MaGJVdw?oc=5"
   }
 ]
