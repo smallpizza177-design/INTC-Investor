@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-28-3f04ef40",
+    "date": "2026-12-28",
+    "source": "Yahoo Finance",
+    "claim": "Intel reportedly pitched its D270 AI chips to China tech giants, seeking to navigate regulatory challenges and capture market share.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlZjS0pGY3pGakRnREFQdk1ieGExTGZzYURaaWtJYkdWNFNWeG5xYTZyU1pzWUZZT1VFN0lBaUFPd2dpeE15UUdEUmhUWUV0LVhBWXFiQVNkUHlJakJWLWdOZGxSMm9RVV9FUWlKTXYwZFhrenM3MnNKd3VSWTZtWWI4RnJYX3Bmc1NTdWd1Rl8?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-1405763f",
+    "date": "2026-12-28",
+    "source": "StockTitan",
+    "claim": "AMD and Intel have scheduled their respective CES 2027 showcase events for the day before the official opening of the trade show.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2JZMG9aMXVycXktWnJOTndieFd0RTdlc1BrakFhcnpmNk9QUGt5M05iQm5pQ0dkYWg4WXdGT0pINWc5UzZXZXZSWl9USTZMalJkbVVrQ1ZmcEZlNXZpX1cybEVYOVM4VlAtVElxOTNfWE1FYWZwalQzblBpWGszT0liQzV0c0dyR2hCcQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-b50e8120",
+    "date": "2026-12-28",
+    "source": "ThePCEnthusiast",
+    "claim": "Pricing data for the Intel Core Ultra 4970K and 4870K processors has reportedly surfaced ahead of the anticipated CES announcements.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wQkcxaVFhb0dva2w0Uk13dUhLal9SRlRydS1URUVGMEpZOS14MjNTT3ROTVpQdnpFT05fMXE2dnJwZU5CaXdRdFBkZXRKUUJFYXVzZkJRVVI2Y0hiaFd1d2RqMENQUjk3R3lISDBudVFPY3VBcEdrYzhfWEw5dw?oc=5"
+  },
+  {
     "id": "rumor-2026-12-28-cedc7108",
     "date": "2026-12-28",
     "source": "TrendForce",
@@ -294,29 +318,5 @@
     "claim": "Reports indicated potential policy shifts regarding a sweeping chip export bill as rare-earth and semiconductor stocks reacted to legislative developments.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMkl6M3NLWS01b05GN3ZrbHRPbjVkU0FuUHdQWjg1QmN1UjZqOTRJYnhVX28yZE0yU25QeTRDdzNSRTlqWk1ydXloc3M4X3NITW02aEFCdzlCY0NHaVNaUmp1cVRQeGhncWtQOWFWVzA0b09BMFdUMUNmeVh4SnpPeFFzcE8wVHJaa1AtM1BWWTEwbXBINTNCdW9SQ3BPN1hUTWJQMXZhcWlaRmtxaEJtWkM2S01TLUVKM1RpQWZJWlU2Ul9EbVhpSDVUSW5UTzJpYlh5M01SV3hxRk8zVks5VHNhLTAwbUM1NjVMMmQ1M3prdw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-3fe8353f",
-    "date": "2026-12-24",
-    "source": "GuruFocus",
-    "claim": "Analysts evaluated Intel's capability to fulfill up to $22 billion in announced artificial intelligence chip commitments.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPWlBkUTZEaWMyYjljbm5Jd0o0Q2dOUHRrM0hFMTdkQ1pwdlFvNWR3ZEp1VGtaOTgxcHh5Q1F5QVB6R1NDejE3Wkt6TlRHUGc0UnBUbl9mZmI1U2pzR2xFWnFKVHpWbVJtV2Jsa0stQUpCV0oxbE9DVkliRml0bkMzbEpkX1V0Y1djelpEdWJyRTlwT1c0WlMxSUY4R0FJWFR2c3h2WkFLQkZXUmh4UjVXeExrY0JvTklkM2NIRjdSNmZIazY2S2pZS0lDRmtwaDA5SGpRT2U0eUZTNHY5NWtZcjVDMGVYcVlEbnU4WTZHNW9KT2ROYmtGRTZYcUJHVHQ4NlJ5UGhOSVZydVhvVzlGSFc5bFlkTEtjMUV0S1p0WjdvZ21qZ2w1d0NzcVJKZHVsY3Z3?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-ea0f4c04",
-    "date": "2026-12-24",
-    "source": "BigGo Finance",
-    "claim": "Leadership from Intel and Broadcom discussed industry-wide constraints, noting that capital allocation rather than silicon availability represents the primary bottleneck for artificial intelligence deployment.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UUpmNFc4alpoX055QW9mZ2dScjdVcHFlZ1A2NGVPd1R6akhjbjIyOTRYZEU2ejJBYkZRRG5Vbk9HcTZZcTEzeEFfc25jbk1mOFFIZHFRZVNJZW9ZZjRYRXpGNzNHUWt6M3NyOXN4OHZSMm4xdGc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-f2283689",
-    "date": "2026-12-24",
-    "source": "TipRanks",
-    "claim": "Intel shares experienced downward movement as reports indicated that older Intel-based Mac systems were poised to lose native ChatGPT application support.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5"
   }
 ]
