@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2026-12-27-cb9a241a",
+    "date": "2026-12-27",
+    "source": "Windows Forum",
+    "claim": "Intel reportedly teased Core Ultra Series 4 and confirmed Nova Lake built on the 18A-P node, though public launch schedules and specifications remain unverified.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOFRTR0o5UlkxVXpmam9xTXYzNUYwblZzNERoS3FxbWxjWnRJbTI0T2s0UlNmR284c3V5MzhkcS1feG53aHl4akQySUgtM3FSV21FeXZ0NndMck9sTUg5dnlwV1VzcHFQWFlaNjU2cFBfd1A3NFpScHpoS2xCZi13RWg4SUJBTm9DQ3d0R19kUmtOLUdQRk1BMmNCbXdaZUlyczZoc0ZMRGxDSERnN0s4ckxYdDVHdUhkZ0V5X2RGSnFndTh1WlhhUFB0ckdIRFYtMkFv?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-27-c2834dbf",
+    "date": "2026-12-27",
+    "source": "MLQ.ai",
+    "claim": "The Intel GPU D270 reportedly achieved over 2,000 tokens per second on Qwen4 using vLLM and SGLang.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtyaV8xQUlQYnNMNUFTUWhFWV9odEE1YUdOZjc0MXFhRU40NGx5TVI0TDlkOHdwSEJBalliUjkyT0dhbFhjbFlVME1uY3VTRzRCM3h1OWFHckZvQlJic2MxeDJhelVwRGhaQ1MtLUpJUjdyWWpyVHhiOEhsVUtXMDYwR1Zoa0sxUXZR?oc=5"
+  },
+  {
     "id": "rumor-2026-12-27-ccbacba1",
     "date": "2026-12-27",
     "source": "TIKR.com",
@@ -302,21 +318,5 @@
     "claim": "Intel reportedly targeted a $20 billion opportunity competing against Nvidia, as entities such as ByteDance and Alibaba explored alternative solutions.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWFJZ1hSR1R2bVl6cTNXN2lfdHpRbDZOVWhha2F5dmVJTFVicnFrQlNIMndGODhySFpQZXRaNHlia3NOYjl1aF81WFpGeG5FbVV3M256SlBEd1A2WEhmUFM1X2dLR3ExaTVINEpSZUt4YktXYmZCc2tkdDQ3SFNacU11SkJnQk5sZE9ZaVNkbWRJVUdGWmVsMjVhNy1ZbzdzdHpVNkMzakd4NGVJN0hmSEhKNnhDWXhRRnltWXBfekpmbEh2LWdRTVRFU0FkY1ZJMWEzcUdKTE4?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-fba0586c",
-    "date": "2026-12-24",
-    "source": "TIKR.com",
-    "claim": "Regulatory disclosures showed SoftBank held a significant portion of its 13F stock portfolio in Intel following a price decline since September 30.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQajMzVThPcG5zaTJNWTVTdE1GZVVRdDNIRUd4UUpOVDgxQ05MMldManpYYWRQX2hXT1NPR2prUmRTVVprUUd4S0poYlVQcm02ZU92R1FaX2dZR3hQU0R0TV9hZ1Y1dDF1TUJjeFpVVURRVk1fYTN6UjIySTZWSGp3XzBZaEhLUFpWbFJfWm9RZmpMOGNsb0NheU5WZ3ZwcE50YkVYbU9KT2ltLVhLckNGZTBOM1BzN3dlSlE?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-c3b4bf6d",
-    "date": "2026-12-24",
-    "source": "TrendForce",
-    "claim": "Intel Chief Lip-Bu Tan's new venture capital fund reportedly secured $80 million, drawing notable industry backers including Microsoft and MediaTek chief executives.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbE9icUJyOFlkOHJReDBIbDd2dnZpQ21qTEFPajFXUXBuUlZEMU1BNTBTOU02MFNfaDlRNEpFTnNXbndPMXY4LWJjRno1a3FHa3IwcDRjUTlJeXBCbGJybGp0QWkwWm94WGpvQ1ZHZ1V3N3F3QmRZbXN2SDUwUzdBczdONEduTkFoSlEwRUFnRHNsRDBJbm9wSXk5OF9tQVNWOHAtNVVYbWtVMS1RUU5TUjJxNklPRGFPcl9zTEtlWjV6Q2ROMW5GdHp2X3lRNzJXU2tQMHowb2gtVnNSeUtsZ2tENDJqQ1pPODFV?oc=5"
   }
 ]
