@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-28-ba1b53b3",
+    "date": "2026-12-28",
+    "source": "BigGo Finance",
+    "claim": "Intel reportedly pushed to sell 2 million AI chips in China, seeking to capitalize on market openings following Nvidia's regulatory constraints, though observers noted firm orders have not yet matched reported targets.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5URF91UExUN3NLbjhTWHZib2R6cnNFUllvZFN2dDFMTHpDYTZhdHVVYVlMVkh6ZjRjYkFybHBRSVN1U3g2aXpFLVdvdTNBOTBMc0NiMlpxVTFJbTI1MllnMkZkS3pEQWs3QXVQU0pxY1YteXBsU3c?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-9419121d",
+    "date": "2026-12-28",
+    "source": "GameGPU",
+    "claim": "Industry leaks indicated that Intel's flagship Nova Lake-S processor family will reportedly deliver a 30-45% increase in gaming performance compared to Arrow Lake architectures.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlplX2ZEZ0VFcjdDQVhPX2FFbXB2MU93Y2cySWo1RWxLZm9tLUdfRGJsZVF3bS03czZCRWJzekw5OGtpYUNadVhPRkFKdHZEb3FNNW90d3NodlFGS1U2bml6allHejVsR2ZKS0E1bHZJN3ltMUNTSWNOaVZwQUhYRHFXUE1aeDM1YloyUjA5SkJsZWV1WmY1TXJXVTl6N2pBYlNuUUE1Z3NqTlZybC1QMWFiQmljdjZZb3JfMkFXaEtob2gtam43dUdiNElCc3UyQjgtdA?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-fd5fc557",
+    "date": "2026-12-28",
+    "source": "EE Times India",
+    "claim": "Portwell introduced the WADE-807A Mini-ITX motherboard powered by Intel Core Ultra Series 3 processors.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajZpTGZNckhobVNXcVR3TUFXQzJxVy1GcHZKOEt1aHZHM1dYYzhDbURUWTNPY0ZuMy1JR1JDcnF0MTF2YTVyTE9UeDdZa1NVNmhsTmJxU2x2TEVwc2pQM05YY2ZQZzR5UGNmSFhSZlFQVXJqWnRzcUtSa25Ma1VSZHJiVWxqY3hHTmh6MVhyM05JYkloNVlwTFVFN3pKT3pqNjlhQjA1SThyUkphQ3RjbVI1bXZMQQ?oc=5"
+  },
+  {
     "id": "rumor-2026-12-27-cb9a241a",
     "date": "2026-12-27",
     "source": "Windows Forum",
@@ -294,29 +318,5 @@
     "claim": "Chinese tech giants reportedly committed to purchasing over 2 million units of Intel's new chips.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZHcXZwNnVlS3dSTW9XNmkwVG5mcXFmWWFnMWhPZjIxWWcyVUxrc09SQ3hTRVJSaFI4MXlMZGxRQjY1b0FmNEFTUlNhQjdYOU5aa0NIQ3ZhNVhYLVNYUlVmSTZ1UWE3TzJGY3VpTzFtRXhyTkNyNmNNQTMxUFYxbDVTOUdnUC1UZU9zUExtTWhLY2d0YVNnRTRPUmpRdFdKR1I1cWREOWpvOUJxZE9WdnVIcWNFbGxrb1F3RUFR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-039ce290",
-    "date": "2026-12-24",
-    "source": "Semiecosystem",
-    "claim": "The Department of Defense reportedly awarded new contracts for domestic foundry services.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UZExFWnhsOWZ6bzFSN2lKSWV5X3UyeXlNUkZ5LXBSc1BDMXZIdzZSQldORTdzS3VGek9RSlR3V084UHJCSnVfMzRuQUZMZW1nWmxabDRUTFl3SWtTTGJweTZEU3FIZ2JiTm8weGpBcW9NbjRIb3FJ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-04c31aa3",
-    "date": "2026-12-24",
-    "source": "BigGo Finance",
-    "claim": "Market commentary highlighted a decline in Intel shares following an August share sale priced at $95.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LSV9kaWZhOVBHMHZsLVd6VnQ2T2FFenMzUmp5dC1VN2FPX2VLSktfMVJZUlAzVXppQlZ3ZWNNb2x4RGlGcWdnUnFpUjUwYTlMS0tiUUZJdS1fOV9DX29FLUVDYVRjaHpXLXJqMVAtRzQ0UDJmUHc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-417ab145",
-    "date": "2026-12-24",
-    "source": "FXLeaders",
-    "claim": "Intel reportedly targeted a $20 billion opportunity competing against Nvidia, as entities such as ByteDance and Alibaba explored alternative solutions.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWFJZ1hSR1R2bVl6cTNXN2lfdHpRbDZOVWhha2F5dmVJTFVicnFrQlNIMndGODhySFpQZXRaNHlia3NOYjl1aF81WFpGeG5FbVV3M256SlBEd1A2WEhmUFM1X2dLR3ExaTVINEpSZUt4YktXYmZCc2tkdDQ3SFNacU11SkJnQk5sZE9ZaVNkbWRJVUdGWmVsMjVhNy1ZbzdzdHpVNkMzakd4NGVJN0hmSEhKNnhDWXhRRnltWXBfekpmbEh2LWdRTVRFU0FkY1ZJMWEzcUdKTE4?oc=5"
   }
 ]
