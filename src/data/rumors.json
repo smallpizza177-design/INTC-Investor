@@ -1,5 +1,45 @@
 [
   {
+    "id": "rumor-2026-12-28-cedc7108",
+    "date": "2026-12-28",
+    "source": "TrendForce",
+    "claim": "Intel is reportedly advancing its plans for panel-level packaging, with the technology expected to see accelerated development into 2027.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0hjTGlDVDlCTDRnS1V4M0UycmVmTVBnbDdGVlJDekVzMDJjck9lUnFDSkphVVNFSlVjQjRQbjlwOUhHTWR4STQ0Rks2MXJjZmowVWZ3VlM4ZS1ic3d5VnEtendpUGF6cWNuMzdDZXR6RXpmVlB0clhrRXNvVXRyaWFBNXFzSk1LaGpPb19uWUtwNGxITDVBSDdFZTZVZnVWX05zWTBXdDRBU1QwQWJqVk5TTjdNaUpyazJFVDQtVnBDLXFBT2lwTnh0ZVFnb1B0YldCZzlKVURnX3lURUtR?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-ed0311b1",
+    "date": "2026-12-28",
+    "source": "TrendForce",
+    "claim": "Intel is expected to provide updates on its latest CPU technology during the upcoming CES 2027 event.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lUTVdvSDExZUdjRGJsZDVYRExUTFlEdUZVei1sRHpzYnE1WE5TeDVfOHBpUU1hVVl3WG8yYU1ESkQ5X3lRSVBIa2F1dkRGVlQ2M1F0Y2F3TjNIN1AtalpxblN0eUJzclhVelJRU2Nwd0pWWDN1azdaUF9LWWtsSklwMDNvOEZsYldHU05UbUpsZUtCMDk5Q0RaM1AzQ2FGdDdmMUhCSlYzZHRuazViUFdsakJsaUxvZHJZLVNBU1lRZ3M3S1NPdnV6Rm1aaTFBZjBqbEtaMDR4LWVGamRjZlhraw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-f9aed48b",
+    "date": "2026-12-28",
+    "source": "Windows Forum",
+    "claim": "Pricing information for Intel's Nova Lake Core Ultra 9 4970K and Ultra 7 4870K has surfaced, though availability for the processors remains unconfirmed.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYlBnd2dmVUUxVmdXaDhLWWlXeXUzbjZBQ21RbHdlb1lBaWhBbks0YWx2aFd0cjYxaDhhRFdZSEJycVhNbVlGM0JXX0hLNzZVSU10Y2RQWU1MV3QtN1AzYUhxdUpRWHRISkZsVXNfX0QxTThWQ0pzaWlRcG1ENFZoX2ZwaXd3UlVCU21xUVFwa3hWbE5PRDNMNW5uQTBuVTVHY1Uwak05WXZXUmRlbGF4Si1CRVBYYWIwMnc5SkR3ODJJazdUeW0yUm1Sdkg5QQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-c3106bb9",
+    "date": "2026-12-28",
+    "source": "Yahoo Finance",
+    "claim": "Market analysts at World Trade Securities projected a potential semiconductor industry recovery in 2027, anticipating a re-rating for companies including Intel based on earnings and backlog expansion.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUZscklyakNfaml1cWFHN01pbzIxVGZfUnpDSmUwdS12UUdhWEdZOVBTbkl0bnVQSjhtUzJBMnpaWTdUOVpfLUt4NWl1SHplVWF2NGRma01DdWVjS050VDZkSmlTXzF4ZF9NQnVLRGFlU0xQUmFPRDhqaGpwY1VYUDhCZ3dkekYtbUl4aGhpVmw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-28-7c16ea68",
+    "date": "2026-12-28",
+    "source": "TradingView",
+    "claim": "Intel faces ongoing disclosure litigation and market attention regarding a 9.9% stake allocation involving U.S. government-related interests.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemh2N1VvbW5xUmtydEZwaUtDTTdvSUtrMUw2OWhMTFJ6RFJ2V0RpWi1VbmI5UnRWckhXN2libmxoejRybFN2RDRKX3U3VG8yb1BWekFqbnZQa2ZyYkI1d1oxOWpNMTVMOWZaNXdEdjVmeGlNVEYzN2hMMzdTQWZWb2tUVDhQal9oTzduamUwTFhvdGxPVnFmRjJ1V3FxOFZodVVsYVBsc0JhWkxQdW9qR0t6aFVrWXZXZVBqRGxqU0sxYm9GeWR2NzhEUnlxOGFRV19JRQ?oc=5"
+  },
+  {
     "id": "rumor-2026-12-28-ba1b53b3",
     "date": "2026-12-28",
     "source": "BigGo Finance",
@@ -278,45 +318,5 @@
     "claim": "Intel shares experienced downward movement as reports indicated that older Intel-based Mac systems were poised to lose native ChatGPT application support.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-db607320",
-    "date": "2026-12-24",
-    "source": "TradingView",
-    "claim": "Market analysts evaluated whether Intel can successfully fulfill up to $22 billion in reported AI chip commitments and orders originating from China.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3M2NFpvVi0xRnpobUZ1b1A3VklHbUM1UnVETFMwVFg3cjQ2TlhGRS1sMXpsRHlSV2Q3WFFRRjhkQml1Qlc2N2l1T0xkTUZOcXplVC00WjA0UEg0ZlN1cUkxZVVQU1BrcC1IOWNMb0MyLVFBTEpZdnhoVG8wNDBLNnUwUW82U3h6Wkp0X2JILWZheXlCS2RYUXVXVE9aX2M2SEx6ZVNOaHRpLVFRaVR2ZmthdlpIZnFTazRwTnFVUDR5dw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-96098ea3",
-    "date": "2026-12-24",
-    "source": "TradingNEWS",
-    "claim": "Intel shares drew a target forecast up to $64 amid reports of $22 billion in China chip pledges and legislative developments.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVER3LTVBOWo2Rm9WSW5hNV85N19haWNFeGVIRVNtQTJmY0ZmSkRjcDdTcElJTmRwWGw1VDdudEdUZjFRX2gwcWROWVVTN2MyblNUVDhZOXpEQ3plMkZVWUs0dERnOUkyYWdDd25pOVRudTFJMjJnSlBveHh5R1FTNEZxTmlBRmozTloxSkhOX2pGbjQ2VU9Qa0hoU0h6c2dpRm9DSF9MZEg1aXl0UldXWDdIeDVlZUxOOXh2d0ZmM1dLY3VhVG5kaEJ3bXhWVzA?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-c5b05bab",
-    "date": "2026-12-24",
-    "source": "MLQ.ai",
-    "claim": "Intel CEO Lip-Bu Tan's venture fund reportedly topped $80 million with backing from prominent tech executives.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1pTOXpEUm83N2VHcVVJUllGWXNRQ2dneEkzdE10THExbVdXWVZiYmFyek5Cc2xtNDFranF2OUY3S1Z4c1pLWG5GQnpHQVJqUU1ZSjdLUFJobW1FQzZ4WEdxdXdudkpuV2dSaDFuUXF3OVl5WXVtS3k5UUk3ZlhoUmppWjM2UWJGNUVYSWFjZjlFVGhYeUlr?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-b36663f1",
-    "date": "2026-12-24",
-    "source": "BigGo Finance",
-    "claim": "Intel shares experienced movement following discussions of CPU price hike plans and the U.S. government's equity stake.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yVzczcWhiU2wtb0cwUW1hUHBJcThWU1BwSFE2M2VfWjlNZDJDeGVkSHhXZUVDUTZERTQwbmJhcUUtdWk0cU42ZGh1VXFjV2dCNXM3VGVRQ1Z6MWV3MVgta0pxLWhMQ29XbldvYkhmaEtGZFdXZEE?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-24-8fd3fb6a",
-    "date": "2026-12-24",
-    "source": "Nasdaq",
-    "claim": "Chinese tech giants reportedly committed to purchasing over 2 million units of Intel's new chips.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZHcXZwNnVlS3dSTW9XNmkwVG5mcXFmWWFnMWhPZjIxWWcyVUxrc09SQ3hTRVJSaFI4MXlMZGxRQjY1b0FmNEFTUlNhQjdYOU5aa0NIQ3ZhNVhYLVNYUlVmSTZ1UWE3TzJGY3VpTzFtRXhyTkNyNmNNQTMxUFYxbDVTOUdnUC1UZU9zUExtTWhLY2d0YVNnRTRPUmpRdFdKR1I1cWREOWpvOUJxZE9WdnVIcWNFbGxrb1F3RUFR?oc=5"
   }
 ]
