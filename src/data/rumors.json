@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-29-8f3d1811",
+    "date": "2026-12-29",
+    "source": "Wccftech",
+    "claim": "Intel's future 'Coral Rapids' and 'Iron Rapids' server CPUs may reportedly feature 3D-stacked DRAM directly integrated onto the logic die, as SK Hynix explores a potential 'sHBM' partnership.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORy1DdERSLVJsdDktNjFrbktDZERFMGJHWmx3M1lOSHE1NEp2T3AwWm9Bc0pDcko0ajFHTVdYX1F1ZnBRVDh1eFFxZnE1UmREM2RuYi1zb3R3OGtNTGp5NVNiX0dyLXh4T2lCRkRmS0JUYl9MNFpzOHo3UzFISUY4WNIBhgFBVV95cUxNY0xFTjBGUHp5SktjalQxbUJhUVctU1ZTY0NLLWVBMmNPaXBNN0kwb19SN1psY2JaM0p5ZEk4QmtKNTlGVlhlZ3ZwUFktZ3FkY3lWZ1RlVWZfZFJ5U2wyTVBSNC12OXQ4Q0pkaFQ2RFk4QzlDOF91enFDRTRIU2c0RUI1bWRJZw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-1732dabf",
+    "date": "2026-12-29",
+    "source": "Wccftech",
+    "claim": "Intel's upcoming Xe5 GPU architecture is reportedly slated to power 'Explorer Island' chips built on the 18A-P node around 2028, bypassing 'Crescent Island's' Xe3P design by two generations.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3JhbUk0bXJFOUY4bkQ5bHNZQVhvSWIxdDQzM3pqSVRSNjFBR3pMNHZlVXRMQWdDQ01DbUlvUGVnRTk0dXY5UE9hd1J5VUJZVFhnX21BSW9jazB6ckRabjVQT3IzeGFXbVo1OGJRRk1TcUI1eDEtVzY5bVdjd2l4cXVoNEZ1aldZb2tsQXFaNVhBZWxRb2o1VmxB0gGfAUFVX3lxTFBGVVR0NUthdHdneWdkS2tjRUNiZjRZR05XUUpzNEhzeXRKRkpmU1dWeW5hOE5IMG9tcDJxQmhBbE1fWF9iU1ozYkNIc1dhTFROTkQtd1JDYUZjOUlqV1lmSndXZGJSSkRZb2ZSRGlBWWNBOVhHMWpET1l5WmtWMm5rcWU1QkRHSjNsWUdrZi1tR2t1eTZaU0FFdDNyQXk3Zw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-67c41be5",
+    "date": "2026-12-29",
+    "source": "Manila Standard",
+    "claim": "Intel and Fortinet announced a collaboration aimed at advancing cybersecurity innovations and strengthening global supply chain resilience.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONkVjRGRVc2c3X1gzQVFXaHlGN2doZjJqSkh6ckNnREEwUHVyYzF1N2NOaE5PNEMtdk9GX1hpVVZ1UGRmalpWMmUtUk05cmZMYkJsSWpRY09DNERlNFZfSmRGN01USFFNTlhwR2tJcUd5WGtPZ0psVUpELUFkdVBMYzZrT3paZVBRU05fWkg0d3AzZjdUWjh0a1l2WTZsdXp2VGRoaTNraVM1OEZ2Wlc2MWoydWpzWHJlbTk4UTNpZklVVHg0cG1iWTFUa0RUcHVHN2NsaVFvSXdQVVZNSncwV2VWNk4?oc=5"
+  },
+  {
     "id": "rumor-2026-12-29-e10831df",
     "date": "2026-12-29",
     "source": "BeritaJejaring.co.id",
@@ -294,29 +318,5 @@
     "claim": "Reports emerged that Intel is reportedly weighing TSMC's 2nm process for next-generation CPU core compute dies, potentially shifting the foundry and outsourcing landscape.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-4f365595",
-    "date": "2026-12-25",
-    "source": "아시아경제",
-    "claim": "Industry reports indicated that Intel is opting to utilize TSMC's 2nm manufacturing process, expanding its outsourcing plans for next-generation CPU chips.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZkZfbXNvbFB4QS1VQTRqZWRwT2k0VGdRRUlpcnM2QmkzWkl0MXJIUHNGNlZmTFpZekEzM3lzUXRFQWUyVGVtX192VFlwOGJQem5RYzdiSmVFV3JkT3JscnZQbTQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-8955a081",
-    "date": "2026-12-25",
-    "source": "Pluang",
-    "claim": "Intel shares experienced a 4% decline over the past month amid an annual gain of 55%, while a U.S. chip-export bill awaited executive decision.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTWhtVUZ5RkNmbzZfN1gxN0lwZ0NuUmcwWWE3SGdCdldwU01rMGdLWWJ6Uk1jUGJhOWNrRjNwbjFkaVNZZzJ5WWZPZmtjVXJRZXJ1d21FYThqbGtCYnA5bmhPVG8tUngtOGdwdjhuRG00aUFLQTd3SS1EV1lJVlB4Y0Zn?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-59c688b4",
-    "date": "2026-12-25",
-    "source": "TradingView",
-    "claim": "Market reports highlighted disputed Chinese orders, a 1-million unit supply target, and a 78% increase in data center and artificial intelligence revenue for Intel.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeFNxWWhrQkxNMHd0cnZ3WkxsSW80UFpWbGtCTDVxaXFwQW5jR3p4eWhXeXRwNVB5bGY4blNCTXdFV0FHcjJ6MHFPUm16NzhaTGpYNmlRYWJQYzg4dVNCSDhNTjJYODZsYkZlcS0xczVSb0E4ZXkxSy1UdFR3MHhNVTBoY2wyNFM1UTJvM05FaThfalp2SzduNjVtZm9KblNfekFYa25icGlMRTBWYk4xVFNUWS1qb2pJQXhjbGhkbG1salYwZElsY21kTjl3em5IY3p6SGxrelZqVlFyQzlEYlVlUmduYy1I?oc=5"
   }
 ]
