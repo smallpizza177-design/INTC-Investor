@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2026-12-30-872f9d46",
+    "date": "2026-12-30",
+    "source": "Windows Forum",
+    "claim": "Leaks regarding Intel's 'Explorer Island' indicate a planned Xe5 Edge AI Accelerator utilizing the 18A-P node around 2028.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEVMeE1LSURnclQ1bDlfRWh5QVU2VVNoSEtJcWJzdS1JWGZnYzdYN3VTeE9FLUo5YXdHQzVIbUhybWttV0JjZk56YkExa1ZuR1NpOXN2aUg1SGZGQ09tSGlMZzgwS2JXMFp4V2NRVWE5cEM5a1VMZEJtVVUzRkpMUm96b3Nfempfa2ViY1VTVGtTUEVoMnVYQU9aemlPUldxMUJjRTh1VXA5QUNteTM5Z1lJRG9Mdw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-30-7e2dd3fe",
+    "date": "2026-12-30",
+    "source": "Yahoo Finance",
+    "claim": "Market commentary underscored Intel's positioning as a central component within US chip supply security initiatives.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmxNemI4ZVhiQ1pwai1vUHNCek5aMW5xdzBDRW5wWFh1SC1LMTlhSDlvMU1TcmNKbGtGam56OEpJUDNpTmFzb2hEVkZmc0pWTmtHU256ZFRCeVNhYXF2WXh6UEVUWTlNM28yVFhxc3BZVldyRzczZTdjYm1oYndtX1lPczJuaDBaUXpkX2tDZkg?oc=5"
+  },
+  {
     "id": "rumor-2026-12-29-c668198e",
     "date": "2026-12-29",
     "source": "BigGo Finance",
@@ -302,21 +318,5 @@
     "claim": "Financial market coverage noted that Intel reportedly awaits $9.9 billion in tax-related funding as part of broader semiconductor legislative developments.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxY2E0cVdQLUNPZDQ2bTRTSUgwZXB1QkNjQzVIZkF2cnpJbEFmZElra0hUOWhveUpLcW85SzNHXzQ3TV9QX0dRZ1JoZzBvcTJ2eEF0T3N3U0EzRlNNMllxMHNvOVAxRFd6aFU3V1k4UG9aVEUxRXc?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-3b4d2557",
-    "date": "2026-12-26",
-    "source": "Technetbook",
-    "claim": "Industry analysis indicated that custom ASIC chips are projected to overtake traditional GPUs in global AI shipments, reshaping competitive dynamics across the semiconductor sector.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0hQRGhiLUk2X2dNMHZlcFVJbmdjVkZNeUVCc0loYUMyU2hVT0pseDVDQzVrZW5yLWt3ZXY5YWpubGF0cF85MWQ5SG1UWk1jcG5tODFlTF9WTXhaMEZsWU4zQmdyWXdWaEQ3NjZyQXBvenFIR1E5ZUg5Ykw3dVlVNm9zeDlwSUZk?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-41cafab2",
-    "date": "2026-12-26",
-    "source": "Yahoo Finance",
-    "claim": "Intel shares received a fair value adjustment from analysts as market participants debated the strength of the company's data center segment.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFpvSE9VSTVLMkVhRFlEQ2VzRzF0ZThTeXd5UjdzQUlDZV9IRFpOMVlFaUFnU1NFeWRHWDVmZFo4ckc1MFdQekE2d0lBdTgyN19BRTMwc1BCaHlLN0Nfa2hyQUNac1lNM1ZHME94WTNsWC1UQ3JsQllBVjJ4Q1A1TVI4WXVsdTFXSUd5eE80TnFNZzdWV3c?oc=5"
   }
 ]
