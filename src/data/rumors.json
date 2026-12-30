@@ -1,5 +1,53 @@
 [
   {
+    "id": "rumor-2026-12-29-c668198e",
+    "date": "2026-12-29",
+    "source": "BigGo Finance",
+    "claim": "Intel shares reportedly lagged alongside other chip stocks amid a soft market period for the semiconductor sector.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYXFSdl9KbU5GN3VacV9pQzBtd3Z0YmI1ZXd6dGNnbEYyb20wUGoyMDc2Unc4OXJaZTAwbTdtcjEzT2J3NnA5ZEprOWRadFdQOGFjUldDZVB0T0xkaHdPTk1vSEhKUHQzR0dmbU1lTlltbi1meGc?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-1c7ec0ad",
+    "date": "2026-12-29",
+    "source": "Kalkine Media",
+    "claim": "Market commentary noted that new AI chip export regulations and rules could cap potential sales and pressure Intel's segment exposure.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRDAyYnE5dHZ6bHNlRkJFNExsTVlkLVhMd3ZKNDd0RTlKTGQ0V0dJYV9UV3dIb1BiNllRdDBHay01akJ3SmE0XzA3aGRBY3ZiTnVuTENYN1htRUZIWW1zbjlJYlM2Tk5KdTc2Zm1PLWtQSm9iYjdpbFJWMkhUdi1CUURGbjBaUDNkV1VMcXBTQVBNVnlKT2xOYkNJTEVTTlNxUGQxeU5WSG11SFpZVmxsSDZfblZwRW9zUFE?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-371d161c",
+    "date": "2026-12-29",
+    "source": "TipRanks",
+    "claim": "Intel stock experienced minor downward movement following reports involving telemetry activity and SSD writing behavior utilizing optional diagnostic programs.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNHRkYVMxalRlSjZvUEExSGlQV25wc2NzYTBBOG1QSWtBYmNYYkZkM1o3YVBNOXhnZU5LNE9YN3J1OGlFaE9LUXAzNmNOeVpkTWd5c1hxTEZjZXNtenlrMmdTb1dPcEY3ekg0d0xMRG52TWhxeEJFN25pNHdZOGQwR3ZIM2tsWGFsNTVEQnFRYW5ENXcwT2lkanpRUmp2MVdBaF9Uc2czZTZoQQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-0bd16c55",
+    "date": "2026-12-29",
+    "source": "GuruFocus",
+    "claim": "Options market activity showed an uptick in bearish sentiment as Intel shares slipped during recent trading sessions.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRm5aWVlrakl0elpHY0E1dWphRkFvZmc1cVJvRWVCQUM5c3JWY1ZpeVJ1a0JLbS1RdXA0SUdSQXJZam9FTW40TWRBMTF5NkJsWHh6bmNaOG9PVkJRc0E1aU5va1V0VjJLcEg3T0tLSWhCOHNuUVpJVElmUjFyNExqclkxVFJKc1ZRb1BiR3gwOHBOeG1oTndtZQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-2c9e7f4e",
+    "date": "2026-12-29",
+    "source": "Counterpoint Research",
+    "claim": "Industry research highlighted advanced packaging interposer developments as a critical bridge for bridging performance gaps in modern chip architectures.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ScHRFUXZaVmZEaXlXNHZuS3lYRU9KMDNqUXpoTklIU0hjcGFESFpUYlpqZW9XeERoSlFNMVFpUGc1eWp5OUNpc2xtLTFpVUktRHZPeGJzNmRqOEFkckVXbmR6M0M2N09Rd2VsaFBaem85eEoweVZfTHVkNk9Pdw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-29-5e4f2e12",
+    "date": "2026-12-29",
+    "source": "CRN",
+    "claim": "Year-end semiconductor reviews cataloged major operational changes, leadership shifts, and foundry execution milestones for Intel throughout 2026.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1lsenpwQ1plaVBFZzRfWEM0Uk5CMEtKdE5nbzJXUE83WE14T3lpV0pseHZ5ejFBMWhxb2h6Y3RwSThYWkpXdTRqbERVd0VtRTl5VmZHZjZMNGppTmItekFVb1BaRWFIRnRLWm9MUldZMVkyYzRKRkRZSUp3T2FxMndta0tVZG5la0F0T29nN3pFQS1lTFZ5aTRB?oc=5"
+  },
+  {
     "id": "rumor-2026-12-29-e1c1f732",
     "date": "2026-12-29",
     "source": "VideoCardz.com",
@@ -270,53 +318,5 @@
     "claim": "Intel shares received a fair value adjustment from analysts as market participants debated the strength of the company's data center segment.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFpvSE9VSTVLMkVhRFlEQ2VzRzF0ZThTeXd5UjdzQUlDZV9IRFpOMVlFaUFnU1NFeWRHWDVmZFo4ckc1MFdQekE2d0lBdTgyN19BRTMwc1BCaHlLN0Nfa2hyQUNac1lNM1ZHME94WTNsWC1UQ3JsQllBVjJ4Q1A1TVI4WXVsdTFXSUd5eE80TnFNZzdWV3c?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-af51c80a",
-    "date": "2026-12-26",
-    "source": "24/7 Wall St.",
-    "claim": "Market coverage noted that Intel stock experienced its worst quarter since at least 1980 amidst broader sector pressures.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW5qRnBmM05hUFVGOHBidGIzdnJGd0xzZHBwTC14MkFkaDBSdXl4Z3lrV3ZIa1FReDkwbHYyVXN6VUZQVjV3S0kyOXRCWkNHdS1xZ0lhVlYxUWhueE1LcS1TTVNDUEVoRDBzLWFJLUVlNTdyalV5QlRram15cUlfT09xdFR6TW50RWxqa0JtZ0c1M2lYV0t1eE0xX1NqRXBPZG5MYVFR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-9d6e59c1",
-    "date": "2026-12-26",
-    "source": "shattered.io",
-    "claim": "Industry leaks highlighted an HP EliteBook X Flip G3i device spotted featuring an 8-core Nova Lake processor configuration.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnVHMU8xVl9tOEl4cGFNeHI2aVBtZWlxSnV6TUx0UkU3VXRrMTE2cEhGa25tY2J5MGlGbVdLM2RIVkwtdGRCVWZkTkttUDI3MmJHeWx5ZXVsTWIzbTkwVUhPV01OamR6NE1Ld0ExeFhDZXRHU1NxVWZjMzNOWW5KMHk5ZE0xUXpwMThxazc2R241UVBFVV9ic1Vn?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-3dd2e733",
-    "date": "2026-12-26",
-    "source": "FlipItMoney",
-    "claim": "Reports indicated that Intel, alongside other semiconductor firms like Nvidia and Qualcomm, has stepped up campus recruitment efforts for chip engineering talent from IITs and NITs.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTZwR3ZZZGFrSVd4MXdXWkhBQnNSQmhDNURHMjQwVmNiTTdvMEhzUGNQYkhJNmxJaGxLNS1fV2R5bURuZDlzeGFrRHNBUEdza19DNklUZmprVVZfZkQ5aWF1Mi1yMVBFcXlDX0R3eGRKRFJURkdXXzYwVVlRM0ZNQ2VpNWkyZUlqV1BFNTlMeGQzNkt5QUFXdTY5QXB4MUk?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-93456786",
-    "date": "2026-12-25",
-    "source": "FourWeekMBA",
-    "claim": "Financial data highlighted that Intel stock had gained 54.7% over the course of 2026 while remaining approximately 60% below its historical peak.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FUTEyM05mdEpSTy1lMHFkRzU5V3FfTU5GYXBtRUlDNlNRX0JkTEpMeFZKcDdnc19TMjVPa0xYYi1QcE8ydlAyNzJockMtQk9GQWY3MG01c0YxT01qcGxBSEZReTZERi1vTURCTUZoZThVZkJRT1Nz?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-c5c7802c",
-    "date": "2026-12-25",
-    "source": "shattered.io",
-    "claim": "Industry reporting indicated that Intel's upcoming 52-core Nova Lake processor design may potentially outperform competing architectures such as Zen 6, though specific public release dates remained unconfirmed.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUNSWmJvUVRNT2RwX3Vkd09BTGpqSE9NN2xLeWlLb2h5OVNQd0lHTmxJd2VZRjdkUFhsSlZTRC1qY1lQYWhFSmpWeDB1QjFhd3hfZFVHbEZOQUJUTFJfQ2NxUFBfc0ZnR203dEdFM05oZ1RiSkhTZXlnOGtld0F3TVE2UHFWWmpic2EzaFk2a01NbG93SzBLRllfdTFXSEl4R2Nj?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-25-3ed1f3bb",
-    "date": "2026-12-25",
-    "source": "富途牛牛",
-    "claim": "Intel disclosed technological advances including memory tiering aimed at reducing costs by up to 39%, alongside germanium transistors designed to extend the operational lifespan of CMOS devices.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlNlc1hVYVNmLW5wMnNkS09TaTR1UjFOSEt4RENPaV9ES0FGODRyUTBCazYycEVISWJ4OEx3MjZFeTV5Nzc4THJyS1UwclI0ZExNQWdmUFlZV3ZjeXZzUVFHMzBsUmxUZWRJMTU1SDV6bzV4SkFsYU5ES0FGaUpPUUZfS010NWtYVkRjZDhLNmhPT0c5NGdVcjB4eW5ITHNtSDljdU52X3N0RlliV1ktVQ?oc=5"
   }
 ]
