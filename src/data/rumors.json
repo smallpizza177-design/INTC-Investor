@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-30-15cd35b9",
+    "date": "2026-12-30",
+    "source": "TradingView",
+    "claim": "Intel reportedly explored a potential acquisition of chip startup RosaicLabs, while also opening access to Atom technology to boost CPU sales and close technology gaps.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUNycENCMVdVOUhWZERNMk8xNWQ0TjJjZW1faVNYUUVEUzg2SGFLcGdpZUE5YW8wLXZOekt5R04yaEN1dmhEOXpRN2FfVzUyWU5WYzJleFZXcmtUWGZjajNjX0dEa2d6RHl3dDVuMldXa25NTVZsQnV0OTdSWlVSRDdFVXZpeUh4a0x5cUhWcm5qU1pIQm8xLXV3NW1Qa3hyM2s0ZTVnYWtYZk02NENuZFkxSjQyY2tkaUFMMGJFbmRKQld6RFQwcFFFOXRvelBh?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-30-e532d511",
+    "date": "2026-12-30",
+    "source": "BigGo Finance",
+    "claim": "Intel has reportedly decided to skip its Xe4 'Druid' discrete GPU generation and jump directly to Xe5 for its 2028 AI-focused chips.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0YlpKcUUzU3pMcUNLVTBSNnUwLUZQcWVqd3FSQWJoOVlaYWpPRTduWW5kWFdPVTN1c1ZvLUNJZUNWZHNWNlF3QlZQYzh6Z0w4TXFXNnVpNnlpU1BaWmlQUmdiVDc4cW5CUG1RVEhENzNhaTJTTFE?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-30-d3627b16",
+    "date": "2026-12-30",
+    "source": "Pluang",
+    "claim": "Financial commentary noted that while Intel's turnaround efforts are lifting revenue, proven free cash flow remains a key test for market investors.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxX19CaXZoVzBRMk5ZLXg4WXc3Vzc0S3Fyc0UwT1FJVkN2amVUdFpmQjk1VDh3akk3Uk1GLXJ3Ql9JSDkzeVZPZjhEdC1DbW05dmxIaEVzZG5oLXlTdE5uMFhPbjE1UUpsbHB3X1hrVUxaRU4zWjVwSWRVUGlJdw?oc=5"
+  },
+  {
     "id": "rumor-2026-12-30-872f9d46",
     "date": "2026-12-30",
     "source": "Windows Forum",
@@ -294,29 +318,5 @@
     "claim": "An unofficial Vulkan port was reported to successfully run Intel's Open Image Denoise 3 software on Nvidia GPUs.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGszMnBucU90d2hOQzgyRmdCTFlYR0FrT3dBM3FnYW9BaGZxWEdQRWd2emFNN3RXLUlSVzJ3XzNCZTROQVpBSlAtS3ZLcW5zbGEyZGlmQlpQRnNtQ3FWXzg0XzhDNHJMc1JGUVdRbzZod0hVZ3pBMFpJRzItQ3gxcW5zaThKQWk3ajZoS3BUUkVfbDd1a3c?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-c58ac562",
-    "date": "2026-12-27",
-    "source": "FourWeekMBA",
-    "claim": "Financial breakdowns highlighted that Intel's daily interest obligations and equity-related financing structures remain points of focus among market analysts.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2h2ZjRkcl9uSXU3blhlelJQWEZmNnJRVm5ncmNXZlJsenh3TTdOWXM2OEE0SDR1bTRiSTd5eW9WQWFoRzlNeDZDSnZCVEpEcXJKRXFCbVlvZ0gzU09uVHNvd2llZFJKQXplZjN6U0NxTm9rbzNvZ1FJOUU3eThzUlpKR0Y?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-cc1623be",
-    "date": "2026-12-27",
-    "source": "JournalArta",
-    "claim": "Market coverage discussed Intel's reported $22 billion commitments related to China alongside implications for exporter recession screens.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWNvVFRWdkp5RV9ONmxnYUhmNjJBZUVUem5DcEYxUDFxLWU4WndQQnJvMG50ZF9sUExGM0tPSm1nZjhha2lXajB2ajBTNThCbHZGRE53RUEwTElld2tmakZYTkdLQmFQeFhaWFIzQk14ajRXMlNGQU1pODh6T1M1My02bkRzZVN6bE1jd0xqdlNLdE4wZ2hfSGwteDU0U3RPU0piWTdYZ3ExdzhuM2I1LQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-26-e1d85b54",
-    "date": "2026-12-26",
-    "source": "FourWeekMBA",
-    "claim": "Financial market coverage noted that Intel reportedly awaits $9.9 billion in tax-related funding as part of broader semiconductor legislative developments.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxY2E0cVdQLUNPZDQ2bTRTSUgwZXB1QkNjQzVIZkF2cnpJbEFmZElra0hUOWhveUpLcW85SzNHXzQ3TV9QX0dRZ1JoZzBvcTJ2eEF0T3N3U0EzRlNNMllxMHNvOVAxRFd6aFU3V1k4UG9aVEUxRXc?oc=5"
   }
 ]
