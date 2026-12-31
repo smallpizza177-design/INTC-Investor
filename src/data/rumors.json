@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2026-12-30-21a42386",
+    "date": "2026-12-30",
+    "source": "NoobFeed",
+    "claim": "A hardware leak regarding Intel's upcoming Razor Lake architecture indicates a 12 P-core CPU featuring bLLC technology.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CdzREU0V2aTRXS2RHbThkMV9UZjNpd0ZCbTJTamZYNnBOWnlrdVF5VkVMZ0lMUVdDLTlKMGMwTnJlY1hjUW9HSXFJWlB3ckFyRXVqa25xalFaLW5xR1JRckw3TUFwSDZfYjJIN3BTVjc5RXM?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-30-868f2f39",
+    "date": "2026-12-30",
+    "source": "GuruFocus",
+    "claim": "Intel reportedly explored a new CPU bet and potential investment discussions aimed at strengthening its data center business.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1N1T0ZDb0xjLU5NVWVNWkhnS3U1LVN6RHBwVjJTRU9IZl9qLVNHdTUzSmJ1Mmd2TlprNlRCR1R5Q2I0Q3lZdWl4RnF2VnRDTlpFUTFMbFZLYkRGaG5DeGxFZ0JPZFZpWkd3SnhZTWNvVFZ1YlIzN0stRHczZU5jcFVLdVlhMTZ6Yzhsa3RqbG5MYUhoT3pVaF9yNjhmc0l6Um1WSEk4cHBCV0c2?oc=5"
+  },
+  {
     "id": "rumor-2026-12-30-15cd35b9",
     "date": "2026-12-30",
     "source": "TradingView",
@@ -302,21 +318,5 @@
     "claim": "Industry analysis from SemiAnalysis indicated that AI coding agents spend disparate machine time on Intel and AMD chips, which market commentators framed as a disadvantageous development for Intel.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNekVNaS03QkRwMlVnMEZVdVpzRjVQd080c0Y2NnJtdWZlNm8tb0pmZWNldGVHMHRlaWZRT0VOXzJ5UTFMVGhBRG9CR2ZPc25JY2F0NFVVVXhrTUVza1ppUzdBZmdTSjhSRUJxNEctTHprSVFVeFZRQXNKYWFTQTk0aFZxaEROdG03ekNpU21Bellwamc2cXE5cDlXbTdSQXFnZjRXZ0hJNDBURlE1NkFKVXpweWNoemRUaUo1YXBlYjhOVlEtQ2FNY2Q4bDJkUlUybk5hV1hWNllGZw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-ed6d19fa",
-    "date": "2026-12-27",
-    "source": "TipRanks",
-    "claim": "Reports emerged that political leadership stated an intention to sign legislation aimed at curbing China's access to advanced chips.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHUyR05LemRNR1k4MG5CbnpiSHhqVjZFQjg4RF9kNnU4SVREdldZU2p6Y0hobkhzWWpwZGx3NkdSUlNkSUU2VWlaYy05ZnNFeWxFOWRMSk5xTzdtUFREMzE2d29TMWxudm8tWnpKVkZSR2d6Y3IxQTVLQzdSSThTQzBadXJIb2ItMmNydFpleGFMWV9WZlluVWV2UHU5QXdNWjBMQk50YTJITVEzekNYLWVibTVBcDFfZHl4cXlB?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-f2b7a5ef",
-    "date": "2026-12-27",
-    "source": "Digital Foundry",
-    "claim": "An unofficial Vulkan port was reported to successfully run Intel's Open Image Denoise 3 software on Nvidia GPUs.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMGszMnBucU90d2hOQzgyRmdCTFlYR0FrT3dBM3FnYW9BaGZxWEdQRWd2emFNN3RXLUlSVzJ3XzNCZTROQVpBSlAtS3ZLcW5zbGEyZGlmQlpQRnNtQ3FWXzg0XzhDNHJMc1JGUVdRbzZod0hVZ3pBMFpJRzItQ3gxcW5zaThKQWk3ajZoS3BUUkVfbDd1a3c?oc=5"
   }
 ]
