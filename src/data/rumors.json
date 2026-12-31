@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2026-12-31-bccc09f6",
+    "date": "2026-12-31",
+    "source": "Barchart.com",
+    "claim": "Financial commentary highlighted differing returns between Nvidia's investment stake in Intel following its August stock participation compared to general market investor positions.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWEhGb2hoVF9iTDA3bzlwc3BwOEs2QVZ1Ql9NQUJ4VlB0Ykw5LUlTNXpqbFQyNndpc1ozajZzWW1rc2pvb1luY0pfSGlRMjBpdUZrVFlEczNGWXQtR3A0SnVmcHI5V1VaQjJ5dGpBQ0ttbFZJVE1KU01tM2lyVW94ckNCUXVTVnJWNTkwbngwWHBNcW9RWUt5OUVfQy1TNHlyZ1ZwdC1JZkRJQVMwUUlielZ3QklOcjFwVmlOWGRxZXhxbDY3aHhDYUdERkZfMnd3V3pRQmJ5ai1JRGVEUDZEZHowbkRjYWlVX2FxVHNHNzhlRnFCR3paNQ?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-feba5516",
+    "date": "2026-12-31",
+    "source": "BigGo Finance",
+    "claim": "Industry analysis from SemiAnalysis suggested that competitor AMD's Venice server chips may see strong adoption relative to Nvidia and Intel products as AI agents increase CPU demand heading into 2027.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94OGNQMXBtNFVmQjQ0YmtyT3hkRXFWcEVHbzlNZkUwbkRuZ1NkVHpqWm1GTHA0b2M4QTM1cllOc2FVaXd6WGhCTWtmd0xSeDhBcTN6bEtBQ2xHcWhYQy1FSlFQUk9fSEhFdjF6YWQtQVJ4Z3pyR0E?oc=5"
+  },
+  {
     "id": "rumor-2026-12-31-23596e09",
     "date": "2026-12-31",
     "source": "Electronics Weekly",
@@ -302,21 +318,5 @@
     "claim": "Intel faces ongoing disclosure litigation and market attention regarding a 9.9% stake allocation involving U.S. government-related interests.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemh2N1VvbW5xUmtydEZwaUtDTTdvSUtrMUw2OWhMTFJ6RFJ2V0RpWi1VbmI5UnRWckhXN2libmxoejRybFN2RDRKX3U3VG8yb1BWekFqbnZQa2ZyYkI1d1oxOWpNMTVMOWZaNXdEdjVmeGlNVEYzN2hMMzdTQWZWb2tUVDhQal9oTzduamUwTFhvdGxPVnFmRjJ1V3FxOFZodVVsYVBsc0JhWkxQdW9qR0t6aFVrWXZXZVBqRGxqU0sxYm9GeWR2NzhEUnlxOGFRV19JRQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-ba1b53b3",
-    "date": "2026-12-28",
-    "source": "BigGo Finance",
-    "claim": "Intel reportedly pushed to sell 2 million AI chips in China, seeking to capitalize on market openings following Nvidia's regulatory constraints, though observers noted firm orders have not yet matched reported targets.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5URF91UExUN3NLbjhTWHZib2R6cnNFUllvZFN2dDFMTHpDYTZhdHVVYVlMVkh6ZjRjYkFybHBRSVN1U3g2aXpFLVdvdTNBOTBMc0NiMlpxVTFJbTI1MllnMkZkS3pEQWs3QXVQU0pxY1YteXBsU3c?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-9419121d",
-    "date": "2026-12-28",
-    "source": "GameGPU",
-    "claim": "Industry leaks indicated that Intel's flagship Nova Lake-S processor family will reportedly deliver a 30-45% increase in gaming performance compared to Arrow Lake architectures.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdlplX2ZEZ0VFcjdDQVhPX2FFbXB2MU93Y2cySWo1RWxLZm9tLUdfRGJsZVF3bS03czZCRWJzekw5OGtpYUNadVhPRkFKdHZEb3FNNW90d3NodlFGS1U2bml6allHejVsR2ZKS0E1bHZJN3ltMUNTSWNOaVZwQUhYRHFXUE1aeDM1YloyUjA5SkJsZWV1WmY1TXJXVTl6N2pBYlNuUUE1Z3NqTlZybC1QMWFiQmljdjZZb3JfMkFXaEtob2gtam43dUdiNElCc3UyQjgtdA?oc=5"
   }
 ]
