@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-31-23596e09",
+    "date": "2026-12-31",
+    "source": "Electronics Weekly",
+    "claim": "Intel is reportedly considering the acquisition of CPU startup Rosaic Labs as part of ongoing efforts to strengthen its processor roadmap under Lip-Bu Tan's leadership.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREQ5aHpScm1RWW1mY19vdXgyNUZkdmhKV2RXYTNNc2ZrM1JwMEdJTlZyYVNIWFYyZjRaYmZNdDgxUk1lMzR1eVRLSFFMdTN5ZUptbTdzNU9nZUluOElQV2FfUDJDTXgyVUdacHEweHlGWUZqck1KVzFEb2hkdWRmdFNQU0NyMkR6V3c0aHp1N0lWVnVnbjd2REJNNWVvRkZ1U2pPOEMwQW5QcDRaUDFV?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-16273289",
+    "date": "2026-12-31",
+    "source": "GameGPU",
+    "claim": "A significant portion of Intel's upcoming Nova Lake CPU lineup is reportedly slated to be initially built using TSMC's 2nm process technology.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2w0U2pycDhJS3pZUGRTdHNoX09MSlRwaU1fMHlwUFRaSkdQa3h5cTBKczlUTXM4SG5TYkNkYzlTSmEwNjJ3RTBZdnkxYzUxYWE5ZXNNYUFrZkpmTUxLdmxUWDVxMGczWG9iVVV0cm8wOXF3UXNieW5RYTQxUTVLZk9FU3lodmx4NTlJak1kRHlOVEVRRTNLZ21yamprV0JCQ29hS1ROMVZPTkJ4OWo0eUZkVHBZRFpOVzJvTzY5VWlzb0RPZHJOTw?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-94d96b89",
+    "date": "2026-12-31",
+    "source": "shattered.io",
+    "claim": "Reports emerged regarding Intel's Explorer Island GPU and potential Xe5 architecture details, though official confirmations remain absent.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUld1STdUc000VVRma2FTZ2ZJTGpGX05HdnhleTJIQm1mZTJFTFRvVWR4dTZYblJsNDF2WkRfbkhVLXRKSE1HUTdCMF8zR0lyNHFVUEJ4YzF3cUdtblM1dnlVczBEYl9HTndiQjBadzZuakE1T3FRR01mZWEyY0NTaWdLQzA?oc=5"
+  },
+  {
     "id": "rumor-2026-12-30-21a42386",
     "date": "2026-12-30",
     "source": "NoobFeed",
@@ -294,29 +318,5 @@
     "claim": "Portwell introduced the WADE-807A Mini-ITX motherboard powered by Intel Core Ultra Series 3 processors.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajZpTGZNckhobVNXcVR3TUFXQzJxVy1GcHZKOEt1aHZHM1dYYzhDbURUWTNPY0ZuMy1JR1JDcnF0MTF2YTVyTE9UeDdZa1NVNmhsTmJxU2x2TEVwc2pQM05YY2ZQZzR5UGNmSFhSZlFQVXJqWnRzcUtSa25Ma1VSZHJiVWxqY3hHTmh6MVhyM05JYkloNVlwTFVFN3pKT3pqNjlhQjA1SThyUkphQ3RjbVI1bXZMQQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-cb9a241a",
-    "date": "2026-12-27",
-    "source": "Windows Forum",
-    "claim": "Intel reportedly teased Core Ultra Series 4 and confirmed Nova Lake built on the 18A-P node, though public launch schedules and specifications remain unverified.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOFRTR0o5UlkxVXpmam9xTXYzNUYwblZzNERoS3FxbWxjWnRJbTI0T2s0UlNmR284c3V5MzhkcS1feG53aHl4akQySUgtM3FSV21FeXZ0NndMck9sTUg5dnlwV1VzcHFQWFlaNjU2cFBfd1A3NFpScHpoS2xCZi13RWg4SUJBTm9DQ3d0R19kUmtOLUdQRk1BMmNCbXdaZUlyczZoc0ZMRGxDSERnN0s4ckxYdDVHdUhkZ0V5X2RGSnFndTh1WlhhUFB0ckdIRFYtMkFv?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-c2834dbf",
-    "date": "2026-12-27",
-    "source": "MLQ.ai",
-    "claim": "The Intel GPU D270 reportedly achieved over 2,000 tokens per second on Qwen4 using vLLM and SGLang.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtyaV8xQUlQYnNMNUFTUWhFWV9odEE1YUdOZjc0MXFhRU40NGx5TVI0TDlkOHdwSEJBalliUjkyT0dhbFhjbFlVME1uY3VTRzRCM3h1OWFHckZvQlJic2MxeDJhelVwRGhaQ1MtLUpJUjdyWWpyVHhiOEhsVUtXMDYwR1Zoa0sxUXZR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-27-ccbacba1",
-    "date": "2026-12-27",
-    "source": "TIKR.com",
-    "claim": "Industry analysis from SemiAnalysis indicated that AI coding agents spend disparate machine time on Intel and AMD chips, which market commentators framed as a disadvantageous development for Intel.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNekVNaS03QkRwMlVnMEZVdVpzRjVQd080c0Y2NnJtdWZlNm8tb0pmZWNldGVHMHRlaWZRT0VOXzJ5UTFMVGhBRG9CR2ZPc25JY2F0NFVVVXhrTUVza1ppUzdBZmdTSjhSRUJxNEctTHprSVFVeFZRQXNKYWFTQTk0aFZxaEROdG03ekNpU21Bellwamc2cXE5cDlXbTdSQXFnZjRXZ0hJNDBURlE1NkFKVXpweWNoemRUaUo1YXBlYjhOVlEtQ2FNY2Q4bDJkUlUybk5hV1hWNllGZw?oc=5"
   }
 ]
