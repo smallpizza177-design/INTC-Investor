@@ -1,5 +1,37 @@
 [
   {
+    "id": "rumor-2027-01-01-92f138ba",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "Intel's custom chip run rate reportedly topped $5 billion under CEO Lip-Bu Tan, with market chatter suggesting potential expansion into server chip designs traditionally led by Arm.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV0Ribk8xSU1WUDExa2dDdE9JS1hvRTk2dnVXQmhwT1RJMFZHRUVfbFdyUGJ4RkY1WTFrajdZcW1XS2pSZUJ5ZHNEbGpoQ01GZEx4V1I2S3FwZzJKSC1VQWJHRm9yTVhRUHppeGtNS1dTY2F3eDNWUGprR1B1Ukk0NUd6cmhZNWpEODI1cEswRHJ3SFllUmxTQ2Vnc3JHUnFkVnhSUnpBWGVJRENlOVZFOVpMVnNRenpIbkt2bEZsTVBaUkEzRXRQT0U3eGU?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-ce8b7924",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "Market reports noted that Intel leadership indicated ongoing collaboration with Musk's Terafab initiative amid concurrent industry discussion surrounding a potential TSMC partnership.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdEowVWFCTXlWdzhDRml5THY4REhRMktOUFczZzJKZjhfaDg0dWc0OTV6MlhBRFgzWU5jb2hubmpzYXc1NWlCaW9DQjNoZFZjVFlmZC1FaXg2WmxoU1VsTmZaVXJCSDRKSU9OTzdoS2VRMnVhZGVlQk04aXhwNGt0dGg0RkYtd24tR2RRcWlxa3cyOFBpQndMRFJWa0lwTzV5RFRTNVpTaDA0UlJTQ1BMMHR1alZaazN5RTBSSWxaQl9Tcnc0blJxWUJlMWtGa3pBS2Rhb0UyYjBFVXg0SjBrRzFCWHk5UzJ1YWtHcXRYVzJmMTU1MElVRzRvU1o5cUU?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-61c9f2e2",
+    "date": "2027-01-01",
+    "source": "Foro3D",
+    "claim": "Industry tracking indicated that Intel's upcoming Xe5 architecture has been associated with Explorer Island, with manufacturing slated for the 18A-P process node around 2028.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHdFeEtfVTJzOWdReTBZYTQxeVoyeWR3SFJodnRGN1FYSnBuUVgyX29nczEzNm5oRmFpTUlPLXFuZmptdWh5ajd0alZoZ0xWWWo2cXVZYXJRdWZoTEV4QUtlMkRMbkNmWWhNZWJwc09zOE5tWS1XcjFkZXBZSFIwUG1zcENwOHJTQ3owRXlwNjVkWUhPeGNCU1NCeXBxdHMyTGdUaG90TzgtbW1OazhMZWxSbDdvMkxiRkphVw?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-f27c06a7",
+    "date": "2027-01-01",
+    "source": "The Globe and Mail",
+    "claim": "Intel's CEO reportedly described cutting-edge semiconductor fabrication as increasingly expensive, underscoring ongoing capital expenditures involving ASML equipment.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOU3NVM1RUdFRSY0Y2VWRfN0FrYUpUd0ZocDg1NlRpVDNsWFpNRTJteHJ5bU8wRXVQcko1VnhQR2VUcTVWY3FBZlFJZzBTM3NqTUgyVFFYaXhSX2dxR3k1eklad3VvZEpycjBFcHNsdUg3U2xXZFB6aTFIMEpmTzQzd2hMbVpGdldObGJJUk4zYXhWbVZNeGR2VWw5MC00S3JIWjZXcG5zTTJ6MElZbmM5UzctRGNqUktHbHROUU83ay1BVmFWb0ZDUnNhdXZhTlZEcVJnekpWYW1qcWRveDBObTdDanhES3NWbnpsNGlid2g3ZzFnQ3Uwa1FKWW1jRjg5SHg4d2xXcFVrUFY2NVdNT2pONFFjdw?oc=5"
+  },
+  {
     "id": "rumor-2027-01-01-ae76b274",
     "date": "2027-01-01",
     "source": "Stocktwits",
@@ -286,37 +318,5 @@
     "claim": "Intel and Fortinet announced a collaboration aimed at advancing cybersecurity innovations and strengthening global supply chain resilience.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONkVjRGRVc2c3X1gzQVFXaHlGN2doZjJqSkh6ckNnREEwUHVyYzF1N2NOaE5PNEMtdk9GX1hpVVZ1UGRmalpWMmUtUk05cmZMYkJsSWpRY09DNERlNFZfSmRGN01USFFNTlhwR2tJcUd5WGtPZ0psVUpELUFkdVBMYzZrT3paZVBRU05fWkg0d3AzZjdUWjh0a1l2WTZsdXp2VGRoaTNraVM1OEZ2Wlc2MWoydWpzWHJlbTk4UTNpZklVVHg0cG1iWTFUa0RUcHVHN2NsaVFvSXdQVVZNSncwV2VWNk4?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-e10831df",
-    "date": "2026-12-29",
-    "source": "BeritaJejaring.co.id",
-    "claim": "Reports indicated that policy moves and legislative developments regarding China AI chip export restrictions moved forward, impacting broader semiconductor market sentiment.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Oem44NlZuY2xNMC1ZazA0R3FVZzBFOWN1VkNOWms3UXJwSDNQTDJhVWFuZURUcjFUZ3dZVkdoR0Nid2JJc25fckJtUVg5OGF6anB4N1YySE1QYm5hMHBKQ1YzRDhXNGhmcGd2clpzaWRyZw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-1791324a",
-    "date": "2026-12-28",
-    "source": "XenoSpectrum",
-    "claim": "Industry tracking indicated that Intel is reportedly positioned to lead High-NA EUV tool purchases with an estimated eight systems by the end of 2029, outpacing competing commitments.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uYjE1aERMMkwwZC1SbG04OVlBd1hIcUtnTm1ZMHFJRjUzSDE1VHZ3Sml6S0l6Y25XVnZybDdXeW54bHZHZ2t1TWZ3cE5MTnIxRVNKM2cyYW5weDN5SzNJbG1rbk5maDA?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-e31694ce",
-    "date": "2026-12-28",
-    "source": "TipRanks",
-    "claim": "Intel shares experienced modest gains amidst evolving policy developments regarding new chip export restrictions affecting tech shipments to China.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekFlcF9YU3RKX3ExQy1tdzV3SDYybWlWR2pYS0oteUJ1UTJlYVZLVVpsR0hMZEMtbHRYS201UjdFcEpNVGhQQVQ4QU5VdEhpSXVUQm94NEJVQi1udHJNeXQyNEN6dXlMWWRuZTZENFc4amRwcThydWZvTzZtTG9pSV83OVZnRGY0WHlB?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-9d73127c",
-    "date": "2026-12-28",
-    "source": "TechPowerUp",
-    "claim": "Industry analyses and reports suggested that Intel is projected to remain the largest buyer of High-NA EUV lithography systems through the year 2029.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFBDeXBTNW1rRDhfLXBLS1NoS2l6dllPYzdPQmhTbkxSV2FSWDVTRjY3TGtoMWozNHZSTE9JMTcxR0FHNXp2dkdrS1V4a2ItMjlrYVVMajRZUlQxa0FLc0hHS1dEek01cUprNXVwMXFrSWMzRnVXNE9ZU2Znd1dsWkxSWkozZE02bUJnd2ZQX3dmTkVnTG54REs2cXhtWG1tSFZnUTRnUdIBrAFBVV95cUxPc0VnVGt6UE9rSEdDMEU0OEVyemxMRHM0cVZ5dERZcldKM2d2ZnRTRXprVkthRHhnaVFYRjQ3QjJHbTZIa3lRdVRjbzdueWV5VkNhVEZjTEZ4OFVsdm9qb3NiUmJOTGg3cndjdlA2TGtqcXY3bEJQcTNJVUZJOFZnLWFCellmSUZPVkgxWjhXRV9tRjN6OXl1TlFYd1lRQjk5SkFFdEpLWG1NSmV5?oc=5"
   }
 ]
