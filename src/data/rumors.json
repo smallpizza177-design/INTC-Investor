@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2026-12-31-d5ec5fe3",
+    "date": "2026-12-31",
+    "source": "TradingView",
+    "claim": "Intel reportedly appointed Vishnu Venkatesh as its new chief accounting officer.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVpFc0RteV9lOEZHMkpiYUZfcTBERXR4RnlkNkNtR0Z1MTRQejNpbXpkUTdEdDk1YlByVy1sNlBKMzQ0anRTWm1JOWN0SzVjc0RUMjJLbkVxMlRIZHlDdTNLT2tCZjZONVg1OFBZUEFSTUoya0FtN1dXX3Z5VnFKVHVHV04xLUVOcnpqak1IWnhkOVh0Wk9CNTlEdlllY2Y5YXNnNEZJN2hCWGNSWWVleXdNN1dBZVJLMGthejVB?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-fff1b93c",
+    "date": "2026-12-31",
+    "source": "FourWeekMBA",
+    "claim": "Market commentary discussed potential discussions regarding the US government possibly acquiring a 241 million share stake in Intel at $20 per share.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUQwekhTM1l0Yi1mZXZ4Yno3ZXE5SHlmWTdkX0N5WUpFYWFVQXBMajVVMFQyYjJuc1FobHVwWmwxZkx2NHFYN0hjYmw0UndzTEhCRWZBaVZ0anZIZUdoallWNktkWVlTb1NqMlUwLXNNaDlNZ09Ja0hzbzZEajN3eTA5NEZVWGRGaDNSeUFucWI?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-2598cd1e",
+    "date": "2026-12-31",
+    "source": "Club386",
+    "claim": "Industry speculation and guides outlined anticipated specifications and release details for Intel's upcoming Nova Lake CPU lineup, also referred to as Core Ultra Series 4.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jWlowMUdHSlFrb2l2blJpb29iVEFtTGJVTFNIcHNzWnEwTVRJdTVUalJkbkpNOXZ1eGJKcXhObHNNeG9NSFl6S3NhNXpMeEdabXlobmF5VEtLZw?oc=5"
+  },
+  {
     "id": "rumor-2026-12-31-bccc09f6",
     "date": "2026-12-31",
     "source": "Barchart.com",
@@ -294,29 +318,5 @@
     "claim": "Intel is expected to provide updates on its latest CPU technology during the upcoming CES 2027 event.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lUTVdvSDExZUdjRGJsZDVYRExUTFlEdUZVei1sRHpzYnE1WE5TeDVfOHBpUU1hVVl3WG8yYU1ESkQ5X3lRSVBIa2F1dkRGVlQ2M1F0Y2F3TjNIN1AtalpxblN0eUJzclhVelJRU2Nwd0pWWDN1azdaUF9LWWtsSklwMDNvOEZsYldHU05UbUpsZUtCMDk5Q0RaM1AzQ2FGdDdmMUhCSlYzZHRuazViUFdsakJsaUxvZHJZLVNBU1lRZ3M3S1NPdnV6Rm1aaTFBZjBqbEtaMDR4LWVGamRjZlhraw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-f9aed48b",
-    "date": "2026-12-28",
-    "source": "Windows Forum",
-    "claim": "Pricing information for Intel's Nova Lake Core Ultra 9 4970K and Ultra 7 4870K has surfaced, though availability for the processors remains unconfirmed.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYlBnd2dmVUUxVmdXaDhLWWlXeXUzbjZBQ21RbHdlb1lBaWhBbks0YWx2aFd0cjYxaDhhRFdZSEJycVhNbVlGM0JXX0hLNzZVSU10Y2RQWU1MV3QtN1AzYUhxdUpRWHRISkZsVXNfX0QxTThWQ0pzaWlRcG1ENFZoX2ZwaXd3UlVCU21xUVFwa3hWbE5PRDNMNW5uQTBuVTVHY1Uwak05WXZXUmRlbGF4Si1CRVBYYWIwMnc5SkR3ODJJazdUeW0yUm1Sdkg5QQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-c3106bb9",
-    "date": "2026-12-28",
-    "source": "Yahoo Finance",
-    "claim": "Market analysts at World Trade Securities projected a potential semiconductor industry recovery in 2027, anticipating a re-rating for companies including Intel based on earnings and backlog expansion.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUZscklyakNfaml1cWFHN01pbzIxVGZfUnpDSmUwdS12UUdhWEdZOVBTbkl0bnVQSjhtUzJBMnpaWTdUOVpfLUt4NWl1SHplVWF2NGRma01DdWVjS050VDZkSmlTXzF4ZF9NQnVLRGFlU0xQUmFPRDhqaGpwY1VYUDhCZ3dkekYtbUl4aGhpVmw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-7c16ea68",
-    "date": "2026-12-28",
-    "source": "TradingView",
-    "claim": "Intel faces ongoing disclosure litigation and market attention regarding a 9.9% stake allocation involving U.S. government-related interests.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemh2N1VvbW5xUmtydEZwaUtDTTdvSUtrMUw2OWhMTFJ6RFJ2V0RpWi1VbmI5UnRWckhXN2libmxoejRybFN2RDRKX3U3VG8yb1BWekFqbnZQa2ZyYkI1d1oxOWpNMTVMOWZaNXdEdjVmeGlNVEYzN2hMMzdTQWZWb2tUVDhQal9oTzduamUwTFhvdGxPVnFmRjJ1V3FxOFZodVVsYVBsc0JhWkxQdW9qR0t6aFVrWXZXZVBqRGxqU0sxYm9GeWR2NzhEUnlxOGFRV19JRQ?oc=5"
   }
 ]
