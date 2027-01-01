@@ -1,11 +1,43 @@
 [
   {
+    "id": "rumor-2027-01-01-ae76b274",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "Intel, Nvidia, and AMD stocks reportedly slid following reports that the Trump administration allowed the China chip bill to become law without a signature.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-d4c60963",
+    "date": "2027-01-01",
+    "source": "Windows Forum",
+    "claim": "Market discussions highlighted Intel's 2026 progress, including a reported Microsoft EMIB deal, 18A development updates, and ongoing supply chain challenges.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmN0ZWxqbWZxSjlRekRod2Z0R0pYYWl0UjVUc2hfODdoRkFHT3ZjVldma1RSNUx4SUMyWndTdzE4SS1mdVZPQ0xOZkh2QkpVM2ptRnF5UlRSOU1wX2FYeDJ1WUZxNlRub2s3N2RrYXgtZk0tV1RnOWQ3T1kxMklTcGhVVjJqWDd6X3V2ZjFlRE94S1RNSEV0Mi1mdDRKYzFBQU1HQzFON2pmc01wb3VsVE9Qbw?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-7c257d83",
+    "date": "2027-01-01",
+    "source": "Vietnam.vn",
+    "claim": "Reports indicated that Intel Vietnam currently contributes over 50 percent of the total global assembly and testing output.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTliUlZqX3lNclVSMzkzeGFDZkxHSW9yWWZPbnk4ZHMwc1ZqbGVZLVVHcGVvZnZrMjVyd2hENlVJQ1dJUGd4SjNPWE1NTnRSemk4M0tQOGRkYVhoYmt0eWFyZTA3dnkxLWRWT1ZGVW1qbUQyallrUWtPUXdzc0J1WUpWOHpJWF9fU3c5NFprMDFONWxwUWYzMUlyQ0Iza1Ra?oc=5"
+  },
+  {
     "id": "rumor-2027-01-01-28c2fe4d",
     "date": "2027-01-01",
     "source": "Stocktwits",
     "claim": "Market commentary noted that Intel stock slid overnight as the company reportedly sees Nvidia taking a larger share of AI server CPUs, though Intel remains optimistic that emerging AI agents could double its overall opportunity.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHp1ZWRQZ2p5ejlub2VBMUNuS3JBYWM1YnVRMGxwYnJpektsMndwVFZyemxsM21MUi14UjV2dFBQZnIzOVBrSUlRcFlUemRqaU9EcllSYjk5ekhuQmdVbjhrck9WNmlVOWFLNzljU0Via2JqLWJfQWRBNWp1OUFYWUJVOUV1eFFvSWVDODdXQ2E0cUZjU0pyM1l4WmxFZjVtSkN4WHplcS12Zk1NQzRJbGIzUGdzNGRPYWRWRXhDelRsTWh1WVIxUTF1elFaNDFNVnc?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-e8f5dbf8",
+    "date": "2026-12-31",
+    "source": "Stocktwits",
+    "claim": "Intel CEO Lip-Bu Tan reportedly stated that multiple customers are evaluating potential foundry tie-ups.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEtERFR0eTZIdl9CTEtwT1h2aEcwUkhfUG1YaG5Tcm5uR2c1blJBY2ZlajBHR0dLdkhac1cxcFQtb0Vva2piLUxLcTFtNWJLaU9Gbm1YNTl2aFhxY01wNHM5LWRiQ3NfZG9pWmZzSFZnb0JUVzd2X3BNeWdsOHM4dUpsRzRuLVZFN1NzbWtNYXVVY01GVnlTZ3dfbTVqRkFaWDFPci10VTViTUVucVAwUzV0WG5iZ0FMZ2tIMzRNa2RicHBxZXF5bjh3SXdrNFVZQ2ZxeTdUc3M?oc=5"
   },
   {
     "id": "rumor-2026-12-31-f9332666",
@@ -286,37 +318,5 @@
     "claim": "Industry analyses and reports suggested that Intel is projected to remain the largest buyer of High-NA EUV lithography systems through the year 2029.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFBDeXBTNW1rRDhfLXBLS1NoS2l6dllPYzdPQmhTbkxSV2FSWDVTRjY3TGtoMWozNHZSTE9JMTcxR0FHNXp2dkdrS1V4a2ItMjlrYVVMajRZUlQxa0FLc0hHS1dEek01cUprNXVwMXFrSWMzRnVXNE9ZU2Znd1dsWkxSWkozZE02bUJnd2ZQX3dmTkVnTG54REs2cXhtWG1tSFZnUTRnUdIBrAFBVV95cUxPc0VnVGt6UE9rSEdDMEU0OEVyemxMRHM0cVZ5dERZcldKM2d2ZnRTRXprVkthRHhnaVFYRjQ3QjJHbTZIa3lRdVRjbzdueWV5VkNhVEZjTEZ4OFVsdm9qb3NiUmJOTGg3cndjdlA2TGtqcXY3bEJQcTNJVUZJOFZnLWFCellmSUZPVkgxWjhXRV9tRjN6OXl1TlFYd1lRQjk5SkFFdEpLWG1NSmV5?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-935c5c68",
-    "date": "2026-12-28",
-    "source": "TradingView",
-    "claim": "Financial reports noted that Intel's data center sales experienced a significant year-over-year increase, though forward-looking guidance pointed to lower near-term expectations.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEEyanlKNVNLa3R6aXI3WXh1QkpOU05DYmtFaGZpak1Xb0lXTDVLUFZiVHFXVEpiWktMeE5ZOFNTcVgweHBIVkxuVUxjdThUV1M5ZjlCSVh1WVlPSDQ2VGlxVGJrUThJMTJRQW9hVGFzSmo5bkhrYi0zNW9GYTNSVGtncVZPQl9KMHQtWjQwZm5OdHpZX3ZXRHA0RF8wcDhWU01qTG9LLXlLNFJqYTZhVGJoMzJZNkxDYjRXYUEwVHMydlU?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-3f04ef40",
-    "date": "2026-12-28",
-    "source": "Yahoo Finance",
-    "claim": "Intel reportedly pitched its D270 AI chips to China tech giants, seeking to navigate regulatory challenges and capture market share.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlZjS0pGY3pGakRnREFQdk1ieGExTGZzYURaaWtJYkdWNFNWeG5xYTZyU1pzWUZZT1VFN0lBaUFPd2dpeE15UUdEUmhUWUV0LVhBWXFiQVNkUHlJakJWLWdOZGxSMm9RVV9FUWlKTXYwZFhrenM3MnNKd3VSWTZtWWI4RnJYX3Bmc1NTdWd1Rl8?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-1405763f",
-    "date": "2026-12-28",
-    "source": "StockTitan",
-    "claim": "AMD and Intel have scheduled their respective CES 2027 showcase events for the day before the official opening of the trade show.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2JZMG9aMXVycXktWnJOTndieFd0RTdlc1BrakFhcnpmNk9QUGt5M05iQm5pQ0dkYWg4WXdGT0pINWc5UzZXZXZSWl9USTZMalJkbVVrQ1ZmcEZlNXZpX1cybEVYOVM4VlAtVElxOTNfWE1FYWZwalQzblBpWGszT0liQzV0c0dyR2hCcQ?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-b50e8120",
-    "date": "2026-12-28",
-    "source": "ThePCEnthusiast",
-    "claim": "Pricing data for the Intel Core Ultra 4970K and 4870K processors has reportedly surfaced ahead of the anticipated CES announcements.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wQkcxaVFhb0dva2w0Uk13dUhLal9SRlRydS1URUVGMEpZOS14MjNTT3ROTVpQdnpFT05fMXE2dnJwZU5CaXdRdFBkZXRKUUJFYXVzZkJRVVI2Y0hiaFd1d2RqMENQUjk3R3lISDBudVFPY3VBcEdrYzhfWEw5dw?oc=5"
   }
 ]
