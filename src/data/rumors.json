@@ -1,5 +1,21 @@
 [
   {
+    "id": "rumor-2027-01-01-28c2fe4d",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "Market commentary noted that Intel stock slid overnight as the company reportedly sees Nvidia taking a larger share of AI server CPUs, though Intel remains optimistic that emerging AI agents could double its overall opportunity.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHp1ZWRQZ2p5ejlub2VBMUNuS3JBYWM1YnVRMGxwYnJpektsMndwVFZyemxsM21MUi14UjV2dFBQZnIzOVBrSUlRcFlUemRqaU9EcllSYjk5ekhuQmdVbjhrck9WNmlVOWFLNzljU0Via2JqLWJfQWRBNWp1OUFYWUJVOUV1eFFvSWVDODdXQ2E0cUZjU0pyM1l4WmxFZjVtSkN4WHplcS12Zk1NQzRJbGIzUGdzNGRPYWRWRXhDelRsTWh1WVIxUTF1elFaNDFNVnc?oc=5"
+  },
+  {
+    "id": "rumor-2026-12-31-f9332666",
+    "date": "2026-12-31",
+    "source": "TradingView",
+    "claim": "Industry analysis discussed how ongoing PC market weakness impacts Intel, with market watchers evaluating whether upcoming AI PC rollouts can successfully drive a recovery.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmx4OVIxLU5ieEQ5Rzdjd2ViLVFyemxPbHR5SG5rZXliWi1oN21pbkZ1MmZSSVJ4Q2NOR056dWxZSlR4OXU5bnVuWDR5T0tpQ2ZUT1pQSTQzUzVFRTlXeGZUelNZYUpteHcyUUFreGluZVh1NUViQklVUFcwdEpVVlRoeWxGdmk0dEI5bFJuNnBmNnVZaFdST25YSk9MN3pNQk1TTTM1bGtBMktoVk05OV9TN0c?oc=5"
+  },
+  {
     "id": "rumor-2026-12-31-d5ec5fe3",
     "date": "2026-12-31",
     "source": "TradingView",
@@ -302,21 +318,5 @@
     "claim": "Pricing data for the Intel Core Ultra 4970K and 4870K processors has reportedly surfaced ahead of the anticipated CES announcements.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wQkcxaVFhb0dva2w0Uk13dUhLal9SRlRydS1URUVGMEpZOS14MjNTT3ROTVpQdnpFT05fMXE2dnJwZU5CaXdRdFBkZXRKUUJFYXVzZkJRVVI2Y0hiaFd1d2RqMENQUjk3R3lISDBudVFPY3VBcEdrYzhfWEw5dw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-cedc7108",
-    "date": "2026-12-28",
-    "source": "TrendForce",
-    "claim": "Intel is reportedly advancing its plans for panel-level packaging, with the technology expected to see accelerated development into 2027.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0hjTGlDVDlCTDRnS1V4M0UycmVmTVBnbDdGVlJDekVzMDJjck9lUnFDSkphVVNFSlVjQjRQbjlwOUhHTWR4STQ0Rks2MXJjZmowVWZ3VlM4ZS1ic3d5VnEtendpUGF6cWNuMzdDZXR6RXpmVlB0clhrRXNvVXRyaWFBNXFzSk1LaGpPb19uWUtwNGxITDVBSDdFZTZVZnVWX05zWTBXdDRBU1QwQWJqVk5TTjdNaUpyazJFVDQtVnBDLXFBT2lwTnh0ZVFnb1B0YldCZzlKVURnX3lURUtR?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-28-ed0311b1",
-    "date": "2026-12-28",
-    "source": "TrendForce",
-    "claim": "Intel is expected to provide updates on its latest CPU technology during the upcoming CES 2027 event.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lUTVdvSDExZUdjRGJsZDVYRExUTFlEdUZVei1sRHpzYnE1WE5TeDVfOHBpUU1hVVl3WG8yYU1ESkQ5X3lRSVBIa2F1dkRGVlQ2M1F0Y2F3TjNIN1AtalpxblN0eUJzclhVelJRU2Nwd0pWWDN1azdaUF9LWWtsSklwMDNvOEZsYldHU05UbUpsZUtCMDk5Q0RaM1AzQ2FGdDdmMUhCSlYzZHRuazViUFdsakJsaUxvZHJZLVNBU1lRZ3M3S1NPdnV6Rm1aaTFBZjBqbEtaMDR4LWVGamRjZlhraw?oc=5"
   }
 ]
