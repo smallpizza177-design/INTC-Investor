@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2027-01-01-78ab45fe",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "HSBC reportedly maintained an optimistic outlook on Intel, citing its foundry business as presenting significant potential upside.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTXQtRnU2OTdPNURnU29RcW9ReTNLSTd2X1VfdDJYaVpidWQxSzJXRTVNc0gxVjhGQWNWcEVMeEtjQVVMcTMtSlZUYkdoMWVzVWVsVTVGdVdSclJ5Y1UwMUNzeXRKYjdBX21ZYWpJaklOdmppV05mcS1kaGJYZ3B5TFRfcm14QnM0UG1malhFcFRBcTRhY3NyOWlJQlFkNU4tTUNWdVRIS0F3N3hDSkRmc0xBa2Ixa1huTGVmSm04bktabGNxNGs5ekhCR29jZw?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-283e69b8",
+    "date": "2027-01-01",
+    "source": "TradingKey",
+    "claim": "Industry analyses discussed whether upcoming 18A manufacturing margins could drive Intel's valuation higher amid ongoing market forecasts.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMk5BVkc3bjU4X1JsazU4LWp3SnBfQmhCMlI2ek50Mm54RlNuYXNwcUpYZVZDVS15Qm52ZXlYOFN6ODhrMTVCUVY4WTF3VnF4ODRoYXVfbGtyX1ZUYTBnUTMyRWZVMzMwcy1obFl3WU9zaVRrZTlGWHprWHFnTW5qa1lTUVN5UlhzakdMX25rVHpJRkc0YW5pRFk1YmNVQmE0NkM1ZnRfaUdlUDZZalpSZHYtUzk5TzNnZ2Z5TXA2RnBrQ3VzWFpWZElKYjFvSVJ5Y2lWVnRrTUktdUJZR1gwUDNFZkNNT2NsS0duT3kzVE12aVBKYjV6MlM4RDJlenVoR3hKeHpxcDdKektTeUQyZ3dLNUY1Rmhn?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-18b17181",
+    "date": "2027-01-01",
+    "source": "24/7 Wall St.",
+    "claim": "Reports noted Intel leadership acknowledging that advanced semiconductor fabrication remains increasingly expensive.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQlZDUkJFc2w1UEk4dzJwZG1xdEFSWFdvdF8xRFJLMEViQVVnQk5vVDN2bGtrTFZMLWFIRGxJRnVqQXd1TVhqSGE4Nm81UGtiRmo4MGRLYXZXai10VG5OdUE3U1lrRF9mbkRraERTOGZGMjc4aHNsdllDd3ZCbkREdC1WaWVqZjd3dlkwLTFZRXNtTEpNNnZEQVpSUXJxUWlTaFctOHVqS2dqNk14WDBjR203QWtjWEdlNHhnUkY3b0ZLWk02T0tsZHk1cW5BYllEU3BEQXVxYzUyOGRUYWEwX0pYSy1NWmtPWUQzZUV0MjJyQmtnRV9uOVB5ZEY4X3dLNERoMDJhdVgtOVgwSlE?oc=5"
+  },
+  {
     "id": "rumor-2027-01-01-47b2a9ea",
     "date": "2027-01-01",
     "source": "Manila Standard",
@@ -294,29 +318,5 @@
     "claim": "Industry reports indicate that Intel's Xe4 'Druid' discrete GPUs may not be released until 2030, even as the company moves forward with broad adoption of High-NA EUV lithography systems.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNeXpEQzdnZXlSMkRWWnB4eDg2ZVlpRnNMRHRZdHhRTEpnWGxzTjZZdmtodXc3TVB6ZjVuMi1UUHlsNTFNTm5QNVNMTHJuVDl1enEtUzFjVjZNaV9RUEMtVjVqNU95UzVaQ2NwLTZFZzBLeDQtRXp5SUd5M3R5TXVtZDVTUTlhYlV4RU9QamN0NDlUc1hOblFjaFRld0M5enh6MWhFOHl6TDc0bHRqWVltVnhLc2NfLVFaNjJodloyU2w1SFNnY1owMTlyenk3Vi12ZHRKRXZESUhXVmRsaTVicm1VLVBELVZySTVTTllNUFEzU1Rzel9GYXpTQkRoU3hSRlFKX1FNcjJkTlRFM0p2NFk3Mk9BSnFDYlItRmlB?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-ac17649b",
-    "date": "2026-12-29",
-    "source": "TIKR.com",
-    "claim": "Market analyst Dan Niles reportedly warned that financial projections and consensus estimates for Intel looking toward 2027 may be excessively optimistic.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUFpa2dQS254SlA4MU1zWVRuLTNSUUx3NV9JR3lxWW56NnVDMDU4U0lZTGxLWWlHVkp2Ymh4NnpfNi1qNy1KcDdZZWdMdXVTVlNiRUJHTkpGcUltcEdkY3NaampOU3ZrVWdLamU4ajVoSFVtbnNTV1prSEM2a0xUa3FtTjR1bThxb05kcUFlcm9CdktKZDV1Q2NoQXZod3FQdktpcVBnUDQzN0dxRHRQNmJnWGgtdw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-a83b1144",
-    "date": "2026-12-29",
-    "source": "MLQ.ai",
-    "claim": "A software developer reported that an active Intel telemetry service was writing approximately 11.5 GB of data per day to a local solid-state drive.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkRtX0V1cEpsaFA2ZG1JMEhIT29hcnlkMEhoQnJ4NEFNai1UY05GWDlwSm1va29hUjEyVEROY1UwUjJOUjcxaGdMeW1kY3ZjT3ZxQV9TdkhGQlJCcG1oSkxLeW40RDBYTWxZcm1HY3lTMmNsQjFrbU9HaVE4WDRQTkVpV1hTa0gxOFJiU0VnY0FrV216cEN6RUZxN2hhZzg?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-3087402c",
-    "date": "2026-12-29",
-    "source": "International Business Times Australia",
-    "claim": "Financial market coverage highlighted that new AI chip export regulations and laws could impact Intel's business exposure in the Chinese market.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OaWdWTDBrcVctbFR5SWxvMWZiMWVwNlJTejNrX1pWNDRhNTlFUERGQlo1eXNLaThEc244RWczLUpFN0RXOXRiR3Jyc3p1SjN6TnA3dGtvRXpIdHdlMmJudnMzWDJwUmowN29TSFVmNDhpMzlyam1Md3luZGs?oc=5"
   }
 ]
