@@ -1,5 +1,29 @@
 [
   {
+    "id": "rumor-2027-01-01-47b2a9ea",
+    "date": "2027-01-01",
+    "source": "Manila Standard",
+    "claim": "Cadence announced a collaboration with Intel Foundry to accelerate the optimization of the Intel 14A process node geared toward high-performance computing and mobile designs.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYUQ2Y1Z0OFRCNjBINW1XRV9mSk42UkFvQWVaUEdIRWdVeW1tV293STVoRXFXT21QUGNOdDhvb1RYS1JudmVGTDYzQU5pUFVxOTJHczkyQWRSWmRsUTh5Ym1NUVZJcWNlLUlaZThJdjBVMHJhbzByN0VuV1BuWUpiYzh0UVk4T2VaTmZHZkJtMEFxbWRQaS1Va0RqcldON2ZsMDBXVElHM09nMy1hVGtOR3FJNlZxamthNG1XTFhGSUI0RnZwZDV0SnJjbUxBMEl3dTZVVC1ITGppWExMbHYzbjZRX2NwQjhkTFI2NXg4V1l5QQ?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-9ccfcc61",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "TSMC's CEO reportedly suggested that the company could step in if Intel is unable to satisfy customer demand for advanced packaging.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5"
+  },
+  {
+    "id": "rumor-2027-01-01-c71cd624",
+    "date": "2027-01-01",
+    "source": "Stocktwits",
+    "claim": "AMD reportedly reaffirmed its ties with TSMC amid broader Intel foundry developments, while keeping supplier options open.",
+    "status": "Unverified",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3VoelFxVjV5a1hUaVo0bFhIYU1KS0hNQ0FkNWtQSUNuQ2dLSmkxa3RoRkZUejZLN2RUTFlPZHZJMHRORWdqbjBUVTVCdm1xWkZGc1lzR1Rrd0RsbFAwbXVUWDMyb0J5Q2JQUVpXbWU3QklaS3pJS1NRVFIxdmJzMTdRYzVnaExXSFg4a0QzQkhTVzdoS2tBdE0taUh2d1BzTVZaM2UwTFM1OTNkRndsd1RQUDhKTDh4YnJMRWxISnBIZ1htODhtU3YzeDI0QU1RNHNubXNB?oc=5"
+  },
+  {
     "id": "rumor-2027-01-01-92f138ba",
     "date": "2027-01-01",
     "source": "Stocktwits",
@@ -294,29 +318,5 @@
     "claim": "Financial market coverage highlighted that new AI chip export regulations and laws could impact Intel's business exposure in the Chinese market.",
     "status": "Unverified",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OaWdWTDBrcVctbFR5SWxvMWZiMWVwNlJTejNrX1pWNDRhNTlFUERGQlo1eXNLaThEc244RWczLUpFN0RXOXRiR3Jyc3p1SjN6TnA3dGtvRXpIdHdlMmJudnMzWDJwUmowN29TSFVmNDhpMzlyam1Md3luZGs?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-8f3d1811",
-    "date": "2026-12-29",
-    "source": "Wccftech",
-    "claim": "Intel's future 'Coral Rapids' and 'Iron Rapids' server CPUs may reportedly feature 3D-stacked DRAM directly integrated onto the logic die, as SK Hynix explores a potential 'sHBM' partnership.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORy1DdERSLVJsdDktNjFrbktDZERFMGJHWmx3M1lOSHE1NEp2T3AwWm9Bc0pDcko0ajFHTVdYX1F1ZnBRVDh1eFFxZnE1UmREM2RuYi1zb3R3OGtNTGp5NVNiX0dyLXh4T2lCRkRmS0JUYl9MNFpzOHo3UzFISUY4WNIBhgFBVV95cUxNY0xFTjBGUHp5SktjalQxbUJhUVctU1ZTY0NLLWVBMmNPaXBNN0kwb19SN1psY2JaM0p5ZEk4QmtKNTlGVlhlZ3ZwUFktZ3FkY3lWZ1RlVWZfZFJ5U2wyTVBSNC12OXQ4Q0pkaFQ2RFk4QzlDOF91enFDRTRIU2c0RUI1bWRJZw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-1732dabf",
-    "date": "2026-12-29",
-    "source": "Wccftech",
-    "claim": "Intel's upcoming Xe5 GPU architecture is reportedly slated to power 'Explorer Island' chips built on the 18A-P node around 2028, bypassing 'Crescent Island's' Xe3P design by two generations.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3JhbUk0bXJFOUY4bkQ5bHNZQVhvSWIxdDQzM3pqSVRSNjFBR3pMNHZlVXRMQWdDQ01DbUlvUGVnRTk0dXY5UE9hd1J5VUJZVFhnX21BSW9jazB6ckRabjVQT3IzeGFXbVo1OGJRRk1TcUI1eDEtVzY5bVdjd2l4cXVoNEZ1aldZb2tsQXFaNVhBZWxRb2o1VmxB0gGfAUFVX3lxTFBGVVR0NUthdHdneWdkS2tjRUNiZjRZR05XUUpzNEhzeXRKRkpmU1dWeW5hOE5IMG9tcDJxQmhBbE1fWF9iU1ozYkNIc1dhTFROTkQtd1JDYUZjOUlqV1lmSndXZGJSSkRZb2ZSRGlBWWNBOVhHMWpET1l5WmtWMm5rcWU1QkRHSjNsWUdrZi1tR2t1eTZaU0FFdDNyQXk3Zw?oc=5"
-  },
-  {
-    "id": "rumor-2026-12-29-67c41be5",
-    "date": "2026-12-29",
-    "source": "Manila Standard",
-    "claim": "Intel and Fortinet announced a collaboration aimed at advancing cybersecurity innovations and strengthening global supply chain resilience.",
-    "status": "Unverified",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONkVjRGRVc2c3X1gzQVFXaHlGN2doZjJqSkh6ckNnREEwUHVyYzF1N2NOaE5PNEMtdk9GX1hpVVZ1UGRmalpWMmUtUk05cmZMYkJsSWpRY09DNERlNFZfSmRGN01USFFNTlhwR2tJcUd5WGtPZ0psVUpELUFkdVBMYzZrT3paZVBRU05fWkg0d3AzZjdUWjh0a1l2WTZsdXp2VGRoaTNraVM1OEZ2Wlc2MWoydWpzWHJlbTk4UTNpZklVVHg0cG1iWTFUa0RUcHVHN2NsaVFvSXdQVVZNSncwV2VWNk4?oc=5"
   }
 ]
